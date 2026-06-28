@@ -1,0 +1,585 @@
+06-26 23:13:27.692   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.708   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.708   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.708   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.708   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.708   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.709   295 23098 I C01727/SceneRecognizeExt: [a92abf971794548] [ReportExitUserInteractionSceneInner]report exit user interaction scene
+06-26 23:13:27.725   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.725   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.725   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.725   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.725   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.741   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.741   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.742   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.742   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.742   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.757   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.757   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.758   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.758   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.758   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.775   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.775   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.775   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.775   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.775   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.790   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.790   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.790   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.791   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.791   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.807   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.808   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.808   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.808   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.808   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.825   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.825   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.826   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.826   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.826   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.838   625  8567 I C02986/DisplayPowerBrightness: lux=[0/25296124, 0/25296273, 0/25296422, 0/25296572, 0/25296722, 0/25296873, ], bDelta=5.000000, dDelta=1.000000, size=68
+06-26 23:13:27.841   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.841   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.842   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.842   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.842   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.850 23440 23440 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23440 2000 2000] failed
+06-26 23:13:27.850 23440 23440 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.850 23440 23440 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.857   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.857   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.857   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.857   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.857   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.875   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.875   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.875   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.876   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.876   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.890   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.890   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.890   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.891   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.891   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.896 23444 23444 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23444 2000 2000] failed
+06-26 23:13:27.896 23444 23444 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.896 23444 23444 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.904 23446 23446 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23446 2000 2000] failed
+06-26 23:13:27.904 23446 23446 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.904 23446 23446 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.908   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.908   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.908   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.909   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.909   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.917 23447 23447 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23447 2000 2000] failed
+06-26 23:13:27.917 23447 23447 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.917 23447 23447 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+68 23380 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:13:25.892 20668 23380 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:13:25.895  2326  2326 I C02500/Qemud: Guest heartbeat success.
+06-26 23:13:25.919  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 0, pageList: 0, is outer: false
+06-26 23:13:25.919  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:13:25.919  3054  3054 W A01b01/HOME: FormModel: get all forms from layout
+06-26 23:13:25.919  3054  3054 W A01b01/HOME: PageDesktopViewModel --> cards num not reach limit, no need to recycle
+06-26 23:13:25.922 23382 23382 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23382 2000 2000] failed
+06-26 23:13:25.922 23382 23382 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:25.922 23382 23382 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:25.926 23384 23384 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23384 2000 2000] failed
+06-26 23:13:25.926 23384 23384 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:25.926 23384 23384 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:25.929   792   792 I C01406/OHOS::RS: [RenderAnimation] Id: 28033251541425 SetExpectedFrameRateRange{0, 90, 15}
+06-26 23:13:25.929   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:25.930   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:25.930   792 22887 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:RS_ANIMATION; PID:0.
+06-26 23:13:25.931 23385 23385 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23385 2000 2000] failed
+06-26 23:13:25.931 23385 23385 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:25.931 23385 23385 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:25.934 23387 23387 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23387 2000 2000] failed
+06-26 23:13:25.934 23387 23387 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:25.934 23387 23387 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:25.934   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 16486740 speed 8157k/s API_num 7290
+06-26 23:13:25.935   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:25.935   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:25.935   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:25.939 23387 23387 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23387 2000 2000] failed
+06-26 23:13:25.939 23387 23387 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:25.939 23387 23387 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:25.945   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:25.946   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:25.951   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:25.951   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:25.952   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:25.962   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:25.963   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:25.972   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:25.972   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:25.973   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:25.977   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:25.977   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:25.991   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:25.991   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:25.991   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:25.992   133  1030 I C01800/SAMGR: NF SA:65962,842_19835
+06-26 23:13:25.995   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:25.995   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.010   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.010   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.010   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.010   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.011   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.016   792   862 I C01406/skia: RSSurfaceRenderNodeDrawable::OnDraw name:BackgroundBlurView2, the number of total processedNodes: 1
+06-26 23:13:26.025   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.026   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.029   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.029   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.029   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.041   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.041   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.044   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.044   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.044   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.059   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.059   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.062   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.062   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.062   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.074   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.074   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.077   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.077   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.077   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.077   143   143 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:13:26.080 23390 23390 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23390 2000 2000] failed
+06-26 23:13:26.080 23390 23390 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.080 23390 23390 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.091   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.091   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.093   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.093   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.094   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.106   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.106   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.109 23390 23390 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:13:26.112   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.112   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.113   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.113 23390 23390 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:13:26.115 23390 23390 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:13:26.116   133  1030 I C01800/SAMGR: SubscribeSA:200,23390_69_1
+06-26 23:13:26.116   133  1030 I C01800/SAMGR: NotifyAddSA:200,23390_1
+06-26 23:13:26.119   793   934 I C01120/BMS: [bundle_mgr_host.cpp(HandleDumpInfos:2096)]dump info com.ss.hm.ugc.aweme
+06-26 23:13:26.119   793   934 W C01120/BMS: [bundle_data_mgr.cpp(GetInnerBundleUserInfoByUserId:6193)]bundleName:com.ss.hm.ugc.aweme not exist
+06-26 23:13:26.120   793   934 W C01120/BMS: [bundle_data_mgr.cpp(GetInnerBundleUserInfoByUserId:6193)]bundleName:com.ss.hm.ugc.aweme not exist
+06-26 23:13:26.120   793   934 E C01120/BMS: [bundle_mgr_host_impl.cpp(DumpBundleInfo:2429)]get all userInfos in bundle(com.ss.hm.ugc.aweme) failed
+06-26 23:13:26.120 23390 23390 E C01120/BMS: [bundle_mgr_proxy.cpp(DumpInfos:2112)]readParcelableInfo failed
+06-26 23:13:26.120 23390 23390 E C01123/BMSTool: [bundle_command.cpp(DumpBundleInfo:2242)]failed to dump bundle info.
+06-26 23:13:26.120 23390 23390 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:13:26.120 23390 23390 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:13:26.121   133  1030 I C057c2/IPCObjectProxy: hd:570 ct:1
+06-26 23:13:26.122   133  1030 I C01800/SAMGR: rm SAListener 23390,68
+06-26 23:13:26.123   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.123   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.123   397   456 W C01719/ffrt: 89:WorkerStatus:489 2|26|17743,17746,18412,18417,18892,18894,19115,19116,19991,19992,20467,20699,20700,21087,21088,21647,21648,21883,22206,22207,22538,22541,22939,22961,23214,23216
+06-26 23:13:26.123   397   456 W C01719/ffrt: 90:WorkerStatus:492 2|24|17743,17746,18412,18417,18894,18892,19116,19115,19992,19991,20467,20700,20699,21088,21087,21648,21883,21647,22207,22206,22541,22538,22939,22961
+06-26 23:13:26.126   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.126   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.127   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.136  2851 17139 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:505,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:13:26.136  2851 17139 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:13:26.139   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.139   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.144   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.144   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.145   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.155   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.155   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.162   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.162   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.162   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.170   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.170   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.177   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.177   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.177   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.185   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.185   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.193   133  1030 I C01800/SAMGR: NF SA:65962,842_19836
+06-26 23:13:26.193   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.193   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.193   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.201   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.201   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.207   323   373 I C015b5/NetMgrEnhanced: OnDelayedAppBackground unReg AppQoe for arkanalyzer.hapray.agent
+06-26 23:13:26.207   323   373 W C015b5/NetMgrEnhanced: Qoe is not supported.
+06-26 23:13:26.207   323   373 I C015b5/NetMgrEnhanced: qoeInterface is null
+06-26 23:13:26.211   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.211   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.211   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.219   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.219   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.227   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.227   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.227   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.233   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.233   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.240   295 20365 I C01727/SceneRecognizeExt: [a92ab097143a6de] [ReportExitUserInteractionSceneInner]report exit user interaction scene
+06-26 23:13:26.242   295 22402 I C01720/SmartGC: [a92abe9714397ec] [ExitAppStartScene]pid:23245
+06-26 23:13:26.244   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.244   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.245   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.250   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.250   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.261   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.261   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.261   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.263 23245 23315 W C01719/ffrt: 68:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard:SettingThemeComponentExtAbility,Tid:23310,Qos:3,CWorker:2,EWorker:1,SWorker:1,TaskType:0,timeout:1s
+06-26 23:13:26.267   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.267   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.267   792 22887 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:26.273 23245 23315 W C01719/ffrt: 69:RecordSymbolAndBacktrace:405 Tid:23310, Name:OS_FFRT_3_0
+06-26 23:13:26.273 23245 23315 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:13:26.273 23245 23315 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:13:26.273 23245 23315 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:13:26.273 23245 23315 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:13:26.275   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:13:26.275   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:26.275   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:13:26.275   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:26.275   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:13:26.275   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:26.275   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:13:26.275   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:13:26.275   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:13:26.275   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:13:26.275   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:13:26.276   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:13:26.276   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:13:26.276   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.276   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.276   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.281   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.281   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.294   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.294   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.294   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.298   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:26.298   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:26.310   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.310   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.310   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.327   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:26.327   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:26.327   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:26.346 23397 23397 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23397 2000 2000] failed
+06-26 23:13:26.346 23397 23397 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.346 23397 23397 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.350 23397 23397 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23397 2000 2000] failed
+06-26 23:13:26.350 23397 23397 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.350 23397 23397 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.373   793   983 W C01719/ffrt: 5:RecordTimeoutTask:323 ConnectCallUiService|11264|2|0|FIN|2026-06-26 23:12:54.398|EXE|30|1
+06-26 23:13:26.396   133  1030 I C01800/SAMGR: NF SA:65962,842_19837
+06-26 23:13:26.524  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:13:26.524   793   934 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:13:26.524   793   934 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:13:26.525   463  1553 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:13:26.525   463  1553 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:13:26.525   463  1553 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:13:26.525   463  1553 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:13:26.525  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:13:26.530  6356 14997 I C03f01/NAPI: taskpool:: threads: 2, running: 0, idle: 2, timeout: 0
+06-26 23:13:26.597   133  1030 I C01800/SAMGR: NF SA:65962,842_19838
+06-26 23:13:26.597   842   867 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:13:26.597   842   867 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:13:26.612 23401 23401 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23401 2000 2000] failed
+06-26 23:13:26.612 23401 23401 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.612 23401 23401 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.617 23401 23401 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23401 2000 2000] failed
+06-26 23:13:26.617 23401 23401 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.617 23401 23401 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.638  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:13:26.638  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:13:26.638  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:13:26.832 23404 23404 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23404 2000 2000] failed
+06-26 23:13:26.833 23404 23404 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.833 23404 23404 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.837 23407 23407 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23407 2000 2000] failed
+06-26 23:13:26.837 23406 23406 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23406 2000 2000] failed
+06-26 23:13:26.838 23406 23406 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.838 23407 23407 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:26.838 23406 23406 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:26.838 23407 23407 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.047 23410 23410 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23410 2000 2000] failed
+06-26 23:13:27.047 23410 23410 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.047 23410 23410 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.050 23410 23410 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:13:27.050 23410 23410 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper --mem-smaps 21892 , calllingUid=2000, calllingPid=23410, ppid:870.
+06-26 23:13:27.051  7078 11611 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=23410
+06-26 23:13:27.052  7078 11611 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:13:27.052  7078 11611 I C02d20/DumperService: Execute# info|MemoryDumper Execute enter
+06-26 23:13:27.052  7078 11611 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data begin, pid:21892
+06-26 23:13:27.052  7078 11611 I C02d20/DumperService: GetSmapsData# collect memory begin, pid:21892
+06-26 23:13:27.075 23415 23415 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23415 2000 2000] failed
+06-26 23:13:27.075 23415 23415 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.075 23415 23415 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.088  7078 11611 I C02d20/DumperService: GetSmapsData# collect memory end, pid:21892
+06-26 23:13:27.096  7078 11611 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data end, pid:21892
+06-26 23:13:27.096  7078 11611 I C02d20/DumperService: Execute# get mem smaps end,pid:21892
+06-26 23:13:27.118 23421 23421 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23421 2000 2000] failed
+06-26 23:13:27.118 23421 23421 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.118 23421 23421 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.138  2851 17139 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:505,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:13:27.138  2851 17139 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:13:27.246   267   467 I C02805/InputKeyFlow: [P:D:2214][UpdateTouchScreenTarget:5722] PA:down,Pid:6527,TWI:76,FWI:76,EID:2214,flags:0,DID:0AWI:76,zOrder:102.000000
+06-26 23:13:27.246   267   467 I C02805/InputKeyFlow: [P:D:2214][UpdateTouchScreenTarget:5795] PointerId:0, touchWindow:76
+06-26 23:13:27.246   267   467 I C02805/InputKeyFlow: [P:D:2214][DumpInner:334] virtio touchscreen, TW: 76: 2214
+06-26 23:13:27.246   267   467 I C02805/InputKeyFlow: [P:D:2214][OnEvent:383] PI:0, IP:1, P:0.00, MF:-1, WI:76, OPI:0, SI:false, A:0
+06-26 23:13:27.246   267   467 I C02802/InputActiveSubscriberHandler: [P:D:2214][NotifySubscriber:316] 0|0|625
+06-26 23:13:27.246   267   467 I C02805/InputKeyFlow: [P:D:2214][DispatchPointerEventInner:563] SendMsg:6527
+06-26 23:13:27.247  6527  6527 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: down: 2214
+06-26 23:13:27.247  6527  6527 I C02805/InputKeyFlow: [P:D:2214][OnPointerEvent:649] recv
+06-26 23:13:27.247  6527  6527 I C04213/InputKeyFlow: HandleInputEvent: eid:24,InputId:2214,wid:76,ac:2
+06-26 23:13:27.248  3054  3456 W C04219/WMSDecor: operator(): GetWindowDecoration: decor not visible or not enable
+06-26 23:13:27.248  3054  3054 I A04215/WMSHierarchy: request top id: 76, 5
+06-26 23:13:27.248  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] ITK Id:2214, fId:0, T:0, I=0, M=0
+06-26 23:13:27.248  3054  3054 I A04215/WMSHierarchy: onRaiseSceneToTop with persistentId:76
+06-26 23:13:27.248  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: getSceneContainerSessionWithPersistentId from containerSessionList id: 76
+06-26 23:13:27.248   295 20365 I C01727/SceneRecognizeExt: [a92ab497173caa1] [ReportEnterUserInteractionSceneInner]report enter user interaction scene
+06-26 23:13:27.248  3054  3054 I A04200/WINDOW: SCBSPM: Remove container id: 28, 76
+06-26 23:13:27.248  3054  3054 I A01b09/RECENT: RecentDockRefreshAlarm: start alarm recent dock: com.huawei.hmos.settings.MainAbility/com.huawei.hmos.settings/phone_settings/0(persistentId: 76)(containerId: 28)
+06-26 23:13:27.248  3054  3054 I C03f01/NAPI: ID: 47649, cnt: 1356
+06-26 23:13:27.248  3054  3054 I A04207/WMSFocus: requestFocus id: 76, true, 1
+06-26 23:13:27.248  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] ITK Id:2214, TTHNI:fId: 0{ T: NavRouter, D: 13 };{ T: List, D: 16 };{ T: Row, D: 28 };
+06-26 23:13:27.249  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] ITK Id:2214, TTHRTI: T ClickRecognizer info: { T: List }; { T: Row }; { T: NavRouter };T PanRecognizer info: { T: List };
+06-26 23:13:27.249  6527  6527 I C03945/AceStateStyle: [(100001:100001:scope)] Handle TouchDown event node: Row
+06-26 23:13:27.249  6527  6527 I C03919/AceInputTracking: [(100001:100001:scope)] Consumed id:2214, last id:-1
+06-26 23:13:27.250  6527  6527 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:2214,wid:76,pointId:0,srcType:2,rect:[0,0,1320,2856],notify:1
+06-26 23:13:27.250   295   361 I C01727/SceneRecognizeExt: [a92ab597173d0a2] [CheckTouchOptimizerList]RVSCheck wlInquiry com.huawei.hmos.settings
+06-26 23:13:27.250  6527  6655 I C0390d/AceOverlay: [(-1:100001:singleton)] RVS_ENABLE_CHECK Result: 0
+06-26 23:13:27.257   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.257   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.262   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 1011480 speed 743k/s API_num 4981
+06-26 23:13:27.262   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.262   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.263   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.274   792   792 I C01406/OHOS::RS: [RenderAnimation] Id: 28033251541425 SetExpectedFrameRateRange{0, 90, 15}
+06-26 23:13:27.275   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.275   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.275   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:RS_ANIMATION; PID:0.
+06-26 23:13:27.277   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:13:27.277   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:27.277   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:13:27.277   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:27.277   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:13:27.277   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:27.277   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:13:27.277   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:13:27.277   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:13:27.277   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:13:27.277   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:13:27.277   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:13:27.277   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:13:27.280   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.281   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.281   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.289   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.289   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.296   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.296   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.296   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.307   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.307   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.315   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.315   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.315   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.321   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.321   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.323  6527  6527 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: move: 2215
+06-26 23:13:27.333   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.333   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.333   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.336 23426 23426 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23426 2000 2000] failed
+06-26 23:13:27.336 23426 23426 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.336 23426 23426 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.337   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.337   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.338  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] PAN RACC, T: List, DIS x 0.000000, y -32.988403
+06-26 23:13:27.338  6527  6527 I C0390b/AceScrollable: [(100001:100001:scope)] Scroll drag start, id:1147, tag:List
+06-26 23:13:27.338  6527  6527 I C01706/ueaClient-FrameWindowMgr: fling start
+06-26 23:13:27.339  6527  6662 I C03924/AceAccessibility: [(100001:100001:scope)] send accessibility componentType:List event:67108864 accessibilityId:1147
+06-26 23:13:27.340  6527  6527 I A00500/Settings: SettingPage --> onScrollStart
+06-26 23:13:27.340 16520 16591 I C03100/UiTestKit_Server: [system_ui_controller.cpp:(OnAccessibilityEvent)] Capture scroll begin
+06-26 23:13:27.340   295   605 E C01700/RSS: [a92aba971753302] resType:72 not sa report
+06-26 23:13:27.341   295   605 E C01700/RSS: [a92aba971753302] ReportData: check report data parcel fail ret=39911426, type=72.
+06-26 23:13:27.343 23429 23429 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23429 2000 2000] failed
+06-26 23:13:27.343 23429 23429 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.343 23429 23429 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.349  3054  3054 I A01b09/RECENT: RecentDockRefreshAlarm: refresh recent dock: com.huawei.hmos.settings.MainAbility/com.huawei.hmos.settings/phone_settings/0(persistentId: 76)(containerId: 28)
+06-26 23:13:27.349  3054  3054 I C03f01/NAPI: ID: 47650, cnt: 1357
+06-26 23:13:27.349   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.349   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.349 23428 23428 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23428 2000 2000] failed
+06-26 23:13:27.349 23428 23428 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.349 23428 23428 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.349   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.351 23430 23430 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23430 2000 2000] failed
+06-26 23:13:27.352 23430 23430 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.352 23430 23430 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.355   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.355   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.358 23432 23432 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23432 2000 2000] failed
+06-26 23:13:27.358 23432 23432 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.358 23432 23432 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.361 23431 23431 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23431 2000 2000] failed
+06-26 23:13:27.361 23431 23431 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.361 23431 23431 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.366   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.366   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.366   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.371   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.371   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.382   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.382   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.382   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.385   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.385   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.399   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.399   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.400   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.401   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.401   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.416   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.416   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.417   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.417   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.418   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.418   792 22887 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:27.433   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.433   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.434   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.434   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.435   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.437  6527  6527 I C01406/OHOS::RS: Animation[28033251541065] received finish
+06-26 23:13:27.448   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.449   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.449   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.452   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.452   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.452   792 22887 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:UI_ANIMATION_FIRST_UI_ANIMATION_FRAME; PID:0.
+06-26 23:13:27.466   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.466   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.466   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.466   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.466   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.469   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:27.481   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.482   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.482   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:UI_ANIMATION_FIRST_UI_ANIMATION_FRAME; PID:0.
+06-26 23:13:27.482   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.482   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.483   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.499   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.499   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.499   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.499   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.499   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:27.500   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.507 23435 23435 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23435 2000 2000] failed
+06-26 23:13:27.507 23435 23435 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.507 23435 23435 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.512 23438 23438 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23438 2000 2000] failed
+06-26 23:13:27.512 23438 23438 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.512 23438 23438 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.516   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.516   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.517   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.517   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.523   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.529   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.529   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.529 23437 23437 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23437 2000 2000] failed
+06-26 23:13:27.529 23437 23437 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:27.529 23437 23437 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:27.540   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.541   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.543  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:13:27.544   793   934 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:13:27.544   793   934 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:13:27.544   463  1553 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:13:27.544   463  1553 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:13:27.544   463  1553 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:13:27.544   463  1553 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:13:27.545  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:13:27.546   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.547   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.547   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.558   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.558   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.558   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.561   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.561   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.573   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.573   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.574   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.577   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.577   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.590   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.590   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.590   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.593   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.593   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.606   267   467 I C02805/InputKeyFlow: [P:U:2239][UpdateTouchScreenTarget:5722] PA:up,Pid:6527,TWI:76,FWI:76,EID:2239,flags:0,DID:0AWI:76,zOrder:102.000000
+06-26 23:13:27.606   267   467 I C02805/InputKeyFlow: [P:U:2239][OnEvent:383] PI:0, IP:0, P:0.00, MF:-1, WI:76, OPI:0, SI:false, A:0
+06-26 23:13:27.606   267   467 W C02802/KeyCommandHandler: [P:U:2239][HandlePointerActionUpEvent:341] Current touch event tool type:0
+06-26 23:13:27.606   267   467 I C02805/InputKeyFlow: [P:U:2239][DispatchPointerEventInner:563] SendMsg:6527
+06-26 23:13:27.607  6527  6527 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: move, first: 2216-(2026-06-26 23:13:27.336ms), 2238, count: 23, last: ac: up: 2239
+06-26 23:13:27.607  6527  6527 I C02805/InputKeyFlow: [P:U:2239][OnPointerEvent:649] recv
+06-26 23:13:27.607  6527  6527 I C04213/InputKeyFlow: HandleInputEvent: eid:25,InputId:2239,wid:76,ac:4
+06-26 23:13:27.607  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] ITK Id:2239, fId:0, T:1, I=0, M=0
+06-26 23:13:27.608  6527  6527 I C03945/AceStateStyle: [(100001:100001:scope)] Handle TouchUp or Cancel event node: Row
+06-26 23:13:27.608  6527  6527 I C0391e/AceGesture: [(100001:100001:scope)] xAxis [20] x 0.348545 y -18.985657 [19] x 0.337386 y -18.985657 [18] x 0.325519 y -18.985657 [17] x 0.313603 y -13.989441 [16] x 0.301635 y -13.989441 [15] x 0.289605 y -10.991699 [14] x 0.277572 y -10.991699 [13] x 0.269401 y -10.991699 [12] x 0.253591 y -10.991699 [11] x 0.242189 y -10.991699 [10] x 0.230379 y -7.993958 [9] x 0.218686 y -7.993958 [8] x 0.206574 y -7.993958 [7] x 0.195109 y -7.993958 [6] x 0.183047 y -7.993958 [5] x 0.171120 y -7.993958 [4] x 0.159324 y -7.993958 [3] x 0.147221 y -7.993958 [2] x 0.135149 y -7.993958 [1] x 0.123488 y -7.993958
+06-26 23:13:27.608  6527  6527 I C0391e/AceGesture: [(100001:100001:scope)] yAxis [20] x 0.348545 y -578.797241 [19] x 0.337386 y -570.800049 [18] x 0.325519 y -567.801147 [17] x 0.313603 y -556.804932 [16] x 0.301635 y -548.807739 [15] x 0.289605 y -540.810547 [14] x 0.277572 y -534.812622 [13] x 0.269401 y -515.819336 [12] x 0.253591 y -506.822388 [11] x 0.242189 y -490.828003 [10] x 0.230379 y -456.839966 [9] x 0.218686 y -434.847656 [8] x 0.206574 y -412.855347 [7] x 0.195109 y -351.876709 [6] x 0.183047 y -284.900146 [5] x 0.171120 y -246.913452 [4] x 0.159324 y -210.926025 [3] x 0.147221 y -143.949463 [2] x 0.135149 y -126.955444 [1] x 0.123488 y -115.959351
+06-26 23:13:27.608  6527  6527 I C0390b/AceScrollable: [(100001:100001:scope)] Scroll drag end, velocity is -452.930542 id:1147, tag:List, dragCnt:0
+06-26 23:13:27.608  6527  6527 I C0390b/AceScrollable: [(100001:100001:scope)] ScrollablePattern::SetUiDvsyncSwitch SetUiDvsyncSwitch true
+06-26 23:13:27.609  6527  6527 I C03919/AceInputTracking: [(100001:100001:scope)] Consumed id:2239, last id:2238
+06-26 23:13:27.609  6527  6527 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:2239,wid:76,pointId:0,srcType:2,rect:[0,0,1320,2856],notify:1
+06-26 23:13:27.609   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.609   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.610   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.610   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.611   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.625   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.625   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.625   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.626   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.626   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.628   792 22887 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:UI_ANIMATION_FIRST_UI_ANIMATION_FRAME; PID:0.
+06-26 23:13:27.640  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:13:27.640  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:13:27.640  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:13:27.640   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.640   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.641   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.641   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.641   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.642   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:27.657   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.657   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.657   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.658   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.658   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.673   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.673   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.674   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.674   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:27.674   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:27.692   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:27.692   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:27.692   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:27.692   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+wingability.abc failed
+CALLBACK_CLIENT.
+z  

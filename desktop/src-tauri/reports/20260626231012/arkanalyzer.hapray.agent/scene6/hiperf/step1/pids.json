@@ -1,0 +1,14 @@
+{
+    "pids": [
+        24245
+    ],
+    "process_names": [
+        "arkanalyzer.hapray.agent"
+    ],
+    "maps": [
+        [
+            "/bin/sh: cat: /proc/24245/maps: Permission denied",
+            ""
+        ]
+    ]
+}

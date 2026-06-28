@@ -1,0 +1,1197 @@
+
+-------------------------------[ability]-------------------------------
+
+
+----------------------------------WindowManagerService----------------------------------
+WindowName: agent0
+DisplayId: 0
+WinId: 72
+Pid: 21892
+Type: 1
+Mode: 1
+Flag: 0
+Orientation: 0
+FirstFrameCallbackCalled: 1
+IsVisible: true
+isRSVisible: true
+Focusable: true
+DecoStatus: false
+isPrivacyMode: false
+WindowRect: [ 0, 0, 1320, 2856 ]
+scaleX: 1
+scaleY: 1
+Offset: [ 0, 0 ]
+Scale: [ 1, 1, 0.5, 0.5 ]
+ParentWindowId: 0
+bundleName:arkanalyzer.hapray.agent
+moduleName:entry
+ LastRequestVsyncTime: 25274215791193
+ transactionFlags: [21892,9]
+ last vsyncId: 7556
+ finishCount:[ ]
+|-> root childSize:1
+    | ID: 0
+    | Depth: 1
+    | InstanceId: 100000
+    | AccessibilityId: 0
+    | ShouldRerender: 1
+    | FrameRect: RectT (0.00, 0.00) - [1320.00 x 2856.00]
+    | PaintRect without transform: RectT (0.00, 0.00) - [1320.00 x 2856.00]
+    | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2856.00]]percentReference: [[1320.00 x 2856.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+    | top: 0.000000 left: 0.000000
+    | User defined constraint: minSize: [NA]maxSize: [[1320.00px x 2856.00px]]selfIdealSize: [[1320.00px x 2856.00px]]
+    | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2856.00]]percentReference: [[1320.00 x 2856.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[1320.00 x 2856.00]]
+    | IsOnMaintree: 1
+    | dpi: 3.500000
+    | PixelRoundMode: 0
+    | ------------start print dragInfo
+    | Draggable: false UserSet: false CustomerSet: false
+    | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+    | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+    | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+    | ------------end print dragInfo
+    | LayoutInfo: Alignment (-1.0, -1.0),
+    | FrameProxy: FrameChildNode:[1-0-1,] partFrameNodeChildren:[1,] TotalCount:1
+    | 
+    | ------------start print rsNode
+    | RootNode[94025424044035] child[94025424044036 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1320.0 2856.0] Frame[0.0 0.0 1320.0 2856.0]
+  |-> stage childSize:1
+      | ID: 1
+      | Depth: 2
+      | InstanceId: 100000
+      | AccessibilityId: 1
+      | ShouldRerender: 1
+      | FrameRect: RectT (0.00, 0.00) - [1320.00 x 2856.00]
+      | PaintRect without transform: RectT (0.00, 0.00) - [1320.00 x 2856.00]
+      | BackgroundColor: #FFFFFFFF
+      | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2856.00]]percentReference: [[1320.00 x 2856.00]]parentIdealSize: [[1320.00 x 2856.00]]selfIdealSize: [[NA x NA]]
+      | top: 0.000000 left: 0.000000
+      | IsOnMaintree: 1
+      | ------------start print dragInfo
+      | Draggable: false UserSet: false CustomerSet: false
+      | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+      | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+      | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+      | ------------end print dragInfo
+      | FrameProxy: FrameChildNode:[2-0-1,] partFrameNodeChildren:[2,] TotalCount:1
+      | ------------start print rsNode
+      | CanvasNode[94025424044036] child[94025424044037 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1320.0 2856.0] Frame[0.0 0.0 1320.0 2856.0], BackgroundColor[#FFFFFFFF]
+    |-> page childSize:1
+        | ID: 2
+        | Depth: 3
+        | InstanceId: 100000
+        | AccessibilityId: 2
+        | ShouldRerender: 1
+        | FrameRect: RectT (0.00, 136.00) - [1320.00 x 2622.00]
+        | PaintRect without transform: RectT (0.00, 136.00) - [1320.00 x 2622.00]
+        | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2856.00]]percentReference: [[1320.00 x 2856.00]]parentIdealSize: [[1320.00 x 2856.00]]selfIdealSize: [[NA x NA]]
+        | top: 136.000000 left: 0.000000
+        | SafeAreaInsets left_: [start: 0, end: 0], top_: [start: 0, end: 136], right_: [start: 0, end: 0], bottom_: [start: 2758, end: 2856]
+        | ignoreSafeArea: 0, isNeedAvoidWindow: 0, isFullScreen: 1, isKeyboardAvoidMode0, isUseCutout0
+        | IsOnMaintree: 1
+        | ------------start print dragInfo
+        | Draggable: false UserSet: false CustomerSet: false
+        | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+        | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+        | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+        | ------------end print dragInfo
+        | LayoutInfo: Alignment (-1.0, -1.0),
+        | FrameProxy: FrameChildNode:[3-0-1,] partFrameNodeChildren:[5,] TotalCount:1
+        | 
+        | ------------start print rsNode
+        | CanvasNode[94025424044037] child[94025424044038 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 136.0 1320.0 2622.0] Frame[0.0 136.0 1320.0 2622.0]
+      |-> JsView childSize:1
+          | ID: 3
+          | Depth: 4
+          | InstanceId: 100000
+          | AccessibilityId: 3
+          | ShouldRerender: 1
+          | ComponentName: "Index"
+          | isV2: false
+          | isFreezeAllowed: 
+          | isViewActive: true
+          | -----start print decoratorInfo
+          | decorator:"@State" propertyName:"availableTestSuites" value:["[object Object]"]
+          | state Variable id: 0
+          | inRenderingElementId: -1
+          | dependentElementIds: {"mode":"Compatible Mode","trackPropertiesDependencies":[],"propertyDependencies":["ForEach[18]"]}
+          | ------------------------------
+          | decorator:"@State" propertyName:"isInitializing" value:false
+          | state Variable id: -1
+          | inRenderingElementId: -1
+          | dependentElementIds: {"mode":"Compatible Mode","trackPropertiesDependencies":[],"propertyDependencies":[]}
+          | -----end print decoratorInfo
+        |-> NavDestination childSize:3
+            | ID: 5
+            | Depth: 5
+            | InstanceId: 100000
+            | AccessibilityId: 4
+            | ShouldRerender: 1
+            | FrameRect: RectT (0.00, 0.00) - [1320.00 x 2622.00]
+            | PaintRect without transform: RectT (0.00, -136.00) - [1320.00 x 2856.00]
+            | BackgroundColor: #FFF1F3F5
+            | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2622.00]]percentReference: [[1320.00 x 2622.00]]parentIdealSize: [[1320.00 x 2622.00]]selfIdealSize: [[NA x NA]]
+            | top: 136.000000 left: 0.000000
+            | SafeAreaExpandOpts: type:SAFE_AREA_TYPE_OTHERS_3, edges: SAFE_AREA_EDGE_ALL,hostPageId: 1
+            | selfAdjust: RectT (0.00, -136.00) - [0.00 x 234.00],parentAdjust: RectT (0.00, 0.00) - [0.00 x 0.00]
+            | IsOnMaintree: 1
+            | ------------start print dragInfo
+            | Draggable: false UserSet: false CustomerSet: false
+            | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+            | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+            | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+            | ------------end print dragInfo
+            | FrameProxy: FrameChildNode:[6-0-1,9-1-1,10-2-1,] partFrameNodeChildren:[6,9,10,] TotalCount:3
+            | 
+            | name: 5
+            | ------------start print rsNode
+            | CanvasNode[94025424044038] child[94025424044039 94025424044042 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 -136.0 1320.0 2856.0] Frame[0.0 -136.0 1320.0 2856.0], BackgroundColor[#FFF1F3F5]
+          |-> TitleBar childSize:3
+              | ID: 6
+              | Depth: 6
+              | InstanceId: 100000
+              | AccessibilityId: 5
+              | ShouldRerender: 1
+              | FrameRect: RectT (0.00, 0.00) - [1320.00 x 196.00]
+              | PaintRect without transform: RectT (0.00, 0.00) - [1320.00 x 332.00]
+              | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2622.00]]percentReference: [[1320.00 x 2622.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[1320.00 x 196.00]]
+              | top: 0.000000 left: 0.000000
+              | SafeAreaExpandOpts: type:SAFE_AREA_TYPE_OTHERS_3, edges: SAFE_AREA_EDGE_ALL,hostPageId: 1
+              | selfAdjust: RectT (0.00, 0.00) - [0.00 x 136.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+              | IsOnMaintree: 1
+              | zIndex: 2
+              | ------------start print dragInfo
+              | Draggable: false UserSet: false CustomerSet: false
+              | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+              | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+              | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+              | ------------end print dragInfo
+              | FrameProxy: FrameChildNode:[7-0-1,11-1-1,12-2-1,] partFrameNodeChildren:[7,11,12,] TotalCount:3
+              | 
+              | MainTitle: FontSize: NA, AdaptMinFontSize: 14.00vp, AdaptMaxFontSize: 20.00fp, TextHeightAdaptivePolicy: TextHeightAdaptivePolicy.MIN_FONT_SIZE_FIRST, TextColor: #E5000000, fontWeight: FontWeight.Bold, TextShadow: NA, MaxLines: 2
+              | ------------start print rsNode
+              | CanvasNode[94025424044039] child[94025424044044 94025424044045 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1320.0 332.0] Frame[0.0 0.0 1320.0 332.0]
+            |-> BackButton childSize:1
+                | ID: 7
+                | Depth: 7
+                | InstanceId: 100000
+                | AccessibilityId: 6
+                | ShouldRerender: 1
+                | FrameRect: RectT (0.00, 0.00) - [0.00 x 0.00]
+                | PaintRect without transform: RectT (0.00, 136.00) - [0.00 x 0.00]
+                | BackgroundColor: #0C000000
+                | top: 0.000000 left: 0.000000
+                | Visible: 2
+                | Padding: [8.00vp,8.00vp,8.00vp,8.00vp]
+                | selfAdjust: RectT (0.00, 136.00) - [0.00 x 0.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+                | User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[40.00vp x 40.00vp]]
+                | compid: __NavdestinationField__BackButton__Back__
+                | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[999944.00 x 999944.00]]percentReference: [[1264.00 x 2800.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[84.00 x 84.00]]
+                | IsOnMaintree: 1
+                | ------------start print dragInfo
+                | Draggable: false UserSet: false CustomerSet: false
+                | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                | ------------end print dragInfo
+                | FrameProxy: FrameChildNode:[8-0-1,] partFrameNodeChildren:[8,] TotalCount:1
+                | 
+                | Type: NORMAL
+                | BorderRadius: radiusTopLeft: [20.00vp]radiusTopRight: [20.00vp]radiusBottomLeft: [20.00vp]radiusBottomRight: [20.00vp]
+                | StateEffect: true
+                | ------------start print rsNode
+                | CanvasNode[94025424044040] child[94025424044041 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 136.0 0.0 0.0] Frame[0.0 136.0 0.0 0.0], BackgroundColor[#0C000000]
+              |-> SymbolGlyph childSize:0
+                    ID: 8
+                    Depth: 8
+                    InstanceId: 100000
+                    AccessibilityId: 7
+                    ShouldRerender: 1
+                    FrameRect: RectT (28.00, 28.00) - [0.00 x 0.00]
+                    PaintRect without transform: RectT (28.00, 28.00) - [0.00 x 0.00]
+                    top: 164.000000 left: 28.000000
+                    IsOnMaintree: 1
+                    ------------start print dragInfo
+                    Draggable: false UserSet: false CustomerSet: false
+                    DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                    Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                    DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                    ------------end print dragInfo
+                    LayoutInfo: Alignment (-1.0, 0.0),
+                    
+                    frameRecord: NA[onDraw GetParagraphs empty:8][onDraw GetParagraphs empty:8]
+                    time: 1782486791785
+                    Content:  
+                    isSpanStringMode: 0
+                    externalParagraph: 0
+                    FontColor: #FF000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                    FontSize: 14.00px pro: 24.00vp actual: 14.000000
+                    MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                    FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                    LineHeight: 0.00px pro: Na LineSpacing: 0.00px pro: Na isOnlyBetweenLines: false pro: Na
+                    maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                    TextIndent: 0.00px pro: Na
+                    fontFamily: HarmonyOS Sans pro: Na
+                    LetterSpacing: 0.00px pro: Na
+                    TextOverflow: CLIP pro: Na
+                    TextAlign: START pro: START
+                    WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                    LineBreakStrategy: GREEDY pro: Na
+                    SymbolColorList:  prop: #E5000000
+                    CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                    Decoration: SOLID NONE #FF000000 self: Na Na Na
+                    animatableTextColor: #FF000000
+                    onlyTextColorAnimation: 0
+                    HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                    Paragraphs num: 0
+                    PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                    -----DumpScaleInfo-----
+                    fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                    minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                    HalfLeading: NA
+                    -----TextEngine paragraphs_ info-----
+                    contentRect :RectT (0.00, 0.00) - [0.00 x 0.00]
+                    from TextEngine paragraphs_ info :
+                    paragraphs is empty!
+                    ------------start print rsNode
+                    CanvasNode[94025424044041] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[28.0 28.0 0.0 0.0] Frame[28.0 28.0 0.0 0.0]
+            |-> Text childSize:0
+                  ID: 11
+                  Depth: 7
+                  InstanceId: 100000
+                  AccessibilityId: 10
+                  ShouldRerender: 1
+                  FrameRect: RectT (56.00, 57.00) - [265.00 x 82.00]
+                  PaintRect without transform: RectT (56.00, 193.00) - [265.00 x 82.00]
+                  ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 196.00]]percentReference: [[1320.00 x 196.00]]parentIdealSize: [[1320.00 x 196.00]]selfIdealSize: [[NA x NA]]
+                  top: 57.000000 left: 56.000000
+                  selfAdjust: RectT (0.00, 136.00) - [0.00 x 0.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+                  compid: __NavdestinationField__Text__MainTitle__
+                  IsOnMaintree: 1
+                  ------------start print dragInfo
+                  Draggable: false UserSet: false CustomerSet: false
+                  DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                  Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                  DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                  ------------end print dragInfo
+                  
+                  frameRecord: NA
+                  time: 1782486791786
+                  Content: HapRay
+                  isSpanStringMode: 0
+                  externalParagraph: 0
+                  FontColor: #E5000000 pro: #E5000000 ForegroundColor: #E5000000 TextColorFlagByUser: Na
+                  FontSize: 70.00px pro: Na actual: 70.000000
+                  MaxFontSize: 20.00fp pro: 20.00fp MinFontSize: 14.00vp pro: 14.00vp
+                  FontWeight: bold pro: bold EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                  LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                  maxLines: 2 pro: 2 BaselineOffset: 0.00px pro: Na
+                  TextIndent: 0.00px pro: Na
+                  fontFamily: HarmonyOS Sans pro: Na
+                  LetterSpacing: 0.00px pro: Na
+                  TextOverflow: ELLIPSIS pro: ELLIPSIS
+                  TextAlign: START pro: Na
+                  WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                  LineBreakStrategy: GREEDY pro: Na
+                  SymbolColorList:  prop: Na
+                  CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                  Decoration: SOLID NONE #FF000000 self: Na Na Na
+                  animatableTextColor: #E5000000
+                  onlyTextColorAnimation: 0
+                  HeightAdaptivePolicy: TextHeightAdaptivePolicy.MIN_FONT_SIZE_FIRST
+                  Paragraphs num: 1
+                  PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                  -----DumpScaleInfo-----
+                  fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                  minFontScale: 0.000000, maxFontScale: 1.000000
+                  HalfLeading: NA
+                  -----TextEngine paragraphs_ info-----
+                  contentRect :RectT (0.00, 0.00) - [265.00 x 82.00]
+                  from TextEngine paragraphs_ info :[Paragraph dump:Text sz:6,State:Drawn,TextDraw:F,Run0 glyph sz:6,rng[0-6),Blk0 rng[0-6),sz:70,clr:e5000000,ht:0,wt:700,wd:5,slt:0,Paragraph glyph sz:6,L0 run rng:0-0]
+                  DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                  GetTextWidth:264.109741 GetHeight:82.000000 GetMaxWidth:265.000000 GetMaxIntrinsicWidth:264.109741
+                  GetLineCount:1 GetLongestLine:264.109741 GetLongestLineWithIndent:264.109741
+                  spans size :0
+                  paragraphs size:1
+                  paragraph: HapRay; direction:LTR;fontlocate:;fontSize:70.000000;maxLines:2;align:START;isEndAddParagraphSpacing:0
+                  ------------start print rsNode
+                  CanvasNode[94025424044044] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[56.0 193.0 265.0 82.0] Frame[56.0 193.0 265.0 82.0]
+            |-> NavigationMenu childSize:0
+                  ID: 12
+                  Depth: 7
+                  InstanceId: 100000
+                  AccessibilityId: 11
+                  ShouldRerender: 1
+                  FrameRect: RectT (1264.00, 0.00) - [0.00 x 196.00]
+                  PaintRect without transform: RectT (1264.00, 136.00) - [0.00 x 196.00]
+                  ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 196.00]]percentReference: [[1320.00 x 196.00]]parentIdealSize: [[1320.00 x 196.00]]selfIdealSize: [[0.00 x 196.00]]
+                  top: 0.000000 left: 1264.000000
+                  selfAdjust: RectT (0.00, 136.00) - [0.00 x 0.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+                  IsOnMaintree: 1
+                  ------------start print dragInfo
+                  Draggable: false UserSet: false CustomerSet: false
+                  DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                  Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                  DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                  ------------end print dragInfo
+                  
+                  FlexMeasureLayoutPaired: 0
+                  FlexFrontSpace: 0.000000 FlexBetweenSpace: 0.000000
+                  ------------start print rsNode
+                  CanvasNode[94025424044045] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[1264.0 136.0 0.0 196.0] Frame[1264.0 136.0 0.0 196.0]
+          |-> NavDestinationContent childSize:1
+              | ID: 9
+              | Depth: 6
+              | InstanceId: 100000
+              | AccessibilityId: 8
+              | ShouldRerender: 1
+              | FrameRect: RectT (0.00, 196.00) - [1320.00 x 2426.00]
+              | PaintRect without transform: RectT (0.00, 332.00) - [1320.00 x 2524.00]
+              | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2622.00]]percentReference: [[1320.00 x 2622.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[1320.00 x 2426.00]]
+              | top: 196.000000 left: 0.000000
+              | SafeAreaExpandOpts: type:SAFE_AREA_TYPE_OTHERS_3, edges: SAFE_AREA_EDGE_ALL,hostPageId: 1
+              | selfAdjust: RectT (0.00, 136.00) - [0.00 x 98.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+              | IsOnMaintree: 1
+              | ------------start print dragInfo
+              | Draggable: false UserSet: false CustomerSet: false
+              | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+              | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+              | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+              | ------------end print dragInfo
+              | FrameProxy: FrameChildNode:[13-0-1,] partFrameNodeChildren:[13,] TotalCount:1
+              | 
+              | FlexMeasureLayoutPaired: 1
+              | FlexFrontSpace: 0.000000 FlexBetweenSpace: 0.000000
+              | ------------start print rsNode
+              | CanvasNode[94025424044042] child[94025424044046 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 332.0 1320.0 2524.0] Frame[0.0 332.0 1320.0 2524.0]
+            |-> Column childSize:3
+                | ID: 13
+                | Depth: 7
+                | InstanceId: 100000
+                | AccessibilityId: 12
+                | ShouldRerender: 1
+                | FrameRect: RectT (42.00, 0.00) - [1320.00 x 725.00]
+                | PaintRect without transform: RectT (42.00, 0.00) - [1320.00 x 725.00]
+                | BackgroundColor: #FFFFFFFF
+                | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x 2426.00]]selfIdealSize: [[NA x NA]]
+                | top: 332.000000 left: 42.000000
+                | Margin: [24.00vp,NA,NA,NA]
+                | selfAdjust: RectT (0.00, 0.00) - [0.00 x 0.00],parentAdjust: RectT (0.00, 0.00) - [0.00 x 0.00]
+                | User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[100.00% x NA]]
+                | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1236.00 x 2426.00]]percentReference: [[1236.00 x 2426.00]]parentIdealSize: [[1236.00 x 2426.00]]selfIdealSize: [[1320.00 x NA]]
+                | IsOnMaintree: 1
+                | WidthLayoutPolicy: NA
+                | ------------start print dragInfo
+                | Draggable: false UserSet: false CustomerSet: false
+                | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                | ------------end print dragInfo
+                | FrameProxy: FrameChildNode:[14-0-1,15-1-1,17-2-1,] partFrameNodeChildren:[14,15,17,] TotalCount:3
+                | 
+                | FlexMeasureLayoutPaired: 1
+                | FlexFrontSpace: 0.000000 FlexBetweenSpace: 35.000000
+                | space: 10.00vp
+                | ------------start print rsNode
+                | CanvasNode[94025424044046] child[94025424044047 94025424044048 94025424044050 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[42.0 0.0 1320.0 725.0] Frame[42.0 0.0 1320.0 725.0], BackgroundColor[#FFFFFFFF]
+              |-> Text childSize:0
+                    ID: 14
+                    Depth: 8
+                    InstanceId: 100000
+                    AccessibilityId: 13
+                    ShouldRerender: 1
+                    FrameRect: RectT (0.00, 0.00) - [1320.00 x 66.00]
+                    PaintRect without transform: RectT (0.00, 0.00) - [1320.00 x 66.00]
+                    ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[NA x NA]]
+                    top: 332.000000 left: 42.000000
+                    User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[100.00% x NA]]
+                    ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[1320.00 x NA]]
+                    IsOnMaintree: 1
+                    WidthLayoutPolicy: NA
+                    ------------start print dragInfo
+                    Draggable: true UserSet: true CustomerSet: false
+                    DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                    Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                    DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                    ------------end print dragInfo
+                    LayoutInfo: Alignment (-1.0, 0.0),
+                    
+                    frameRecord: NA
+                    time: 1782486791787
+                    Content: 加载的测试套件：
+                    isSpanStringMode: 0
+                    externalParagraph: 0
+                    FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                    FontSize: 16.00fp pro: Na actual: 56.000000
+                    MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                    FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                    LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                    maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                    TextIndent: 0.00px pro: Na
+                    fontFamily: HarmonyOS Sans pro: Na
+                    LetterSpacing: 0.00px pro: Na
+                    TextOverflow: CLIP pro: Na
+                    TextAlign: START pro: START
+                    WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                    LineBreakStrategy: GREEDY pro: Na
+                    SymbolColorList:  prop: Na
+                    CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                    Decoration: SOLID NONE #FF000000 self: Na Na Na
+                    animatableTextColor: #CE000000
+                    onlyTextColorAnimation: 0
+                    HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                    Paragraphs num: 1
+                    PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                    -----DumpScaleInfo-----
+                    fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                    minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                    HalfLeading: NA
+                    -----TextEngine paragraphs_ info-----
+                    contentRect :RectT (0.00, 0.00) - [1320.00 x 66.00]
+                    from TextEngine paragraphs_ info :[Paragraph dump:Text sz:24,State:Drawn,TextDraw:F,Run0 glyph sz:8,rng[0-24),Blk0 rng[0-24),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:8,L0 run rng:0-0]
+                    DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                    GetTextWidth:448.000000 GetHeight:66.000000 GetMaxWidth:1320.000000 GetMaxIntrinsicWidth:448.000000
+                    GetLineCount:1 GetLongestLine:448.000000 GetLongestLineWithIndent:448.000000
+                    spans size :0
+                    paragraphs size:1
+                    paragraph: 加载的测试套件：; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                    ------------start print rsNode
+                    CanvasNode[94025424044047] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1320.0 66.0] Frame[0.0 0.0 1320.0 66.0]
+              |-> Button childSize:1
+                  | ID: 15
+                  | Depth: 8
+                  | InstanceId: 100000
+                  | AccessibilityId: 14
+                  | ShouldRerender: 1
+                  | FrameRect: RectT (495.50, 101.00) - [329.00 x 140.00]
+                  | PaintRect without transform: RectT (496.00, 101.00) - [329.00 x 140.00]
+                  | BackgroundColor: #FF0A59F7
+                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[NA x NA]]
+                  | top: 433.000000 left: 537.500000
+                  | Padding: [16.00vp,16.00vp,0.00vp,0.00vp]
+                  | BorderRadius: radiusTopLeft: [70.00px]radiusTopRight: [70.00px]radiusBottomLeft: [70.00px]radiusBottomRight: [70.00px]
+                  | compid: btn_performance_test
+                  | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 2426.00]]percentReference: [[1208.00 x 2426.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                  | IsOnMaintree: 1
+                  | ------------start print dragInfo
+                  | Draggable: false UserSet: false CustomerSet: false
+                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                  | ------------end print dragInfo
+                  | FrameProxy: FrameChildNode:[16-0-1,] partFrameNodeChildren:[16,] TotalCount:1
+                  | 
+                  | Type: CAPSULE
+                  | CreateWithLabel: true
+                  | Label: Click Me
+                  | StateEffect: true
+                  | ------------start print rsNode
+                  | CanvasNode[94025424044048] child[94025424044049 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[496.0 101.0 329.0 140.0] Frame[496.0 101.0 329.0 140.0], BackgroundColor[#FF2758EE]
+                |-> Text childSize:0
+                      ID: 16
+                      Depth: 9
+                      InstanceId: 100000
+                      AccessibilityId: 15
+                      ShouldRerender: 1
+                      FrameRect: RectT (56.00, 37.00) - [217.00 x 66.00]
+                      PaintRect without transform: RectT (56.00, 37.00) - [217.00 x 66.00]
+                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 140.00]]percentReference: [[1208.00 x 2426.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                      top: 470.000000 left: 594.000000
+                      IsOnMaintree: 1
+                      ------------start print dragInfo
+                      Draggable: false UserSet: false CustomerSet: false
+                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                      ------------end print dragInfo
+                      LayoutInfo: Alignment (-1.0, 0.0),
+                      
+                      frameRecord: NA
+                      time: 1782486791787
+                      Content: Click Me
+                      isSpanStringMode: 0
+                      externalParagraph: 0
+                      FontColor: #FFFFFFFF pro: #FFFFFFFF ForegroundColor: Na TextColorFlagByUser: Na
+                      FontSize: 56.00px pro: 16.00fp actual: 56.000000
+                      MaxFontSize: 16.00fp pro: 16.00fp MinFontSize: 9.00fp pro: 9.00fp
+                      FontWeight: 500 pro: 500 EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                      maxLines: 1 pro: 1 BaselineOffset: 0.00px pro: Na
+                      TextIndent: 0.00px pro: Na
+                      fontFamily: HarmonyOS Sans pro: Na
+                      LetterSpacing: 0.00px pro: Na
+                      TextOverflow: ELLIPSIS pro: ELLIPSIS
+                      TextAlign: START pro: START
+                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                      LineBreakStrategy: GREEDY pro: Na
+                      SymbolColorList:  prop: Na
+                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                      animatableTextColor: #FFFFFFFF
+                      onlyTextColorAnimation: 0
+                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                      Paragraphs num: 1
+                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                      -----DumpScaleInfo-----
+                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                      HalfLeading: NA
+                      -----TextEngine paragraphs_ info-----
+                      contentRect :RectT (0.00, 0.00) - [217.00 x 66.00]
+                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:8,State:Drawn,TextDraw:F,Run0 glyph sz:8,rng[0-8),Blk0 rng[0-8),sz:56,clr:ffffffff,ht:0,wt:500,wd:5,slt:0,Paragraph glyph sz:8,L0 run rng:0-0]
+                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                      GetTextWidth:216.551987 GetHeight:66.000000 GetMaxWidth:217.000000 GetMaxIntrinsicWidth:216.551987
+                      GetLineCount:1 GetLongestLine:216.551987 GetLongestLineWithIndent:216.551987
+                      spans size :0
+                      paragraphs size:1
+                      paragraph: Click Me; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:1;align:START;isEndAddParagraphSpacing:0
+                      ------------start print rsNode
+                      CanvasNode[94025424044049] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[56.0 37.0 217.0 66.0] Frame[56.0 37.0 217.0 66.0]
+              |-> List childSize:1
+                  | ID: 17
+                  | Depth: 8
+                  | InstanceId: 100000
+                  | AccessibilityId: 16
+                  | ShouldRerender: 1
+                  | FrameRect: RectT (0.00, 276.00) - [1320.00 x 449.00]
+                  | PaintRect without transform: RectT (0.00, 276.00) - [1320.00 x 449.00]
+                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[NA x NA]]
+                  | top: 608.000000 left: 42.000000
+                  | User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[100.00% x NA]]
+                  | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 2426.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[1320.00 x NA]]
+                  | IsOnMaintree: 1
+                  | WidthLayoutPolicy: NA
+                  | ------------start print dragInfo
+                  | Draggable: false UserSet: false CustomerSet: false
+                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                  | ------------end print dragInfo
+                  | FrameProxy: FrameChildNode:[18-0-1,] partFrameNodeChildren:[20,] TotalCount:1
+                  | 
+                  | ------------start print rsNode
+                  | CanvasNode[94025424044050] child[94025424044051 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 276.0 1320.0 449.0] Frame[0.0 276.0 1320.0 449.0]
+                |-> ForEach childSize:1
+                    | ID: 18
+                    | Depth: 9
+                    | InstanceId: 100000
+                    | AccessibilityId: 17
+                    | ShouldRerender: 1
+                  |-> SyntaxItem childSize:1
+                      | ID: 19
+                      | Depth: 10
+                      | InstanceId: 100000
+                      | AccessibilityId: 18
+                      | ShouldRerender: 1
+                    |-> ListItem childSize:1
+                        | ID: 20
+                        | Depth: 11
+                        | InstanceId: 100000
+                        | AccessibilityId: 19
+                        | ShouldRerender: 1
+                        | FrameRect: RectT (56.00, 42.00) - [1208.00 x 407.00]
+                        | PaintRect without transform: RectT (56.00, 42.00) - [1208.00 x 407.00]
+                        | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1320.00 x 16777216.00]]percentReference: [[1320.00 x 2426.00]]parentIdealSize: [[1320.00 x NA]]selfIdealSize: [[NA x NA]]
+                        | top: 650.000000 left: 98.000000
+                        | BorderRadius: radiusTopLeft: [12.00vp]radiusTopRight: [12.00vp]radiusBottomLeft: [12.00vp]radiusBottomRight: [12.00vp]
+                        | Margin: [16.00vp,16.00vp,12.00vp,NA]
+                        | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                        | IsOnMaintree: 1
+                        | ------------start print dragInfo
+                        | Draggable: false UserSet: false CustomerSet: false
+                        | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                        | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                        | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                        | ------------end print dragInfo
+                        | FrameProxy: FrameChildNode:[21-0-1,] partFrameNodeChildren:[21,] TotalCount:1
+                        | 
+                        | ------------start print rsNode
+                        | CanvasNode[94025424044051] child[94025424044053 94025424044054 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[56.0 42.0 1208.0 407.0] Frame[56.0 42.0 1208.0 407.0], BackgroundColor[#00000000]
+                      |-> Column childSize:2
+                          | ID: 21
+                          | Depth: 12
+                          | InstanceId: 100000
+                          | AccessibilityId: 20
+                          | ShouldRerender: 1
+                          | FrameRect: RectT (0.00, 0.00) - [1208.00 x 407.00]
+                          | PaintRect without transform: RectT (0.00, 0.00) - [1208.00 x 407.00]
+                          | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                          | top: 650.000000 left: 98.000000
+                          | User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[100.00% x NA]]
+                          | ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[1208.00 x NA]]
+                          | IsOnMaintree: 1
+                          | WidthLayoutPolicy: NA
+                          | ------------start print dragInfo
+                          | Draggable: false UserSet: false CustomerSet: false
+                          | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                          | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                          | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                          | ------------end print dragInfo
+                          | FrameProxy: FrameChildNode:[22-0-1,23-1-1,] partFrameNodeChildren:[22,23,] TotalCount:2
+                          | 
+                          | FlexMeasureLayoutPaired: 1
+                          | FlexFrontSpace: 0.000000 FlexBetweenSpace: 0.000000
+                          | ------------start print rsNode
+                          | CanvasNode[94025424044052] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1208.0 407.0] Frame[0.0 0.0 1208.0 407.0]
+                        |-> Text childSize:0
+                              ID: 22
+                              Depth: 13
+                              InstanceId: 100000
+                              AccessibilityId: 21
+                              ShouldRerender: 1
+                              FrameRect: RectT (0.00, 0.00) - [1208.00 x 77.00]
+                              PaintRect without transform: RectT (0.00, 0.00) - [1208.00 x 77.00]
+                              ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                              top: 650.000000 left: 98.000000
+                              User defined constraint: minSize: [NA]maxSize: [NA]selfIdealSize: [[100.00% x NA]]
+                              ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[1208.00 x NA]]
+                              IsOnMaintree: 1
+                              WidthLayoutPolicy: NA
+                              ------------start print dragInfo
+                              Draggable: true UserSet: true CustomerSet: false
+                              DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                              Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                              DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                              ------------end print dragInfo
+                              LayoutInfo: Alignment (-1.0, 0.0),
+                              
+                              frameRecord: NA
+                              time: 1782486791788
+                              Content: test_suite
+                              isSpanStringMode: 0
+                              externalParagraph: 0
+                              FontColor: #FF000000 pro: #FF000000 ForegroundColor: #FF000000 TextColorFlagByUser: 1
+                              FontSize: 24.00fp pro: 24.00fp actual: 84.000000
+                              MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                              FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                              LineHeight: 22.00fp pro: 22.00fp LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                              maxLines: 3 pro: 3 BaselineOffset: 0.00px pro: Na
+                              TextIndent: 0.00px pro: Na
+                              fontFamily: HarmonyOS Sans pro: Na
+                              LetterSpacing: 0.00px pro: Na
+                              TextOverflow: ELLIPSIS pro: ELLIPSIS
+                              TextAlign: START pro: START
+                              WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                              LineBreakStrategy: GREEDY pro: Na
+                              SymbolColorList:  prop: Na
+                              CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                              Decoration: SOLID NONE #FF000000 self: Na Na Na
+                              animatableTextColor: #FF000000
+                              onlyTextColorAnimation: 0
+                              HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                              Paragraphs num: 1
+                              PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                              -----DumpScaleInfo-----
+                              fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                              minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                              HalfLeading: NA
+                              -----TextEngine paragraphs_ info-----
+                              contentRect :RectT (0.00, 0.00) - [1208.00 x 77.00]
+                              from TextEngine paragraphs_ info :[Paragraph dump:Text sz:10,State:Drawn,TextDraw:F,Run0 glyph sz:10,rng[0-10),Blk0 rng[0-10),sz:84,clr:ff000000,ht:0.916667,wt:400,wd:5,slt:0,Paragraph glyph sz:10,L0 run rng:0-0]
+                              DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                              GetTextWidth:366.996460 GetHeight:77.000000 GetMaxWidth:1208.000000 GetMaxIntrinsicWidth:366.996460
+                              GetLineCount:1 GetLongestLine:366.996460 GetLongestLineWithIndent:366.996460
+                              spans size :0
+                              paragraphs size:1
+                              paragraph: test_suite; direction:LTR;fontlocate:;fontSize:84.000000;maxLines:3;align:START;isEndAddParagraphSpacing:0
+                              ------------start print rsNode
+                              CanvasNode[94025424044053] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 1208.0 77.0] Frame[0.0 0.0 1208.0 77.0], Alpha[0.9]
+                              Alpha:0.900000
+                        |-> List childSize:1
+                            | ID: 23
+                            | Depth: 13
+                            | InstanceId: 100000
+                            | AccessibilityId: 22
+                            | ShouldRerender: 1
+                            | FrameRect: RectT (0.00, 77.00) - [1208.00 x 330.00]
+                            | PaintRect without transform: RectT (0.00, 77.00) - [1208.00 x 330.00]
+                            | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777174.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                            | top: 727.000000 left: 98.000000
+                            | IsOnMaintree: 1
+                            | ------------start print dragInfo
+                            | Draggable: false UserSet: false CustomerSet: false
+                            | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                            | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                            | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                            | ------------end print dragInfo
+                            | FrameProxy: FrameChildNode:[24-0-5,] partFrameNodeChildren:[26,28,30,32,34,] TotalCount:5
+                            | 
+                            | ------------start print rsNode
+                            | CanvasNode[94025424044054] child[94025424044060 94025424044056 94025424044057 94025424044058 94025424044059 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 77.0 1208.0 330.0] Frame[0.0 77.0 1208.0 330.0]
+                          |-> ForEach childSize:5
+                              | ID: 24
+                              | Depth: 14
+                              | InstanceId: 100000
+                              | AccessibilityId: 23
+                              | ShouldRerender: 1
+                            |-> SyntaxItem childSize:1
+                                | ID: 25
+                                | Depth: 15
+                                | InstanceId: 100000
+                                | AccessibilityId: 24
+                                | ShouldRerender: 1
+                              |-> ListItem childSize:1
+                                  | ID: 26
+                                  | Depth: 16
+                                  | InstanceId: 100000
+                                  | AccessibilityId: 25
+                                  | ShouldRerender: 1
+                                  | FrameRect: RectT (0.00, 0.00) - [791.00 x 66.00]
+                                  | PaintRect without transform: RectT (0.00, 0.00) - [791.00 x 66.00]
+                                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                                  | top: 727.000000 left: 98.000000
+                                  | IsOnMaintree: 1
+                                  | ------------start print dragInfo
+                                  | Draggable: false UserSet: false CustomerSet: false
+                                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                  | ------------end print dragInfo
+                                  | FrameProxy: FrameChildNode:[35-0-1,] partFrameNodeChildren:[35,] TotalCount:1
+                                  | 
+                                  | ------------start print rsNode
+                                  | CanvasNode[94025424044055] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 0.0 791.0 66.0] Frame[0.0 0.0 791.0 66.0], BackgroundColor[#00000000]
+                                |-> Text childSize:0
+                                      ID: 35
+                                      Depth: 17
+                                      InstanceId: 100000
+                                      AccessibilityId: 34
+                                      ShouldRerender: 1
+                                      FrameRect: RectT (84.00, 0.00) - [707.00 x 66.00]
+                                      PaintRect without transform: RectT (84.00, 0.00) - [707.00 x 66.00]
+                                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      top: 727.000000 left: 182.000000
+                                      Margin: [24.00vp,NA,NA,NA]
+                                      ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1124.00 x 16777216.00]]percentReference: [[1124.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      IsOnMaintree: 1
+                                      ------------start print dragInfo
+                                      Draggable: true UserSet: true CustomerSet: false
+                                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                      ------------end print dragInfo
+                                      LayoutInfo: Alignment (-1.0, 0.0),
+                                      
+                                      frameRecord: NA
+                                      time: 1782486791790
+                                      Content: ComponentNoReusableTest
+                                      isSpanStringMode: 0
+                                      externalParagraph: 0
+                                      FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                                      FontSize: 16.00fp pro: Na actual: 56.000000
+                                      MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                                      FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                                      maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                                      TextIndent: 0.00px pro: Na
+                                      fontFamily: HarmonyOS Sans pro: Na
+                                      LetterSpacing: 0.00px pro: Na
+                                      TextOverflow: CLIP pro: Na
+                                      TextAlign: START pro: START
+                                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                                      LineBreakStrategy: GREEDY pro: Na
+                                      SymbolColorList:  prop: Na
+                                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                                      animatableTextColor: #CE000000
+                                      onlyTextColorAnimation: 0
+                                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                                      Paragraphs num: 1
+                                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                                      -----DumpScaleInfo-----
+                                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                                      HalfLeading: NA
+                                      -----TextEngine paragraphs_ info-----
+                                      contentRect :RectT (0.00, 0.00) - [707.00 x 66.00]
+                                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:23,State:Drawn,TextDraw:F,Run0 glyph sz:23,rng[0-23),Blk0 rng[0-23),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:23,L0 run rng:0-0]
+                                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                                      GetTextWidth:706.439941 GetHeight:66.000000 GetMaxWidth:707.000000 GetMaxIntrinsicWidth:706.439941
+                                      GetLineCount:1 GetLongestLine:706.439941 GetLongestLineWithIndent:706.439941
+                                      spans size :0
+                                      paragraphs size:1
+                                      paragraph: ComponentNoReusableTest; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                                      ------------start print rsNode
+                                      CanvasNode[94025424044060] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[84.0 0.0 707.0 66.0] Frame[84.0 0.0 707.0 66.0]
+                            |-> SyntaxItem childSize:1
+                                | ID: 27
+                                | Depth: 15
+                                | InstanceId: 100000
+                                | AccessibilityId: 26
+                                | ShouldRerender: 1
+                              |-> ListItem childSize:1
+                                  | ID: 28
+                                  | Depth: 16
+                                  | InstanceId: 100000
+                                  | AccessibilityId: 27
+                                  | ShouldRerender: 1
+                                  | FrameRect: RectT (0.00, 66.00) - [716.00 x 66.00]
+                                  | PaintRect without transform: RectT (0.00, 66.00) - [716.00 x 66.00]
+                                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                                  | top: 793.000000 left: 98.000000
+                                  | IsOnMaintree: 1
+                                  | ------------start print dragInfo
+                                  | Draggable: false UserSet: false CustomerSet: false
+                                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                  | ------------end print dragInfo
+                                  | FrameProxy: FrameChildNode:[36-0-1,] partFrameNodeChildren:[36,] TotalCount:1
+                                  | 
+                                  | ------------start print rsNode
+                                  | CanvasNode[94025424044056] child[94025424044061 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 66.0 716.0 66.0] Frame[0.0 66.0 716.0 66.0], BackgroundColor[#00000000]
+                                |-> Text childSize:0
+                                      ID: 36
+                                      Depth: 17
+                                      InstanceId: 100000
+                                      AccessibilityId: 35
+                                      ShouldRerender: 1
+                                      FrameRect: RectT (84.00, 0.00) - [632.00 x 66.00]
+                                      PaintRect without transform: RectT (84.00, 0.00) - [632.00 x 66.00]
+                                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      top: 793.000000 left: 182.000000
+                                      Margin: [24.00vp,NA,NA,NA]
+                                      ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1124.00 x 16777216.00]]percentReference: [[1124.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      IsOnMaintree: 1
+                                      ------------start print dragInfo
+                                      Draggable: true UserSet: true CustomerSet: false
+                                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                      ------------end print dragInfo
+                                      LayoutInfo: Alignment (-1.0, 0.0),
+                                      
+                                      frameRecord: NA
+                                      time: 1782486791790
+                                      Content: ComponentReusableTest
+                                      isSpanStringMode: 0
+                                      externalParagraph: 0
+                                      FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                                      FontSize: 16.00fp pro: Na actual: 56.000000
+                                      MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                                      FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                                      maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                                      TextIndent: 0.00px pro: Na
+                                      fontFamily: HarmonyOS Sans pro: Na
+                                      LetterSpacing: 0.00px pro: Na
+                                      TextOverflow: CLIP pro: Na
+                                      TextAlign: START pro: START
+                                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                                      LineBreakStrategy: GREEDY pro: Na
+                                      SymbolColorList:  prop: Na
+                                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                                      animatableTextColor: #CE000000
+                                      onlyTextColorAnimation: 0
+                                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                                      Paragraphs num: 1
+                                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                                      -----DumpScaleInfo-----
+                                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                                      HalfLeading: NA
+                                      -----TextEngine paragraphs_ info-----
+                                      contentRect :RectT (0.00, 0.00) - [632.00 x 66.00]
+                                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:21,State:Drawn,TextDraw:F,Run0 glyph sz:21,rng[0-21),Blk0 rng[0-21),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:21,L0 run rng:0-0]
+                                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                                      GetTextWidth:631.904053 GetHeight:66.000000 GetMaxWidth:632.000000 GetMaxIntrinsicWidth:631.904053
+                                      GetLineCount:1 GetLongestLine:631.904053 GetLongestLineWithIndent:631.904053
+                                      spans size :0
+                                      paragraphs size:1
+                                      paragraph: ComponentReusableTest; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                                      ------------start print rsNode
+                                      CanvasNode[94025424044061] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[84.0 0.0 632.0 66.0] Frame[84.0 0.0 632.0 66.0]
+                            |-> SyntaxItem childSize:1
+                                | ID: 29
+                                | Depth: 15
+                                | InstanceId: 100000
+                                | AccessibilityId: 28
+                                | ShouldRerender: 1
+                              |-> ListItem childSize:1
+                                  | ID: 30
+                                  | Depth: 16
+                                  | InstanceId: 100000
+                                  | AccessibilityId: 29
+                                  | ShouldRerender: 1
+                                  | FrameRect: RectT (0.00, 132.00) - [425.00 x 66.00]
+                                  | PaintRect without transform: RectT (0.00, 132.00) - [425.00 x 66.00]
+                                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                                  | top: 859.000000 left: 98.000000
+                                  | IsOnMaintree: 1
+                                  | ------------start print dragInfo
+                                  | Draggable: false UserSet: false CustomerSet: false
+                                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                  | ------------end print dragInfo
+                                  | FrameProxy: FrameChildNode:[37-0-1,] partFrameNodeChildren:[37,] TotalCount:1
+                                  | 
+                                  | ------------start print rsNode
+                                  | CanvasNode[94025424044057] child[94025424044062 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 132.0 425.0 66.0] Frame[0.0 132.0 425.0 66.0], BackgroundColor[#00000000]
+                                |-> Text childSize:0
+                                      ID: 37
+                                      Depth: 17
+                                      InstanceId: 100000
+                                      AccessibilityId: 36
+                                      ShouldRerender: 1
+                                      FrameRect: RectT (84.00, 0.00) - [341.00 x 66.00]
+                                      PaintRect without transform: RectT (84.00, 0.00) - [341.00 x 66.00]
+                                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      top: 859.000000 left: 182.000000
+                                      Margin: [24.00vp,NA,NA,NA]
+                                      ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1124.00 x 16777216.00]]percentReference: [[1124.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      IsOnMaintree: 1
+                                      ------------start print dragInfo
+                                      Draggable: true UserSet: true CustomerSet: false
+                                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                      ------------end print dragInfo
+                                      LayoutInfo: Alignment (-1.0, 0.0),
+                                      
+                                      frameRecord: NA
+                                      time: 1782486791790
+                                      Content: FuncCallsTest
+                                      isSpanStringMode: 0
+                                      externalParagraph: 0
+                                      FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                                      FontSize: 16.00fp pro: Na actual: 56.000000
+                                      MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                                      FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                                      maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                                      TextIndent: 0.00px pro: Na
+                                      fontFamily: HarmonyOS Sans pro: Na
+                                      LetterSpacing: 0.00px pro: Na
+                                      TextOverflow: CLIP pro: Na
+                                      TextAlign: START pro: START
+                                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                                      LineBreakStrategy: GREEDY pro: Na
+                                      SymbolColorList:  prop: Na
+                                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                                      animatableTextColor: #CE000000
+                                      onlyTextColorAnimation: 0
+                                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                                      Paragraphs num: 1
+                                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                                      -----DumpScaleInfo-----
+                                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                                      HalfLeading: NA
+                                      -----TextEngine paragraphs_ info-----
+                                      contentRect :RectT (0.00, 0.00) - [341.00 x 66.00]
+                                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:13,State:Drawn,TextDraw:F,Run0 glyph sz:13,rng[0-13),Blk0 rng[0-13),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:13,L0 run rng:0-0]
+                                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                                      GetTextWidth:340.871979 GetHeight:66.000000 GetMaxWidth:341.000000 GetMaxIntrinsicWidth:340.871979
+                                      GetLineCount:1 GetLongestLine:340.871979 GetLongestLineWithIndent:340.871979
+                                      spans size :0
+                                      paragraphs size:1
+                                      paragraph: FuncCallsTest; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                                      ------------start print rsNode
+                                      CanvasNode[94025424044062] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[84.0 0.0 341.0 66.0] Frame[84.0 0.0 341.0 66.0]
+                            |-> SyntaxItem childSize:1
+                                | ID: 31
+                                | Depth: 15
+                                | InstanceId: 100000
+                                | AccessibilityId: 30
+                                | ShouldRerender: 1
+                              |-> ListItem childSize:1
+                                  | ID: 32
+                                  | Depth: 16
+                                  | InstanceId: 100000
+                                  | AccessibilityId: 31
+                                  | ShouldRerender: 1
+                                  | FrameRect: RectT (0.00, 198.00) - [658.00 x 66.00]
+                                  | PaintRect without transform: RectT (0.00, 198.00) - [658.00 x 66.00]
+                                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                                  | top: 925.000000 left: 98.000000
+                                  | IsOnMaintree: 1
+                                  | ------------start print dragInfo
+                                  | Draggable: false UserSet: false CustomerSet: false
+                                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                  | ------------end print dragInfo
+                                  | FrameProxy: FrameChildNode:[38-0-1,] partFrameNodeChildren:[38,] TotalCount:1
+                                  | 
+                                  | ------------start print rsNode
+                                  | CanvasNode[94025424044058] child[94025424044063 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 198.0 658.0 66.0] Frame[0.0 198.0 658.0 66.0], BackgroundColor[#00000000]
+                                |-> Text childSize:0
+                                      ID: 38
+                                      Depth: 17
+                                      InstanceId: 100000
+                                      AccessibilityId: 37
+                                      ShouldRerender: 1
+                                      FrameRect: RectT (84.00, 0.00) - [574.00 x 66.00]
+                                      PaintRect without transform: RectT (84.00, 0.00) - [574.00 x 66.00]
+                                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      top: 925.000000 left: 182.000000
+                                      Margin: [24.00vp,NA,NA,NA]
+                                      ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1124.00 x 16777216.00]]percentReference: [[1124.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      IsOnMaintree: 1
+                                      ------------start print dragInfo
+                                      Draggable: true UserSet: true CustomerSet: false
+                                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                      ------------end print dragInfo
+                                      LayoutInfo: Alignment (-1.0, 0.0),
+                                      
+                                      frameRecord: NA
+                                      time: 1782486791791
+                                      Content: ImageKnifeDefaultTest
+                                      isSpanStringMode: 0
+                                      externalParagraph: 0
+                                      FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                                      FontSize: 16.00fp pro: Na actual: 56.000000
+                                      MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                                      FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                                      maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                                      TextIndent: 0.00px pro: Na
+                                      fontFamily: HarmonyOS Sans pro: Na
+                                      LetterSpacing: 0.00px pro: Na
+                                      TextOverflow: CLIP pro: Na
+                                      TextAlign: START pro: START
+                                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                                      LineBreakStrategy: GREEDY pro: Na
+                                      SymbolColorList:  prop: Na
+                                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                                      animatableTextColor: #CE000000
+                                      onlyTextColorAnimation: 0
+                                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                                      Paragraphs num: 1
+                                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                                      -----DumpScaleInfo-----
+                                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                                      HalfLeading: NA
+                                      -----TextEngine paragraphs_ info-----
+                                      contentRect :RectT (0.00, 0.00) - [574.00 x 66.00]
+                                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:21,State:Drawn,TextDraw:F,Run0 glyph sz:21,rng[0-21),Blk0 rng[0-21),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:21,L0 run rng:0-0]
+                                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                                      GetTextWidth:573.943970 GetHeight:66.000000 GetMaxWidth:574.000000 GetMaxIntrinsicWidth:573.943970
+                                      GetLineCount:1 GetLongestLine:573.943970 GetLongestLineWithIndent:573.943970
+                                      spans size :0
+                                      paragraphs size:1
+                                      paragraph: ImageKnifeDefaultTest; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                                      ------------start print rsNode
+                                      CanvasNode[94025424044063] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[84.0 0.0 574.0 66.0] Frame[84.0 0.0 574.0 66.0]
+                            |-> SyntaxItem childSize:1
+                                | ID: 33
+                                | Depth: 15
+                                | InstanceId: 100000
+                                | AccessibilityId: 32
+                                | ShouldRerender: 1
+                              |-> ListItem childSize:1
+                                  | ID: 34
+                                  | Depth: 16
+                                  | InstanceId: 100000
+                                  | AccessibilityId: 33
+                                  | ShouldRerender: 1
+                                  | FrameRect: RectT (0.00, 264.00) - [858.00 x 66.00]
+                                  | PaintRect without transform: RectT (0.00, 264.00) - [858.00 x 66.00]
+                                  | ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[1208.00 x NA]]selfIdealSize: [[NA x NA]]
+                                  | top: 991.000000 left: 98.000000
+                                  | IsOnMaintree: 1
+                                  | ------------start print dragInfo
+                                  | Draggable: false UserSet: false CustomerSet: false
+                                  | DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                  | Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                  | DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                  | ------------end print dragInfo
+                                  | FrameProxy: FrameChildNode:[39-0-1,] partFrameNodeChildren:[39,] TotalCount:1
+                                  | 
+                                  | ------------start print rsNode
+                                  | CanvasNode[94025424044059] child[94025424044064 ] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 264.0 858.0 66.0] Frame[0.0 264.0 858.0 66.0], BackgroundColor[#00000000]
+                                |-> Text childSize:0
+                                      ID: 39
+                                      Depth: 17
+                                      InstanceId: 100000
+                                      AccessibilityId: 38
+                                      ShouldRerender: 1
+                                      FrameRect: RectT (84.00, 0.00) - [774.00 x 66.00]
+                                      PaintRect without transform: RectT (84.00, 0.00) - [774.00 x 66.00]
+                                      ParentLayoutConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1208.00 x 16777216.00]]percentReference: [[1208.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      top: 991.000000 left: 182.000000
+                                      Margin: [24.00vp,NA,NA,NA]
+                                      ContentConstraint: minSize: [[0.00 x 0.00]]maxSize: [[1124.00 x 16777216.00]]percentReference: [[1124.00 x 2384.00]]parentIdealSize: [[NA x NA]]selfIdealSize: [[NA x NA]]
+                                      IsOnMaintree: 1
+                                      ------------start print dragInfo
+                                      Draggable: true UserSet: true CustomerSet: false
+                                      DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                                      Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                                      DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                                      ------------end print dragInfo
+                                      LayoutInfo: Alignment (-1.0, 0.0),
+                                      
+                                      frameRecord: NA
+                                      time: 1782486791791
+                                      Content: ImageKnifeDownSamplingTest
+                                      isSpanStringMode: 0
+                                      externalParagraph: 0
+                                      FontColor: #CE000000 pro: Na ForegroundColor: Na TextColorFlagByUser: Na
+                                      FontSize: 16.00fp pro: Na actual: 56.000000
+                                      MaxFontSize: 0.00px pro: Na MinFontSize: 0.00px pro: Na
+                                      FontWeight: normal pro: Na EnableVariableFontWeight: 0 pro: Na VariableFontWeight: 0 pro: Na FontStyle: NORMAL
+                                      LineHeight: 0.00px pro: Na LineSpacing: 0.00vp pro: Na isOnlyBetweenLines: false pro: Na
+                                      maxLines: 4294967295 pro: Na BaselineOffset: 0.00px pro: Na
+                                      TextIndent: 0.00px pro: Na
+                                      fontFamily: HarmonyOS Sans pro: Na
+                                      LetterSpacing: 0.00px pro: Na
+                                      TextOverflow: CLIP pro: Na
+                                      TextAlign: START pro: START
+                                      WordBreak: BREAK_WORD TextCase: NORMAL EllipsisMode: TAIL
+                                      LineBreakStrategy: GREEDY pro: Na
+                                      SymbolColorList:  prop: Na
+                                      CopyOption: None pro: Na SelectableMode:SELECTABLE_UNFOCUSABLE
+                                      Decoration: SOLID NONE #FF000000 self: Na Na Na
+                                      animatableTextColor: #CE000000
+                                      onlyTextColorAnimation: 0
+                                      HeightAdaptivePolicy: TextHeightAdaptivePolicy.MAX_LINES_FIRST
+                                      Paragraphs num: 1
+                                      PaintInfo: ContentOffset:Offset (0.00, 0.00)
+                                      -----DumpScaleInfo-----
+                                      fontScale: 1.000000, fontWeightScale: 1.000000, IsFollowSystem: 0, maxFontScale: 2147483648.000000, ConfigHalfLeading: 0
+                                      minFontScale: 0.000000, maxFontScale: 2147483648.000000
+                                      HalfLeading: NA
+                                      -----TextEngine paragraphs_ info-----
+                                      contentRect :RectT (0.00, 0.00) - [774.00 x 66.00]
+                                      from TextEngine paragraphs_ info :[Paragraph dump:Text sz:26,State:Drawn,TextDraw:F,Run0 glyph sz:26,rng[0-26),Blk0 rng[0-26),sz:56,clr:ce000000,ht:0,wt:400,wd:5,slt:0,Paragraph glyph sz:26,L0 run rng:0-0]
+                                      DidExceedMaxLines:0 DidExceedMaxLinesInner:0
+                                      GetTextWidth:773.527954 GetHeight:66.000000 GetMaxWidth:774.000000 GetMaxIntrinsicWidth:773.527954
+                                      GetLineCount:1 GetLongestLine:773.527954 GetLongestLineWithIndent:773.527954
+                                      spans size :0
+                                      paragraphs size:1
+                                      paragraph: ImageKnifeDownSamplingTest; direction:LTR;fontlocate:;fontSize:56.000000;maxLines:4294967295;align:START;isEndAddParagraphSpacing:0
+                                      ------------start print rsNode
+                                      CanvasNode[94025424044064] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[84.0 0.0 774.0 66.0] Frame[84.0 0.0 774.0 66.0]
+          |-> ToolBar childSize:0
+                ID: 10
+                Depth: 6
+                InstanceId: 100000
+                AccessibilityId: 9
+                ShouldRerender: 1
+                FrameRect: RectT (0.00, 0.00) - [0.00 x 0.00]
+                PaintRect without transform: RectT (0.00, 136.00) - [0.00 x 0.00]
+                BackgroundColor: #F2F1F3F5
+                top: 0.000000 left: 0.000000
+                Visible: 2
+                SafeAreaExpandOpts: type:SAFE_AREA_TYPE_OTHERS_3, edges: SAFE_AREA_EDGE_BOTTOM,hostPageId: 1
+                selfAdjust: RectT (0.00, 136.00) - [0.00 x 0.00],parentAdjust: RectT (0.00, 136.00) - [0.00 x 0.00]
+                IsOnMaintree: 1
+                ------------start print dragInfo
+                Draggable: false UserSet: false CustomerSet: false
+                DragPreview: Has customNode: NO Has pixelMap: NO extraInfo:  inspectorId: 
+                Event: OnDragStart: NO OnDragEnter: NO OnDragLeave: NO OnDragMove: NO OnDrop: NO OnDragEnd: NO
+                DefaultOnDragStart: NO CustomerOnDragEnter: NO CustomerOnDragLeave: NO CustomerOnDragMove: NO CustomerOnDrop: NO CustomerOnDragEnd: NO
+                ------------end print dragInfo
+                
+                FlexMeasureLayoutPaired: 0
+                FlexFrontSpace: 0.000000 FlexBetweenSpace: 0.000000
+                ------------start print rsNode
+                CanvasNode[94025424044043] child[] token:94025424044033 modifierExtractor rsUIContext token is 94025424044033node Is 1 Bounds[0.0 136.0 0.0 0.0] Frame[0.0 136.0 0.0 0.0], BackgroundColor[#F2F1F3F5]
+

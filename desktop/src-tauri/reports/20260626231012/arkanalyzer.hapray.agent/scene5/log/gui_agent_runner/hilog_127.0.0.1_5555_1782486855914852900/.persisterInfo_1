@@ -1,0 +1,566 @@
+06-26 23:14:17.799   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.799   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.800   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.800   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.800   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.818   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.818   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.818   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.834   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.834   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.834   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.845   133  1042 I C01800/SAMGR: NF SA:65962,842_19949
+06-26 23:14:17.851   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.851   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.855  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:14:17.862   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.862   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.862   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.863   793  1624 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:14:17.863   793  1624 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:14:17.863   463  1553 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:14:17.863   463  1553 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:14:17.863   463  1553 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:14:17.863   463  1553 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:14:17.866  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:14:17.922   267   467 I C02805/InputKeyFlow: [][DumpInner:334] virtio touchscreen, TW: 1169166338, first: 2405-(2026-06-26 23:14:16.837ms), 2406, count: 2
+06-26 23:14:17.929   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.929   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.943   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.943   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.944   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.946   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.946   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.960   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.960   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.960   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:18.047   133  1042 I C01800/SAMGR: NF SA:65962,842_19950
+06-26 23:14:18.047   842   867 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:14:18.047   842   867 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:14:18.076  3054 24848 W C01719/ffrt: 15:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard,Tid:10838,Qos:3,CWorker:5,EWorker:3,SWorker:2,TaskType:0,timeout:1s
+06-26 23:14:18.091  3054 24848 W C01719/ffrt: 16:RecordSymbolAndBacktrace:405 Tid:10838, Name:OS_FFRT_3_28
+06-26 23:14:18.091  3054 24848 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:14:18.091  3054 24848 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:14:18.091  3054 24848 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:14:18.091  3054 24848 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+reen: [SCBKeyboardAnimate] translate: 0, keyboardOffset: 0, isActive: true, animCnt: 1
+06-26 23:14:17.057  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 4, name: AboveSpecificScene, isActive: true
+06-26 23:14:17.057  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 2, name: BelowSpecificScene, isActive: true
+06-26 23:14:17.057  3418  3418 I A000ff/HMKeyboard_NormalKbdManager: this.getKeyboardHeight = 841.75,
+06-26 23:14:17.057  3418  3418 I A000ff/HMKeyboard_NormalKbdManager:       this.getKeyboardMarginBottom = 0
+06-26 23:14:17.057  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 6, name: AboveFloatContainerScene, isActive: true
+06-26 23:14:17.057  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : kbdMarginLeft = 0, kbdMarginRight = 0, keyboardMainHeight = 193.14285714285714, this.keyLeftMargin = 5.571428571428571, this.keyTopMargin = 5.571428571428571, keyboardWidth = 377.14285714285717, keyboardMainWidth = 377.14285714285717, keyboardLeftMargin = 2.7857142857142856, keyboardBottomMargin = 4.642857142857143
+06-26 23:14:17.057  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : this.keyHeight = 41.785714285714285, this.baseKeyWidth = 69.85714285714286, this.kbdHalfWidth = 0, kbdCenterSpace = 0
+06-26 23:14:17.058  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : current enterKeyType is 6
+06-26 23:14:17.058  3418  3418 I A000ff/HMKeyboard_EngineTool: setKbdSizeAndKeyLocation call.
+06-26 23:14:17.058  3054  3054 I A04200/WINDOW: SCBScene: [SCBKeyboard] callingSession is scene session, callingId: 76
+06-26 23:14:17.058  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: enableShow, newState: 1, name: BelowScenePanel, isActive: true
+06-26 23:14:17.058  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: ShowKeyboard id: 3, name: BelowScenePanel, rect: [0, 1858, 1320, 841]
+06-26 23:14:17.059  3418  3418 I A000ff/HMKeyboard_CanvasPopWindow: initWindow end
+06-26 23:14:17.059  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : this.menuType = 3, this.keyboardType = config/phone/PureNumber.json
+06-26 23:14:17.059   295  3036 E C01700/RSS: [a92abf97490e769] resType:71 not sa report
+06-26 23:14:17.059   295  3036 E C01700/RSS: [a92abf97490e769] ReportData: check report data parcel fail ret=39911426, type=71.
+06-26 23:14:17.059  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:9724, nodeId:9763, sessionId:4
+06-26 23:14:17.059  3418  3494 I C04208/WMSLayout: UpdateRect: id:3 name:softKeyboard1 rect:[0 1677 1320 1179]->[0 0 1320 841] reason:0 displayId:0
+06-26 23:14:17.060  3418  3599 I A000ff/HMKeyboard_EngineWorker: isThumbKbdMode is false, keys lenï¼š0
+06-26 23:14:17.060  3418  3599 I A00000/ohos_jni_EngineHelper: SetProximityInfo, kbdWidth:377, kbdHeight:193, horizontalGap:5, verticalGap:5, isThumbKbdMode:0, num of keys:0
+06-26 23:14:17.060  3418  3599 I A00000/ohos_jni_ProximityInfo: current mkeys is empty
+06-26 23:14:17.060  3418  3599 I A00000/ohos_jni_IntelligentTouchModel: Update touch model state
+06-26 23:14:17.060  3418  3599 I A00000/ohos_jni_EngineHelper: SetProximityInfo end
+06-26 23:14:17.060  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:9763, nodeId:9771, sessionId:3
+06-26 23:14:17.061  3054  3456 I C04208/WMSLayout: UpdateRect: id:4, reason:0 OnBoundsChanged rect:win=[0 1858 1320 998] client=[0 0 0 0]
+06-26 23:14:17.061  3054  3054 W A04200/WINDOW: SCBKeyboardManager: NotifyAnimationSyncCallbacks, callName: 22
+06-26 23:14:17.061  3054  3054 W A04200/WINDOW: SCBKeyboardManager: NotifyAnimationSyncCallbacks, callName: 24
+06-26 23:14:17.061  3054  3054 W A04200/WINDOW: SCBKeyboardManager: NotifyAnimationSyncCallbacks, callName: 26
+06-26 23:14:17.061  3054  3054 I A04200/WINDOW: SCBInputMethodHelper: inputShowCallback isKeyboardShow: true sessionGravity: 1 callingSessionId: 76
+06-26 23:14:17.061  3054  3054 W A04200/WINDOW: SCBKeyboardManager: NotifyAnimationSyncCallbacks, callName: 28
+06-26 23:14:17.061  3054  3456 I C0420b/WMSKeyboard: Close keyboard sync, callingId: 76, isShow: 1, isGravityChanged: 0
+06-26 23:14:17.061  3054  3456 I C0420b/WMSKeyboard: keyboard will show listener is not registered
+06-26 23:14:17.062  3054  3054 I A04200/WINDOW: SCBKeyboardSession: closeKeyboardSyncTransaction id: 3
+06-26 23:14:17.062  3054  3054 I A04200/WINDOW: SCBKeyboardSession: keyboardStateChange, ViewMode: 0,blurHeight: 0,FlowLightMode: 0,GradientMode : 0
+06-26 23:14:17.062  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: ViewMode: 0,blurHeight: 0,FlowLightMode: false,GradientMode : false
+06-26 23:14:17.062  3054  3054 I C0420b/WMSKeyboard: OnKeyboardStateChange: id: 3, state: 2
+06-26 23:14:17.062   842  2026 I C01409/APS_MANAGER: SetScene pkgName = com.ohos.sceneboard, scene = INPUT_METHOD, state = 1
+06-26 23:14:17.062  3054  3054 I A04200/WINDOW: SCBKeyboardPanelSession: setPanelShadow, radius: 0, color :,offsetX: 0, offsetY: 0
+06-26 23:14:17.062   842  2026 W C01409/APS_MANAGER: FrameRateControl removeSceneInfo: unknow scene!
+06-26 23:14:17.063  3054  3054 I A04200/WINDOW: SCBKeyboardSession: Skip state change, sessionState: 2, state: 3
+06-26 23:14:17.063  3054  3054 I A04200/WINDOW: SCBKeyboardSession: keyboardStateChange, ViewMode: 0,blurHeight: 0,FlowLightMode: 0,GradientMode : 0
+06-26 23:14:17.063  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: ViewMode: 0,blurHeight: 0,FlowLightMode: false,GradientMode : false
+06-26 23:14:17.063  3054  3054 I C0420b/WMSKeyboard: OnKeyboardStateChange: id: 3, state: 3
+06-26 23:14:17.063  3054  3054 I A04200/WINDOW: SCBKeyboardSession: onNeedDefaultAnimationFlagChange, state: true
+06-26 23:14:17.064  3054  3054 I A04200/WINDOW: SCBInputMethodHelper: onKeyboardGravityChange 1
+06-26 23:14:17.064  3054  3054 I A04200/WINDOW: SCBKeyboardSession: landscapeKeyboardRect: [350, 592, 2156, 630], portraitKeyboardRect: [0, 1858, 1320, 841], landscapePanelRect: [0, 592, 2856, 728], portraitPanelRect: [0, 1858, 1320, 998], gravity: 1, id: 3, screenId: 0, displayId: 0
+06-26 23:14:17.064  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: onKeyboardRectChange, id: 3, currRect: [0, 1858, 1320, 841]
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: screenProperty.rotation: 0,keyboardPanelSession.isLandscape: false
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: updateKeyboardInfoFromAjustParams, state = 2, isLandScape: false
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: hotAreaKey: fixdefaultportrait
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: this.hotAreaInfo.left: 0,this.hotAreaInfo.right: 0,this.hotAreaInfo.bottom: 45,panelRealHeight: 998
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardManager: updateRectForFingerPrint, raiseOffset0, panelRect: [0, 1858, 1320, 998], rectRaised: [0, 1858, 1320, 998]
+06-26 23:14:17.065  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: updateKeyboardAndPanel,keyboardRect: [0, 1858, 1320, 841], panelRect: [0, 1858, 1320, 998], rectForFingerprint: [0, 1858, 1320, 998], isFloat: false
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: HandleKeyboardRectChange, keyboardRect: [0, 1858, 1320, 841], panelRect: [0, 1858, 1320, 998], rectForFingerprint: [0, 1858, 1320, 998]
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: recalculate panel, keyboardRect: [0, 1858, 1320, 841]
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: RectChangeCallback exists, id: 3, currRect: [0, 1858, 1320, 841], callbackSize: 4
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBKeyboardPanelManager: updateKeyboardInfoFromAjustParams, state = 2, isLandScape: false
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBKeyboardSession: this display is not super fold machine.
+06-26 23:14:17.066  3054  3054 I A04200/WINDOW: SCBKeyboardSession: id:3 updateSizeChangeReason:0
+06-26 23:14:17.067  3054  3054 I C03f01/NAPI: taskpool:: Task PerformTask End: 3338315264
+06-26 23:14:17.068  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 4, name: AboveSpecificScene, isActive: true
+06-26 23:14:17.068  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 2, name: BelowSpecificScene, isActive: true
+06-26 23:14:17.068  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: disableShow, newState: 1, curState: 6, name: AboveFloatContainerScene, isActive: true
+06-26 23:14:17.068  3054  3054 I A04200/WINDOW: SCBScene: [SCBKeyboard] callingSession is scene session, callingId: 76
+06-26 23:14:17.068  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: enableShow, newState: 1, name: BelowScenePanel, isActive: true
+06-26 23:14:17.069  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanel: ShowKeyboard id: 3, name: BelowScenePanel, rect: [0, 1858, 1320, 841]
+06-26 23:14:17.069  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:9724, nodeId:9763, sessionId:4
+06-26 23:14:17.069  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:9763, nodeId:9771, sessionId:3
+06-26 23:14:17.070  3054  3456 I C04208/WMSLayout: UpdateRect: id:3, reason:0 OnBoundsChanged rect:win=[0 0 1320 841] client=[0 0 1320 841]
+06-26 23:14:17.071  3054  3456 I C04208/WMSLayout: UpdateRect: id:4, reason:0 OnBoundsChanged rect:win=[0 1858 1320 998] client=[0 0 0 0]
+06-26 23:14:17.071   295  3036 E C01700/RSS: [a92ab09749117c9] resType:71 not sa report
+06-26 23:14:17.071   295  3036 E C01700/RSS: [a92ab09749117c9] ReportData: check report data parcel fail ret=39911426, type=71.
+06-26 23:14:17.075  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : onReady enter, keyParamArray.length = 17
+06-26 23:14:17.075  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.075  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.075  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.075  3054  3054 I A04200/WINDOW: SCBIMFKeyboardPanelBar: [SCBKeyboard] getRightIcon this.isSmartClicked = false
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 13
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.076  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 13
+06-26 23:14:17.077  3418  3418 I A000ff/HMKeyboard_KeyboardCanvas : keyParam.fontSize is 14.857142857142856
+06-26 23:14:17.077  3418  3418 I C01406/OHOS::RS: RSCanvasDrawingNode::ResetSurface id:14680198218597 width:1320 height:676
+06-26 23:14:17.078  3054  3456 I C04214/WMSPipeLine: UpdateVisibilityInner: id: 3, visibility: 0 -> 1
+06-26 23:14:17.078  3054  3456 I C0420a/WMSLife: The windows of pid 3418 change to visibility.
+06-26 23:14:17.078  3054  3456 I C04217/WMSAttribute: GetSceneSessionPrivacyModeBundles: found privacy win=[76, settings1], display=0
+06-26 23:14:17.078  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:14:17.078  3054  3456 I C04208/WMSLayout: NotifyServerToUpdateRect: id:3, rect:[0 0 1320 841]->[0 1858 1320 841] global=[0 2856 1320 1179] client=[0 0 1320 841]
+06-26 23:14:17.078   793   934 I C01311/AppMS: [window_pid_visibility_changed_listener38]NotifyWindowPidVisibilityChanged called, pid:3418, visibilityState:0.
+06-26 23:14:17.078  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.079  3054  3456 I C04209/WMSImms: PrintAvoidAreaInfo: win 3 dispaly 0 type 3 rect [0 1858 1320 841] bar [0 1858 1320 998]
+06-26 23:14:17.079  3054  3456 I C04214/WMSPipeLine: UpdateVisibilityInner: id: 4, visibility: 0 -> 1
+06-26 23:14:17.079  3054  3456 I C04217/WMSAttribute: GetSceneSessionPrivacyModeBundles: found privacy win=[76, settings1], display=0
+06-26 23:14:17.079  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:14:17.079  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.079  3054  3456 I C04209/WMSImms: GetStatusBarHeight win 76 displayId 0 height 136
+06-26 23:14:17.079  3054  3456 I C0420b/WMSKeyboard: RaiseCallingSession: KeyboardRect: [0 1858 1320 998], callSession OriRect: [0 0 1320 2856], newRect: [0 0 1320 2856], isFloating: 0, oriPosY: 0
+06-26 23:14:17.079  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.079  3418  3494 I C04208/WMSLayout: UpdateRect: id:3 name:softKeyboard1 rect:[0 0 1320 841]->[0 1858 1320 841] reason:0 displayId:0
+06-26 23:14:17.080  3418  3494 I C0420b/WMSKeyboard: NotifyKeyboardPanelInfoChange: isShown: 1, gravity: 1, rect_: [0, 1858, 1320, 998]
+06-26 23:14:17.080  3054  3456 I C0420b/WMSKeyboard: NotifyOccupiedAreaChangeInfo: Calling id: 76, callingSessionRect: [0 0 1320 2856], safeRect: [0 1858 1320 998], textFieldPositionY_: 1116.000000, textFieldHeight_: 215.000000, size of avoidAreas: 0
+06-26 23:14:17.080  3054  3456 I C0420b/WMSKeyboard: CloseRSTransaction: cancelled
+06-26 23:14:17.080  3054  3456 I C01406/OHOS::RS: CloseSyncTransaction syncId:13116830121991
+06-26 23:14:17.080  3054  3456 I C01406/OHOS::RS: InnerCloseSyncTransaction syncId:13116830121991 syncCount: 1
+06-26 23:14:17.080  3054  3456 I C01406/OHOS::RS: ResetSyncTransactionInfo syncId:13116830121991
+06-26 23:14:17.080   724  3039 I C01c10/ImsaKit: line: 179, function: OnRemoteRequest,IMSA, code = 22, callingPid/Uid/timestamp: 3418/20020014/1782486857080
+06-26 23:14:17.080  3054  3456 I C04217/WMSAttribute: GetSceneSessionPrivacyModeBundles: found privacy win=[76, settings1], display=0
+06-26 23:14:17.080  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:14:17.080  3054  3456 I C04209/WMSImms: PrintAvoidAreaInfo: win 2 dispaly 0 type 3 rect [0 0 1320 2856] bar [0 1858 1320 998]
+06-26 23:14:17.080  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 3 area bottom [0 1858 1320 998] .
+06-26 23:14:17.080  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.080  6527  6527 I C0420b/WMSKeyboard: transaction: 1, safeHeight: 998, occupied rect: x 0, y 1858, w 1320, h 998, callingWindowRect: [0 0 1320 2856]
+06-26 23:14:17.080  6527  6527 I C01406/OHOS::RS: BeginSyncTransaction syncId:13116830121991
+06-26 23:14:17.081  3269  3269 I C04209/WMSImms: NotifyAvoidAreaChange: win 1086251020 api 20 type 3 area bottom [0 1858 1320 998] 
+06-26 23:14:17.081  6527  6527 I C04208/WMSLayout: UpdateViewportConfig: Id: 76, reason: 34, windowRect: [0 0 1320 2856], displayOrientation: 0, config[0, 0, 0, 3.500000]
+06-26 23:14:17.081  6527  6527 I C01406/OHOS::RS: CommitSyncTransaction syncId:13116830121991 syncCount: 0 parentPid: 3054
+06-26 23:14:17.081  6527  6527 I C01406/OHOS::RS: ResetSyncTransactionInfo syncId:13116830121991
+06-26 23:14:17.082   793 25075 I C01202/Unordered: Pid 724 publish usual.event.imf.input_panel_status_changed to -1 end(0,0,0,0)
+06-26 23:14:17.082  3054  3456 I C04209/WMSImms: PrintAvoidAreaInfo: win 76 dispaly 0 type 3 rect [0 0 1320 2856] bar [0 1858 1320 998]
+06-26 23:14:17.082  3054  3456 E C04215/WMSHierarchy: SceneZOrderCheckProcess: ZOrderCheck start
+06-26 23:14:17.082   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: SCBKeyboardPanel, id: 13116830121989], on tree: 1, nodeType: 1, uniqueId: 3401614098466, screenNodeId: 3401614098432
+06-26 23:14:17.082   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: softKeyboard1, id: 14680198217730], on tree: 1, nodeType: 1, uniqueId: 3401614098465, screenNodeId: 3401614098432
+06-26 23:14:17.082   792   792 I C01406/RSMainThread: ProcessSyncTransactionCount isNeedCloseSync:1 syncId:13116830121991 parentPid:-1 syncNum:1 subSyncTransactionCounts_.size:1
+06-26 23:14:17.082   792   792 I C01406/RSMainThread: ProcessSyncTransactionCount isNeedCloseSync:0 syncId:13116830121991 parentPid:3054 syncNum:0 subSyncTransactionCounts_.size:0
+06-26 23:14:17.082   792   792 I C01406/RSMainThread: Sync success, syncId:13116830121991
+06-26 23:14:17.082   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.082   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.083   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode::NotifyUIBufferAvailable nodeId = 14680198217730
+06-26 23:14:17.083   209 24807 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 76
+06-26 23:14:17.084  3054  3459 I C0420c/WMSEvent: LogWinInfo: eid:374,size:12,idList:3|0|0|104|3418|3418|1|0,0,1320,841;4|0|0|103|3054|3054|1|0,0,1320,998;7|0|1|100|3054|3054|1;8|0|1|101|3054|3054|1;11|0|0|1|3054|3054|1;13|0|0|2|3054|3054|1;20|0|1|5|3054|3054|1;22|0|0|2200|3054|3054|1;24|0|0|2202|3054|3054|1;29|0|0|4102|3054|3054|2;1169166338|0|0|102.1|23464|23464|1;76|0|0|102|6527|6527|1;1169166338|0,0|1,1|-84,-84,1488,3024
+06-26 23:14:17.084   792   792 I C01406/RSUniRenderVisitor: OcclusionInfo [SCBGestureBack22, 13116830122193, 0], [SCBStatusBar17, 13116830122180, 0], [SCBGestureNavBar15, 13116830122176, 0], [softKeyboard1, 14680198217730, 0], [SCBKeyboardPanel, 13116830121989, 0], [settings1, 28033251541403, 0], [BackgroundBlurView2, 13116830121992, 2], [SCBFormCenter13, 13116830122166, 2], [SCBDesktop6, 13116830122004, 2], [SCBWallpaper5, 13116830121995, 2], 
+06-26 23:14:17.085  3418  3418 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+06-26 23:14:17.085  3418  3418 I C04208/WMSLayout: Resize: Id:5 resize 1320 2856
+06-26 23:14:17.089   267   467 I C02803/InputWindowsManager: [][PrintWindowNavbar:1948] 22|0|2758|1320|98|1,0|0|1320|98
+06-26 23:14:17.090   792   862 I C01406/skia: RSCanvasDrawingRenderNodeDrawable::ResetSurface NodeId[14680198218557] ResetSurface
+06-26 23:14:17.091  6527  6527 W C0390d/AceOverlay: [(100001:100001:scope)] failed to get foldCreaseRegion
+06-26 23:14:17.091  6527  6527 I C03933/AceKeyboard: [(100001:100001:scope)] uiExtension consumed
+06-26 23:14:17.091  6527  6527 I C04209/WMSImms: NotifyAvoidAreaChange: win 76 api 18 type 3 area bottom [0 1858 1320 998] 
+06-26 23:14:17.091  6527  6527 I C04208/WMSLayout: UpdateViewportConfig: Id: 76, reason: 23, windowRect: [0 0 1320 2856], displayOrientation: 0, config[0, 0, 0, 3.500000]
+06-26 23:14:17.091  6527  6527 I C0392a/AceUiExtensionComponent: [(100001:100001:scope)] [@1370][ID: 1] OccupiedArea keyboardHeight = 998, displayOffset = Offset (0.00, 0.00), displayArea = RectT (0.00, 0.00) - [1320.00 x 2856.00], curWindow = Rect (0.00, 0.00) - [1320.00 x 2856.00], persistentid = 1100476420, componentId=1493.
+06-26 23:14:17.091  6527  6527 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 0, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.091  6527  6527 I C0420b/WMSKeyboard: NotifyOccupiedAreaChangeInfo: Calling id: 1100476420, callingSessionRect: [0 0 0 0], safeRect: [0 1858 1320 998], textFieldPositionY_: 1116.000000, textFieldHeight_: 215.000000, size of avoidAreas: 0
+06-26 23:14:17.092  3054  3054 I C0393b/AceWindowScene: [(100000:100000:scope)] subWindowBufferAvailable id: 3, node id: 9771, type: 2105, name: softKeyboard1
+06-26 23:14:17.092 23297 23297 I C0420b/WMSKeyboard: TextFieldPosY: 1116.000000, KeyBoardHeight: 998
+06-26 23:14:17.093   209 24807 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 76, activeWindowId_: -1
+06-26 23:14:17.094 23297 23297 I C04209/WMSImms: NotifyAvoidAreaChange: win 1100476420 api 20 type 3 area bottom [0 1858 1320 998] 
+06-26 23:14:17.094 23297 23297 I C0420d/WMSUiext: OnAvoidAreaChanged: [NAPI]
+06-26 23:14:17.096 23297 23297 I C0420d/WMSUiext: CallJsMethod: methodName=avoidAreaChange
+06-26 23:14:17.096  3054  3456 I C04217/WMSAttribute: Visibility changed, size: 2, WindowVisibilityInfos [name, winId, visibleState]: [SCBKeyboardPanel, 4, 0], [softKeyboard1, 3, 0], 
+06-26 23:14:17.096 23297 23297 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+06-26 23:14:17.096 23297 23297 I C03933/AceKeyboard: [(100000:100000:scope)] uiExtension consumed
+06-26 23:14:17.097  3418  3418 I C04208/WMSLayout: GetSystemSizeLimits: px[6720,6720,0,0], vp[1920,1920,0,0], configMax:1920, vpr:3.500000, winType:2111
+06-26 23:14:17.097  3418  3418 E C04208/WMSLayout: RecalculateLimits: ratio is zero
+06-26 23:14:17.097  3418  3418 I C04208/WMSLayout: Resize: Id:5, state: 1, type: 2111, mode: 102, requestRect: [0 0 1320 2856], windowRect: [0 0 0 0], newRect: [0 0 1320 2856]
+06-26 23:14:17.097  3418  3418 I C04208/WMSLayout: UpdateSessionRect: Rect:[0 0 1320 2856] global:0 isFromMoveToGlobal:0 cfg:
+06-26 23:14:17.097 23297 23297 I C0392a/AceUiExtensionComponent: [(100000:100000:scope)] [@1370][ID: 1] OccupiedArea keyboardHeight = 998, displayOffset = Offset (0.00, 0.00), displayArea = RectT (0.00, 0.00) - [1320.00 x 2856.00], curWindow = Rect (0.00, 0.00) - [1320.00 x 2856.00], persistentid = 1169166338, componentId=508.
+06-26 23:14:17.097 23297 23297 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 0, isPadNotFreeMultiWindow: 0
+06-26 23:14:17.097 23297 23297 I C0420b/WMSKeyboard: NotifyOccupiedAreaChangeInfo: Calling id: 1169166338, callingSessionRect: [0 0 0 0], safeRect: [0 1858 1320 998], textFieldPositionY_: 1116.000000, textFieldHeight_: 215.000000, size of avoidAreas: 0
+06-26 23:14:17.097  3054  3456 I C04208/WMSLayout: UpdateSessionRectInner: Id:5 reason:7->7 cfg: rects:in=[0 0 1320 2856] newReq=[0 0 1320 2856] newWin=[0 0 1320 2856]
+06-26 23:14:17.098  3418  3418 I C01c10/ImsaKit: line: 1660, function: SizeChange,type/flag: 0/0, width/height: 1320/841.
+06-26 23:14:17.098  3418  3418 I C01c10/ImsaKit: line: 135, function: OnSizeChange,sizeChange start. windowId:3, windowSize[1320/841], keyboardArea:[0/0/0/0]
+06-26 23:14:17.098  3418  3418 I C04208/WMSLayout: UpdateViewportConfig: Id: 3, reason: 0, windowRect: [0 0 1320 841], displayOrientation: 0, config[0, 0, 0, 3.500000]
+06-26 23:14:17.098  3418  3418 I A000ff/HMKeyboard_InputPanel: onPanelSizeChange width = 1320, height = 841
+06-26 23:14:17.098  3054  3054 E A04200/WINDOW: [SCBMission]SCBSceneMissionManager: findMainSessionGlobalById error, not exist.
+06-26 23:14:17.098  3054  3054 W A04200/WINDOW: SCBSpecificSession: getParentSession: fail to find containerSession with persistentId: 0
+06-26 23:14:17.098  3054  3054 I A04208/WMSLayout: rectChangeCallback exists, id: 5, reason: 7, rect: [0, 0, 1320, 2856], displayId:-1
+06-26 23:14:17.098  3418  3418 I C01c10/ImsaKit: line: 1660, function: SizeChange,type/flag: 0/0, width/height: 1320/841.
+06-26 23:14:17.098  3418  3418 I C01c10/ImsaKit: line: 135, function: OnSizeChange,sizeChange start. windowId:3, windowSize[1320/841], keyboardArea:[0/0/0/0]
+06-26 23:14:17.098  3054  3054 I A04200/WINDOW: SCBSpecificScene: onSessionRectChange start, id: 5 reason: 7, rect: [0, 0, 1320, 2856], currRect: [0, 0, 1320, 2856]
+06-26 23:14:17.098 23464 24022 W C01719/ffrt: 5:RecordTimeoutTask:323 appevent_refresh|8|2|0|SUB|2026-06-26 23:13:47.093|PND|30|1
+06-26 23:14:17.098  3418  3418 I C04209/WMSImms: NotifyAvoidAreaChange: win 3 api 12 type 3 not supported
+06-26 23:14:17.098  3054  3054 I A04200/WINDOW: SCBSpecificScene: session rect not change
+06-26 23:14:17.098 23464 24022 W C01719/ffrt: 6:RecordTimeoutTask:323 appevent_refresh|7|2|0|CRB|2026-06-26 23:13:47.093|EXE|30|1
+06-26 23:14:17.098  3054  3054 I A04200/WINDOW: SCBSpecificSession: id:5 updateSizeChangeReason:7
+06-26 23:14:17.099 23464 23464 I C04209/WMSImms: NotifyAvoidAreaChange: win 1169166338 api 20 type 3 area bottom [0 1858 1320 998] 
+06-26 23:14:17.099 23464 23464 I C0420d/WMSUiext: OnAvoidAreaChanged: [NAPI]
+06-26 23:14:17.099  3418  3418 I C04208/WMSLayout: UpdateViewportConfig: Id: 3, reason: 0, windowRect: [0 1858 1320 841], displayOrientation: 0, config[0, 0, 0, 3.500000]
+06-26 23:14:17.099 23464 23464 I C0420d/WMSUiext: CallJsMethod: methodName=avoidAreaChange
+06-26 23:14:17.100 23464 23464 I A06666/HWID_668_AccountUtContext: register avoidArea change, type: 3, area: 998
+06-26 23:14:17.100   295 22440 I C01702/CgroupAdjuster: [a92ab1974918715] AdjustProcessGroup for 3054, source : 10
+06-26 23:14:17.100   295 22440 I C01702/CgroupAdjuster: [a92ab2974918878] AdjustProcessGroup for 3418, source : 10
+06-26 23:14:17.100   295 22440 E C01702/CGS: [a92ab2974918878] AddTidToCgroup failed to write; fd = 28, errno = 13
+06-26 23:14:17.100   295 22440 E C01702/CGS: [a92ab2974918878] AddTidToCgroup failed to write; fd = 39, errno = 13
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [OpenQosCtrl]Failed to open qos_ctrl device
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [IsQosHandleOpen]get qosSetHandle_ fail
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [SetQosInternal]qosSetHandle open fail
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [OpenQosCtrl]Failed to open qos_ctrl device
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [IsQosHandleOpen]get qosSetHandle_ fail
+06-26 23:14:17.100   295 24778 E C01704/TagSched: [a92ab2974918878] [SetQosInternal]qosSetHandle open fail
+06-26 23:14:17.100   793 25077 I C01311/AppMS: [ARR2077]wnd call, com.ohos.sceneboard_3054, isEmpty_0, c_2 -> p_0
+06-26 23:14:17.101   793 25077 I C01311/AppMS: [ARR2077]wnd call, com.huawei.hmos.inputmethod_3418, isEmpty_0, c_4 -> p_0
+06-26 23:14:17.102   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.102   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.102  3418  3418 I A000ff/HMKeyboard_InputPanel: onPanelSizeChange width = 1320, height = 841
+06-26 23:14:17.104 23464 23464 I A06666/HWID_668_LayOutUtil: layout is PORTRAIT
+06-26 23:14:17.105   257 25105 I C02699/MM: UpdatePriorityLocked VISB: 3418, 20020014, 50, [(pid=724, suspend=0) ], 11000
+06-26 23:14:17.107   295 22440 I C01702/CgroupAdjuster: [a92ab2974918878] ApplyProcessGroup Set 3418's cgroup from 1 to 4.
+06-26 23:14:17.108   295 22440 I C01706/ueaServer-FrameMsgIntf: [a92ab2974918878] CgroupChanged pid is 3418, uid is 20020014, oldGroup is 1, newGroup is 4
+06-26 23:14:17.108   295 22440 I C01706/ueaServer-IntelliSenseServer: [a92ab2974918878] web test CgroupChange NewForeground uid is 20020014
+06-26 23:14:17.108   295 22440 I C01706/ueaServer-IntelliSenseServer: [a92ab2974918878] [ReportMessage]pid 3418 change to foreground.
+06-26 23:14:17.108   295 22440 E C01706/ueaServer-IntelliSenseServer: [a92ab2974918878] [CreateNewRtgGrp]:fopen file failed, errno = 2
+06-26 23:14:17.108   295 22440 E C01706/ueaServer-IntelliSenseServer: [a92ab2974918878] [TryCreateRtg]: createNewRtgGroup failed! grpId:-1
+06-26 23:14:17.108   295 24778 E C01704/TagSched: [a92ab2974918878] [OpenQosCtrl]Failed to open qos_ctrl device
+06-26 23:14:17.108   295 24778 E C01704/TagSched: [a92ab2974918878] [IsQosHandleOpen]get qosSetHandle_ fail
+06-26 23:14:17.108   295 24778 E C01704/TagSched: [a92ab2974918878] [SetQosInternal]qosSetHandle open fail
+06-26 23:14:17.108   295 22440 E C01706/qos_manager: [a92ab2974918878] thread 22440 belong to user 1096 open auth node failed
+06-26 23:14:17.108   295 22440 E C01706/ueaServer-IntelliSenseServer: [a92ab2974918878] auth_enable 3418 failed
+06-26 23:14:17.108   209 24807 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 76
+06-26 23:14:17.109  3418  3418 I C0394e/AceWindow: [(100000:100000:scope)] Update displayWindowRect in UpdateViewportConfig to : Rect (0.00, 1858.00) - [1320.00 x 841.00]
+06-26 23:14:17.109  3418  3418 I C01317/AppKit: [MAINTHD2710]called
+06-26 23:14:17.109  3418  3418 I C03f00/ArkCompiler: [gc] app is not inBackground
+06-26 23:14:17.109  3418  3418 E C01707/CONCUR: [Interface] task 3508 apply qos failed, errno = 4
+06-26 23:14:17.109  3418  3418 E C01707/CONCUR: [Interface] task 3510 apply qos failed, errno = 4
+06-26 23:14:17.109  3418  3418 E C01707/CONCUR: [Interface] task 3509 apply qos failed, errno = 4
+06-26 23:14:17.110 23464 23464 W C03949/AceSheet: [(100000:100000:scope)] FoldCreaseRegion is invalid.
+06-26 23:14:17.110   641 24988 I C015b0/NetsysNativeService: ExecuteCommand /system/bin/iptables -t filter -I ohbw_allowed_list_box -m owner --uid-owner 20020014 -j RETURN -w 5 
+06-26 23:14:17.110 23464 23464 W C03949/AceSheet: [(100000:100000:scope)] FoldCreaseRegion is invalid.
+06-26 23:14:17.110   641 24988 I C015b0/NetMgrCommon: ForkDone 25146
+06-26 23:14:17.111 23297 23530 I C0420d/WMSUiext: GetStatusBarHeight: in
+06-26 23:14:17.111  6527  6639 I C0420d/WMSUiext: GetStatusBarHeight: in
+06-26 23:14:17.111  3054  3456 I C04209/WMSImms: GetStatusBarHeight win 76 displayId 0 height 136
+06-26 23:14:17.111   793 25097 I C01311/AppMS: [ARR1053]ability size: 0
+06-26 23:14:17.112   793 25097 I C01311/AppMS: [AMSI1802]com.huawei.hmos.inputmethod foregrounded, pendingState: 1
+06-26 23:14:17.112  3418  3418 I C03903/AceSubWindow: [(100000:100000:scope)] hide menu ng exit, window not exist
+06-26 23:14:17.112   829   829 I C02b91/AVSession: [HandleAppStateChanged]uid=20020014|pid=3418|state=2
+06-26 23:14:17.112   793 25097 W C01123/BMSCommon: uid(3820) invalid
+06-26 23:14:17.113   793 25097 W C01123/BMSCommon: uid(3820) invalid
+06-26 23:14:17.113 23464 23464 I A06666/HWID_668_LayOutUtil: layout is PORTRAIT
+06-26 23:14:17.113   323   327 I C015b5/NetMgrEnhanced: uid:20020014, pid:3418, state:2, isFocused:0, com.huawei.hmos.inputmethod
+06-26 23:14:17.114   323 25101 I C015b5/NetMgrEnhanced: uid=2******4, pid=3418, state=2, bundleName=com.huawei.hmos.inputmethod, isFocused =0.
+06-26 23:14:17.115   295 22902 I C01731/SUSPEND_MSG: [a92ab497491c063] 20020014_com.huawei.hmos.inputmethod_3418, state:2
+06-26 23:14:17.115   295 22902 E C01724/TASK_DETECTION: [a92ab497491c063] [OnAppStateChanged:590]Task detection feature is not ready
+06-26 23:14:17.115   295 22902 I C01705/IOLIMIT: [a92ab397491c016] [(HandleAppStateChange):244] Add foreground list app uid: 20020014, pid: 3418.
+06-26 23:14:17.114   295 24778 I C01706/ueaServer-FrameMsgIntf: [a92ab397491c016] ReportProcessInfo pid is 3418, uid is 20020014
+06-26 23:14:17.115   295 24778 I C01706/ueaServer-IntelliSenseServer: [a92ab397491c016] Get app info:3418 20020014 com.huawei.hmos.inputmethod 2
+06-26 23:14:17.115 23464 23464 I A06666/HWID_668_BaseBindSheet: startBottomAnimation bindSheetBottomHeight:285.14285714285717, keyboardHeight: 285.14285714285717, bottomHeight: 0
+06-26 23:14:17.115 23464 23464 I C01d10/accessibility_napi: [(IsOpenAccessibilitySync:92)]
+06-26 23:14:17.115 23464 23464 I C01d10/accessibility_napi: [(SendAccessibilityEvent:655)]
+06-26 23:14:17.115   332  1068 I C01f0b/Common: uid:20020014, pid:3418, state:2, com.huawei.hmos.inputmethod
+06-26 23:14:17.115 23464 24050 I C01d10/accessibility_napi: [(SendEventExecute:572)]SendEvent result[0]
+06-26 23:14:17.115   332   374 I C01f0b/SpeedTestNotifier: uid:20020014, pid:3418, state:2, bundleName:com.huawei.hmos.inputmethod,isFocused: 0 
+06-26 23:14:17.115   332   374 I C01f0b/ConnCure: uid:20020014, pid:3418, state:2, bundleName:com.huawei.hmos.inputmethod,isFocused: 0
+06-26 23:14:17.115 23464 23464 I A06666/HWID_668_AccountComUtils: getLoginSmsPage isLoginForChildren:  false
+06-26 23:14:17.115   332   374 I C01f0b/DataSelfCure: bundleName:com.huawei.hmos.inputmethod, state:2, isFocused: 0
+06-26 23:14:17.115   332   374 I C01f0b/Common: MsdpMovementManage ProcessEvent eventId=6
+06-26 23:14:17.115  3418  3418 I A000ff/HMKeyboard_AbilityStage: onForegroundApplicationChanged, state:2
+06-26 23:14:17.116 23464 23464 I C0420b/WMSKeyboard: TextFieldPosY: 1116.000000, KeyBoardHeight: 998
+06-26 23:14:17.116  2851  2920 I C01560/WifiAppStateAware: OnForegroundApplicationChanged bundleName: com.huawei.hmos.inputmethod, uid: 20020014, state: 2, isFocused: 0
+06-26 23:14:17.116  2851  2953 E C01560/MultiLinkUtils: IsDeviceSupportMultiLink chipname is empty or doesn't exist, return unknown
+06-26 23:14:17.116  2851  2953 E C01560/MultiLinkUtils: Chip type not suppoort MultiLink
+06-26 23:14:17.116   217   220 I C02b83/AudioServiceAppStateListener: [OnAppStateChanged]app state changed, bundleName=com.huawei.hmos.inputmethod uid=20020014 pid=3418 state=2
+06-26 23:14:17.116   217   220 I C02b8b/AudioBackgroundManager: [NotifyAppStateChange]appStatesMap_ change pid: 3418 with hasSession: 0, isBack: 0, hasBackgroundTask: 0, isFreeze: 0
+06-26 23:14:17.117   316  1634 I C05a01/ATM: [OnProcessStateChanged:47]OnChange pid=3418.
+06-26 23:14:17.118   316  1634 I C05a01/ATM: [OnProcessStateChanged:47]OnChange pid=3418.
+06-26 23:14:17.118   154  1551 I C02d10/ProcessStatus: UpdateProcessForegroundState: pid=3418 state=FOREGROUND
+06-26 23:14:17.119   295 22440 I C01702/CgroupAdjuster: [a92ab597491d335] AdjustProcessGroup for 3418, source : 20
+06-26 23:14:17.120   209 24811 I C01d00/accessibility: [(UpdateAccessibilityWindowStateByEvent:2531)]windowId is invilid : -1
+06-26 23:14:17.125   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.125   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.126   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.126   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.127   792   862 I C01406/skia: RSCanvasDrawingRenderNodeDrawable::ResetSurface NodeId[14680198218597] ResetSurface
+06-26 23:14:17.128   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.130   257  1135 I C02699/MM: HandleProcessFgOrBg FG:p=3418,u=20020014,pName=com.huawei.hmos.inputmethod:inputMethod,isKA=0
+06-26 23:14:17.131   257 25106 I C02699/MM: UpdatePriorityLocked FG: 3418, 20020014, 0, [(pid=724, suspend=0) ], 11000
+06-26 23:14:17.131   257 25102 I C02699/MM: HandleAppForeground appName=com.huawei.hmos.inputmethod appId=20020014
+06-26 23:14:17.131   257 25102 I C02699/MM: SwapInMemcg appId=20020014 userId=100 cost=21us
+06-26 23:14:17.131   492   525 I C02511/HDF_LOG_TAG: BL active,T=65
+06-26 23:14:17.131   625   629 E C02510/power_interface_proxy: HoldRunningLockExt_ failed, error code is -1
+06-26 23:14:17.131   625   629 E C02908/PowerRunningLock: try lock increase fail,N:push_manager_service_defaultThread_20053,T:65,C:0
+06-26 23:14:17.131   625   629 I C02908/PowerRunningLock: Timerid=1421,Ms=5000
+06-26 23:14:17.132  2851  2861 I C01560/WifiAppStateAware: OnForegroundApplicationChanged bundleName: com.huawei.hmos.inputmethod, uid: 20020014, state: 2, isFocused: 0
+06-26 23:14:17.132 23464 24022 W C01719/ffrt: 7:RecordTimeoutTask:323 appevent_timeout|16|2|0|SUB|2026-06-26 23:13:47.131|PND|30|1
+06-26 23:14:17.132   641 24988 E C015b0/NetMgrCommon: child process abnormal exit, status:256
+06-26 23:14:17.132   641 24988 I C015b0/NetMgrCommon: waitpid 25146 done
+06-26 23:14:17.140 23464 23464 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+06-26 23:14:17.141 23464 23464 I C03933/AceKeyboard: [(100000:100000:scope)] origin positionY: 1116.000000, height 215.000000
+06-26 23:14:17.141 23464 23464 I C03933/AceKeyboard: [(100000:100000:scope)] keyboardHeight: 998.000000, positionY: 1181.000000, textHeight: 150.000000, rootSize.Height() 2856.000000 adjust: 0.000000 final calculate keyboard offset is 0.000000
+06-26 23:14:17.141   625   629 I C02908/PowerRunningLock: timer exist,unregistId=1421
+06-26 23:14:17.141   625   629 I C02908/PowerRunningLock: UnLocked N=push_manager_service_defaultThread_20053
+06-26 23:14:17.141 23464 23464 W C03949/AceSheet: [(100000:100000:scope)] FoldCreaseRegion is invalid.
+06-26 23:14:17.141 23464 23464 W C03949/AceSheet: [(100000:100000:scope)] FoldCreaseRegion is invalid.
+06-26 23:14:17.141 23297 23530 I C0420d/WMSUiext: GetStatusBarHeight: in
+06-26 23:14:17.142  6527  6639 I C0420d/WMSUiext: GetStatusBarHeight: in
+06-26 23:14:17.142  3054  3456 I C04209/WMSImms: GetStatusBarHeight win 76 displayId 0 height 136
+06-26 23:14:17.143   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.143   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.143   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.144   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.144   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.151 23464 23464 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+06-26 23:14:17.151 23464 23464 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+06-26 23:14:17.151 23464 23464 I A06666/HWID_668_SmsCodeLogin: passwordLogin handleZoneHeightChange scroll accountInput
+06-26 23:14:17.151 23464 23464 I C03f01/NAPI: ID: 40, cnt: 39
+06-26 23:14:17.151 23464 23464 I A06666/HWID_668_AccessiblityUtil: requestFocusForAccessibility finished.
+06-26 23:14:17.157 23464 23464 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():403.619934,handleRect.GetY():65.368004
+06-26 23:14:17.159 23464 23464 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+06-26 23:14:17.160   137   182 E C02c03/PARAM_WATCHER: [watcher_manager.cpp:161]app not have permission watch param:persist.rosen.animationtrace.enabled uid:20020009 pid:23464
+06-26 23:14:17.160 23464 23464 E C02c03/PARAM_WATCHER: Read result failed, code is: 1.
+06-26 23:14:17.160 23464 23464 E C02c03/PARAM_WATCHER: Failed to add watcher for persist.rosen.animationtrace.enabled
+06-26 23:14:17.160 23464 23464 E C02c03/PARAM_WATCHER: SystemWatchParameter is failed!keyPrefix is:persist.rosen.animationtrace.enabled,errNum is:-1
+06-26 23:14:17.160 23464 23464 E C02c0b/BEGET: [service_watcher.c:83]WatchParameter failed! the errNum is -1
+06-26 23:14:17.160 23464 23464 E C02c03/PARAM_WATCHER: Failed to add callback for sys.graphic.openTestModeTrace
+06-26 23:14:17.160 23464 23464 E C02c03/PARAM_WATCHER: SystemWatchParameter is failed!keyPrefix is:sys.graphic.openTestModeTrace,errNum is:110
+06-26 23:14:17.160 23464 23464 E C02c0b/BEGET: [service_watcher.c:83]WatchParameter failed! the errNum is 110
+06-26 23:14:17.163 23464 23464 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+06-26 23:14:17.178   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.178   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.178   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.180   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.180   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.185   295 24778 E C01704/TagSched: [a92ab89748e406e] [OpenQosCtrl]Failed to open qos_ctrl device
+06-26 23:14:17.185   295 24778 E C01704/TagSched: [a92ab89748e406e] [IsQosHandleOpen]get qosSetHandle_ fail
+06-26 23:14:17.185   295 24778 E C01704/TagSched: [a92ab89748e406e] [SetUclamp]qosSetHandle open fail
+06-26 23:14:17.208   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.208   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.208   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.209   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.209   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.231   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.231   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.231   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.231   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.231   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.240   133  1042 I C01800/SAMGR: NF SA:65962,842_19946
+06-26 23:14:17.254   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.254   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.254   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.255   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.255   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.272   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.272   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.272   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.273   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.273   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.286  2851 18796 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:506,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:14:17.286  2851 18796 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:14:17.293   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.293   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.293   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.293   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.293   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.311   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.311   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.311   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.313   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.313   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.327   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.327   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.327   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.328   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.328   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.342   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:14:17.342   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:14:17.342   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:14:17.342   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:14:17.342   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:14:17.342   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:14:17.342   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:14:17.342   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:14:17.342   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:14:17.342   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:14:17.342   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:14:17.342   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:14:17.342   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:14:17.348   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.348   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.348   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.350   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.350   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.367   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.367   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.368   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.368   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.368   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.384   267   467 I C02802/InputActiveSubscriberHandler: [][NotifySubscriber:316] 0|0|625
+06-26 23:14:17.386   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.386   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.387   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.388   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.388   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.404   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.404   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.404   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.405   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.406   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.423   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.423   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.423   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.425   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.425   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.442   133  1042 I C01800/SAMGR: NF SA:65962,842_19947
+06-26 23:14:17.442   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.443   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.443   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.444   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.445   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.458   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.458   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.458   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.458   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.459   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.474   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.475   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.475   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.475   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.475   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.490   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.491   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.491   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.492   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.492   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.509   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.509   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.511   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.511   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.511   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.515 23464 23464 I C01406/OHOS::RS: Animation[100777112633440] received finish
+06-26 23:14:17.525   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.525   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.525   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.526   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.526   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.542   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.542   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.542   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.543   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.543   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.563   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.563   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.563   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.564   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.564   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.584   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.584   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.585   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.586   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.586   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.600   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.600   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.601   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.601   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.602   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.617   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.617   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.618   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.618   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.618   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.624 25155 25155 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [25155 2000 2000] failed
+06-26 23:14:17.624 25155 25155 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:14:17.624 25155 25155 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:14:17.630 25155 25155 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [25155 2000 2000] failed
+06-26 23:14:17.630 25155 25155 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:14:17.630 25155 25155 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:14:17.632   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.633   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.633   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.633   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.633   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.633  3418  3418 I A000ff/HMKeyboard_pages_index: renderGroupFlag false
+06-26 23:14:17.644   133  1042 I C01800/SAMGR: NF SA:65962,842_19948
+06-26 23:14:17.650   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.650   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.651   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.651   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.652   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.655  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo finish, cnt:534
+06-26 23:14:17.656  3054  3054 I A04200/WINDOW: SCBScreen: [SCBKeyboardAnimate] finished, callingId: 76, isActive: true, animCnt: 0
+06-26 23:14:17.656   842  2026 I C01409/APS_MANAGER: SetScene pkgName = com.ohos.sceneboard, scene = INPUT_METHOD_ANIMATION, state = 0
+06-26 23:14:17.657   842  2026 W C01409/APS_MANAGER: FrameRateControl removeSceneInfo: unknow scene!
+06-26 23:14:17.666   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.666   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.667   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.667   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.668   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.683   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.683   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.683   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.684   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.684   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.700   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.700   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.701   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.701   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.701   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.718   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.718   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.718   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.720   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.720   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.735   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.735   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.736   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.736   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.736   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.751   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.751   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.752   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.752   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.752   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.753  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:14:17.753  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:14:17.753  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:14:17.768   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.768   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:14:17.768   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.770   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.770   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.783   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:14:17.783   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:14:17.784   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:14:17.784   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:14:17.784   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+9/1782486846511
+NT.
+„  

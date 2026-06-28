@@ -1,0 +1,108 @@
+[
+    {
+        "step_id": "scene1_step1",
+        "report_html_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626232336\\arkanalyzer.hapray.agent\\scene1\\report\\hapray_report.html",
+        "empty_frame": {
+            "count": 0,
+            "percentage": "0.00%"
+        },
+        "tech_stack": {
+            "ArkUI": 0,
+            "Web": 0,
+            "RN": 0,
+            "Flutter": 0,
+            "KMP": 0,
+            "APP_Processes": 0
+        },
+        "log": {
+            "no_dmp": 8,
+            "big_image_with_target_size": 0,
+            "big_image_without_target_size": 0,
+            "image_same_size": 0,
+            "_detail": {
+                "no_dmp": {
+                    "matched": [
+                        "CreatePixelMap success, id:1782487373055278,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 370 us",
+                        "CreatePixelMap success, id:1782487434934475,dSize:144,144,sSize:144,144,dHdr:1,sHdr:1,memType:2,cost 6704 us",
+                        "CreatePixelMap success, id:1782487440821380,dSize:0,0,sSize:203,203,dHdr:1,sHdr:1,memType:2,cost 2626 us",
+                        "CreatePixelMap success, id:1782487441086555,dSize:0,0,sSize:203,203,dHdr:1,sHdr:1,memType:2,cost 11200 us",
+                        "CreatePixelMap success, id:1782487447373109,dSize:0,0,sSize:203,203,dHdr:1,sHdr:1,memType:2,cost 1920 us",
+                        "CreatePixelMap success, id:1782487447378098,dSize:0,0,sSize:203,203,dHdr:1,sHdr:1,memType:2,cost 1303 us",
+                        "CreatePixelMap success, id:1782487449325840,dSize:0,0,sSize:356,356,dHdr:1,sHdr:1,memType:2,cost 5927 us",
+                        "CreatePixelMap success, id:1782487449472771,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 3389 us"
+                    ]
+                },
+                "big_image_with_target_size": {
+                    "matched": []
+                },
+                "big_image_without_target_size": {
+                    "matched": []
+                },
+                "image_same_size": {
+                    "matched": []
+                },
+                "其他": []
+            }
+        },
+        "component_reuse": null,
+        "fault_tree": {
+            "arkui": {
+                "animator": 0,
+                "HandleOnAreaChangeEvent": 0,
+                "HandleVisibleAreaChangeEvent": 0,
+                "GetDefaultDisplay": 0,
+                "MarshRSTransactionData": 0
+            },
+            "RS": {
+                "ProcessedNodes": {
+                    "ts": 0.0,
+                    "count": 0
+                },
+                "DisplayNodeSkipTimes": 0,
+                "UnMarshRSTransactionData": 0,
+                "AnimateSize": {
+                    "nodeSizeSum": 0,
+                    "totalAnimationSizeSum": 0
+                }
+            },
+            "av_codec": {
+                "soft_decoder": false,
+                "BroadcastControlInstructions": 0,
+                "VideoDecodingInputFrameCount": 0,
+                "VideoDecodingConsumptionFrame": 0
+            },
+            "Audio": {
+                "AudioWriteCB": 0,
+                "AudioReadCB": 0,
+                "AudioPlayCb": 0,
+                "AudioRecCb": 0
+            }
+        },
+        "redundant_thread": {
+            "total_redundant_thread_patterns": 0,
+            "total_redundant_threads": 0,
+            "redundant_threads": []
+        },
+        "image_oversize": {
+            "total_images": 16,
+            "exceed_count": 0,
+            "total_excess_memory_mb": 0.0
+        },
+        "component_tree": {
+            "total_nodes": 173,
+            "on_tree_nodes": 122,
+            "off_tree_nodes": 51,
+            "off_tree_ratio": 0.2947976878612717
+        },
+        "key_functions": {
+            "HandleOnAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            },
+            "VisibleAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            }
+        }
+    }
+]

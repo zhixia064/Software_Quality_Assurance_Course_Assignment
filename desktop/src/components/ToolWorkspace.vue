@@ -258,6 +258,14 @@
               <button
                 type="button"
                 class="tool-workspace__btn tool-workspace__btn--secondary"
+                @click="cancelExecution"
+                :disabled="!isCurrentToolExecuting"
+              >
+                暂停
+              </button>
+              <button
+                type="button"
+                class="tool-workspace__btn tool-workspace__btn--secondary"
                 @click="resetForm"
               >
                 重置
@@ -892,6 +900,25 @@ async function execute() {
     delete rest[key]
     executingOutputBuffers.value = rest
     emit("executionFinished")
+  }
+}
+
+async function cancelExecution() {
+  if (!props.plugin || !props.action || !currentToolKey.value || !hasTauri) return
+  const key = currentToolKey.value
+  try {
+    const res = await invoke<string>("cancel_tool_command", { toolKey: key })
+    const cur = executingOutputBuffers.value[key] ?? ""
+    executingOutputBuffers.value = {
+      ...executingOutputBuffers.value,
+      [key]: cur + (cur ? "\n" : "") + res,
+    }
+  } catch (e) {
+    const cur = executingOutputBuffers.value[key] ?? ""
+    executingOutputBuffers.value = {
+      ...executingOutputBuffers.value,
+      [key]: cur + (cur ? "\n" : "") + `暂停失败: ${e}`,
+    }
   }
 }
 </script>

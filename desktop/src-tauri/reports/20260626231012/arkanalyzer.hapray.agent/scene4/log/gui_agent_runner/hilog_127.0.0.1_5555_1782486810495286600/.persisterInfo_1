@@ -1,0 +1,547 @@
+06-26 23:13:30.873  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.873 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2252
+06-26 23:13:30.873   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.873   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.875 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.875 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.877 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.877 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.880   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.881   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.881   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.890   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.890   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.891  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.892 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2253
+06-26 23:13:30.893 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.893 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.896  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.897 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2254
+06-26 23:13:30.897 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.897 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.903   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.903   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.904   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.905   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.906   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.911  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.911 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.911 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2255
+06-26 23:13:30.911 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.913 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.913 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.921  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.921 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2256
+06-26 23:13:30.924 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.924 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.928 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.929 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.930   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.930   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.930   792   862 I C01406/RsSubThreadCache: ClearCacheSurfaceInThread id:94025424044034
+06-26 23:13:30.930   792   862 I C01401/Bufferqueue: <consumer_surface.cpp:60-~ConsumerSurface>: ~ConsumerSurface, producer_ sptrCnt: 1, uniqueId: 3401614098542.
+06-26 23:13:30.930   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.931   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.932   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.933  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.933 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2257
+06-26 23:13:30.935 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.935 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.942 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.943 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.945  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.946 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2258
+06-26 23:13:30.949 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.950 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.957   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.957   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.958   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.958   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.959   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.960  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.961 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2259
+06-26 23:13:30.961 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.962 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.965 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.965 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.974 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.974 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.974  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.975 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2260
+06-26 23:13:30.976 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.977 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.986  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.986 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2261
+06-26 23:13:30.988 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.988 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.989 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.989 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.998  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.998 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2262
+06-26 23:13:30.999 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.999 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:31.003 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.003 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.004   792   862 I C02515/DGLES: [d_glGetUniformLocation_special@glv3_status.cpp:1493] uniform ucornerPositionXY_S1_c0 location remote -1
+06-26 23:13:31.005   792   862 E C02515/DGLES: [d_glGetProgramiv_special@glv3_status.cpp:1716] get programiv from host pname 8741 data 11927
+06-26 23:13:31.009   267   467 I C02805/InputKeyFlow: [P:U:2263][UpdateTouchScreenTarget:5722] PA:up,Pid:6527,TWI:76,FWI:76,EID:2263,flags:0,DID:0AWI:76,zOrder:102.000000
+06-26 23:13:31.009   267   467 I C02805/InputKeyFlow: [P:U:2263][OnEvent:383] PI:0, IP:0, P:0.00, MF:-1, WI:76, OPI:0, SI:false, A:0
+06-26 23:13:31.009   267   467 W C02802/KeyCommandHandler: [P:U:2263][HandlePointerActionUpEvent:341] Current touch event tool type:0
+06-26 23:13:31.010   267   467 I C02805/InputKeyFlow: [P:U:2263][DispatchPointerEventInner:563] SendMsg:6527
+06-26 23:13:31.010  6527  6527 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: move, first: 2244-(2026-06-26 23:13:30.779ms), 2262, count: 19, last: ac: up: 2263
+06-26 23:13:31.011  6527  6527 I C02805/InputKeyFlow: [P:U:2263][OnPointerEvent:649] recv
+06-26 23:13:31.011  6527  6527 I C04213/InputKeyFlow: HandleInputEvent: eid:29,InputId:2263,wid:76,ac:4
+06-26 23:13:31.011  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:31.011 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2263
+06-26 23:13:31.011 23297 23530 I C04200/WindowEventChannel: PrintInfoPointerEvent: PointerAction:up,SourceType:touch-screen,ButtonId:-1,VerticalAxisValue:0.00,HorizontalAxisValue:0.00,PointerId:0,PointerCount:1,EventNumber:2263,BufferCount:0,Buffer:
+06-26 23:13:31.011 23297 23530 I C04200/WindowEventChannel: PrintInfoPointerEvent: pointerId:0,DownTime:25299737068,IsPressed:0
+06-26 23:13:31.011  6527  6527 I C03951/InputKeyFlow: [(100001:100001:scope)] ITK Id:2263, fId:0, T:1, I=0, M=0
+06-26 23:13:31.012 23297 23297 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:2263, fId:0, T:1, I=0, M=0
+06-26 23:13:31.012 23297 23297 I C03945/AceStateStyle: [(100000:100000:scope)] Handle TouchUp or Cancel event node: Row
+06-26 23:13:31.012 23297 23297 I C0390b/AceScrollable: [(100000:100000:scope)] Scroll drag end, velocity is -925.830913 id:41, tag:List, dragCnt:0
+06-26 23:13:31.012 23297 23297 I C0390b/AceScrollable: [(100000:100000:scope)] ScrollablePattern::SetUiDvsyncSwitch SetUiDvsyncSwitch true
+06-26 23:13:31.012 23297 23297 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:2263, last id:2262
+06-26 23:13:31.012  6527  6527 I C03919/AceInputTracking: [(100001:100001:scope)] Consumed id:2263, last id:2262
+06-26 23:13:31.013  6527  6527 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:2263,wid:76,pointId:0,srcType:2,rect:[0,0,1320,2856],notify:1
+06-26 23:13:31.014 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:31.014 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:31.019   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.019   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.020   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.020   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.020   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.020   792   862 I C01406/skia: RSSurfaceRenderNodeDrawable::OnDraw name:BackgroundBlurView2, the number of total processedNodes: 1
+06-26 23:13:31.023 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.023 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.025 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.025 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.027 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.027 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.036   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.036   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.036   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.037 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.037   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.037   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_LTPO; FPS:60; EXT:UI_ANIMATION_FIRST_UI_ANIMATION_FRAME; PID:0.
+06-26 23:13:31.038   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.044 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.053 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.053 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.068 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.068 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.069   792   862 E C02515/DGLES: [d_glGetProgramiv_special@glv3_status.cpp:1716] get programiv from host pname 8741 data 12028
+06-26 23:13:31.077   436   452 W C01c42/TimeService: t3 25309870
+06-26 23:13:31.077   436   452 W C01c42/TimeService: t3 25303110
+06-26 23:13:31.077   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.077   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.077   323   327 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:13:31.078   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.078   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.078  2851  2920 E C01560/WifiNetStats: GetWifiNetStatsDetail, get network stats failed, ret: 2103011
+06-26 23:13:31.078  2851  2920 E C01560/WifiNetStats: PerformPollAndLog, get network stats failed
+06-26 23:13:31.078   323   327 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:13:31.078   792 22892 I C01407/graphic_2d_hgm: <1272>MarkVoteChange: Strategy:LTPO-DEFAULT Screen:0 Mode:-1 -- VOTER:VOTER_IDLE; FPS:60; EXT:; PID:0.
+06-26 23:13:31.078   323   327 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:13:31.078   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.084 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.084 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.089 23579 23579 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23579 2000 2000] failed
+06-26 23:13:31.089 23579 23579 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.089 23579 23579 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.101 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.101 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.108 23579 23579 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:13:31.109 23579 23579 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:13:31.110 23579 23579 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:13:31.110   133  1029 I C01800/SAMGR: SubscribeSA:200,23579_70_1
+06-26 23:13:31.110   133  1029 I C01800/SAMGR: NotifyAddSA:200,23579_1
+06-26 23:13:31.111   793  1568 I C01120/BMS: [bundle_mgr_host.cpp(HandleDumpInfos:2096)]dump info arkanalyzer.hapray.agent
+06-26 23:13:31.112   793  1568 I C01120/BMS: [inner_bundle_info.h(GetAllPluginBundleInfo:2194)]pluginBundleInfos size: 0
+06-26 23:13:31.113 23579 23579 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:13:31.113 23579 23579 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:13:31.114   792   862 E C02515/DGLES: [d_glGetProgramiv_special@glv3_status.cpp:1716] get programiv from host pname 8741 data 11925
+06-26 23:13:31.115 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.115   133  1029 I C057c2/IPCObjectProxy: hd:474 ct:1
+06-26 23:13:31.115 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.115   133  1029 I C01800/SAMGR: rm SAListener 23579,69
+06-26 23:13:31.122   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.122   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.123   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.123   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.123   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.131 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.131 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.136   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.136   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.136   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.136   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.136   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.148 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.148 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.148   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.148   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.149   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.149   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.150   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.153  2851 17139 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:505,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:13:31.153  2851 17139 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:13:31.159 23585 23585 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23585 2000 2000] failed
+06-26 23:13:31.159 23585 23585 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.159 23585 23585 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.163 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.163 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.166   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.166   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.166 23585 23585 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23585 2000 2000] failed
+06-26 23:13:31.166 23585 23585 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.166 23585 23585 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.166   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.167   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.167   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.180 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.180 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.181   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.181   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.182   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.182   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.182   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.197 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.197 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.197   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.198   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.198   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.198   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.198   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.202 23588 23588 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23588 2000 2000] failed
+06-26 23:13:31.202 23588 23588 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.202 23588 23588 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.208 23590 23590 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23590 2000 2000] failed
+06-26 23:13:31.208 23590 23590 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.208 23590 23590 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.209 23591 23591 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23591 2000 2000] failed
+06-26 23:13:31.209 23591 23591 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.209 23591 23591 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.211 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.211 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.215   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.215   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.215   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.215   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.215   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.227 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.228 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.230   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.230   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.231   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.231   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.231   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.244 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.244 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.249   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.249   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.249   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.249   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.250   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.259 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.259 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.265   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.265   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.265   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.265   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.266   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.268   257 22954 I C02699/MM: HandleAppDied appName=arkanalyzer.hapray.agent appId=20020059
+06-26 23:13:31.277 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.277 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.283   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.283   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.283   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:13:31.283   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:31.283   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.283   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:13:31.283   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:31.283   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:13:31.283   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:31.283   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:13:31.283   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:13:31.283   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:13:31.283   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:13:31.283   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:13:31.283   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:13:31.283   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:13:31.284   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.284   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.292 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.292 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.300   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.300   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.301   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.301   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.301   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.308 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.309 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.317   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.317   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.317   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.318   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.318   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.326 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.326 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.333   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.333   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.333   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.334   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.334   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.340 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.340 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.350   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.350   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.350   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.351   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.351   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.357 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.357 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.365   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.365   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.366   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.366   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.366   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.368 23593 23593 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23593 2000 2000] failed
+06-26 23:13:31.368 23593 23593 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.368 23593 23593 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.373 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.374 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.376 23593 23593 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23593 2000 2000] failed
+06-26 23:13:31.376 23593 23593 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.376 23593 23593 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.383   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.383   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.383   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.383   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.384   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.391 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.391 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.392 23596 23596 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23596 2000 2000] failed
+06-26 23:13:31.392 23596 23596 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.392 23596 23596 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.399 23596 23596 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23596 2000 2000] failed
+06-26 23:13:31.399 23596 23596 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.399 23596 23596 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.401   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.401   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.401   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.402   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.403   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.404 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.404 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.416   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.416   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.417   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.419   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.420   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.420 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.420 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.432   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.432   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.432   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.436   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.436   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.437 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.437 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.451   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.451   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.452   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.452   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.453   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.454 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.454 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.467   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.468   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.468   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.468   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.469 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.469 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.469   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.483   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.483   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.484   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.484   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.484 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.484 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.485   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.499 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.499 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.499   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.500   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.500   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.501   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.502   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.516 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.516   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.517 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.517   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.517   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.519   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.519   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.530 23297 23297 I C0390b/AceScrollable: [(100000:100000:scope)] ScrollablePattern::SetUiDvsyncSwitch SetUiDvsyncSwitch false
+06-26 23:13:31.530 23297 23297 I C01706/ueaClient-FrameWindowMgr: fling end
+06-26 23:13:31.533   295 22902 I C04200/SceneSessionManagerLiteProxy: [a92ab5971b818ab] GetWindowModeType: get Window mode type proxy
+06-26 23:13:31.533  3054  5385 I C04200/SceneSessionManagerLiteStub: [a92ab5971b818ab] HandleGetWindowModeType: run HandleGetWindowModeType, windowModeType:3!
+06-26 23:13:31.533   295 22902 I C01727/SceneRecognizeExt: [a92ab5971b818ab] [HandleFrameRateReport]FRSM pid 23297 processName com.ohos.sceneboard:sys/commonUI frameRateReportNum 0, windowModeType 3
+06-26 23:13:31.533   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.533   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.534   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.534   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.534   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.534 23297 23517 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:List event:4096 accessibilityId:5497558138921
+06-26 23:13:31.535 16520 16522 I C03100/UiTestKit_Server: [system_ui_controller.cpp:(OnAccessibilityEvent)] Capture scroll end
+06-26 23:13:31.537 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:31.537 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:31.550   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.550   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.550   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.550   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.550   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.556  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:13:31.558   793  1568 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:13:31.558   793  1568 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:13:31.558   463  1553 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:13:31.558   463  1553 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:13:31.558   463  1553 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:13:31.558   463  1553 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:13:31.558  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:13:31.567   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.567   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.567   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.567   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.567   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.582   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.582   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.582   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.585   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.586   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.600   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.600   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:31.600   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:31.601   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.602   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.616   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.616   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.617   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.632   295 23097 I C01727/SceneRecognizeExt: [a92ab5971b818ab] [ReportExitUserInteractionSceneInner]report exit user interaction scene
+06-26 23:13:31.632   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:31.632   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:31.632   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:31.635 23601 23601 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23601 2000 2000] failed
+06-26 23:13:31.635 23601 23601 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.635 23601 23601 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.642 23603 23603 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23603 2000 2000] failed
+06-26 23:13:31.642 23605 23605 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23605 2000 2000] failed
+06-26 23:13:31.642 23603 23603 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.642 23605 23605 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.642 23603 23603 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.642 23605 23605 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.643 23604 23604 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23604 2000 2000] failed
+06-26 23:13:31.643 23604 23604 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.643 23604 23604 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.649 23606 23606 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23606 2000 2000] failed
+06-26 23:13:31.649 23606 23606 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.649 23606 23606 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.649  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:13:31.649  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:13:31.649  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:13:31.650 23607 23607 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23607 2000 2000] failed
+06-26 23:13:31.650 23607 23607 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.650 23607 23607 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.703   267   467 I C02802/InputActiveSubscriberHandler: [][NotifySubscriber:316] 0|0|625
+06-26 23:13:31.819   133  1029 I C01800/SAMGR: NF SA:65962,842_19846
+06-26 23:13:31.901  2326  2326 I C02500/Qemud: Guest heartbeat success.
+06-26 23:13:31.916 23610 23610 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23610 2000 2000] failed
+06-26 23:13:31.916 23610 23610 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.916 23610 23610 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.923 23612 23612 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23612 2000 2000] failed
+06-26 23:13:31.923 23612 23612 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.923 23612 23612 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:31.930 23613 23613 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23613 2000 2000] failed
+06-26 23:13:31.930 23613 23613 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:31.930 23613 23613 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:32.011   267   467 I C02805/InputKeyFlow: [][DumpInner:334] virtio touchscreen, TW: 76, first: 2242-(2026-06-26 23:13:30.702ms), 2263, count: 2
+06-26 23:13:32.022   133  1029 I C01800/SAMGR: NF SA:65962,842_19847
+06-26 23:13:32.028   625  8567 I C02986/DisplayPowerBrightness: lux=[0/25300315, 0/25300465, 0/25300614, 0/25300764, 0/25300914, 0/25301064, ], bDelta=5.000000, dDelta=1.000000, size=68
+06-26 23:13:32.157  2851 18796 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:505,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:13:32.157  2851 18796 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:13:32.223   133  1029 I C01800/SAMGR: NF SA:65962,842_19848
+06-26 23:13:32.258  2851 18796 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:13:32.259  2851 18796 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:13:32.284   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:13:32.284   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:32.284   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:13:32.284   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:32.284   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:13:32.284   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:13:32.284   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:13:32.284   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:13:32.284   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:13:32.284   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:13:32.284   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:13:32.284   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:13:32.284   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:13:32.395 23619 23619 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23619 2000 2000] failed
+06-26 23:13:32.395 23619 23619 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:32.395 23619 23619 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:32.399 23619 23619 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [23619 2000 2000] failed
+06-26 23:13:32.399 23619 23619 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:13:32.399 23619 23619 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:13:32.413  3054  3314 I C03f01/NAPI: taskpool:: threads: 3, running: 0, idle: 3, timeout: 0
+06-26 23:13:32.424   133  1029 I C01800/SAMGR: NF SA:65962,842_19849
+NT: RecentDockRefreshAlarm: refresh recent dock: com.huawei.hmos.settings.MainAbility/com.huawei.hmos.settings/phone_settings/0(persistentId: 76)(containerId: 28)
+06-26 23:13:30.804  3054  3054 I C03f01/NAPI: ID: 47671, cnt: 1362
+06-26 23:13:30.804 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.804 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.810 23297 23297 I C03951/InputKeyFlow: [(100000:100000:scope)] PAN RACC, T: List, DIS x -10.457458, y -33.577148
+06-26 23:13:30.810 23297 23297 I C0390b/AceScrollable: [(100000:100000:scope)] Scroll drag start, id:41, tag:List
+06-26 23:13:30.810 23297 23297 I C01706/ueaClient-FrameWindowMgr: fling start
+06-26 23:13:30.810 23297 23515 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:List event:67108864 accessibilityId:5497558138921
+06-26 23:13:30.811 16520 16522 I C03100/UiTestKit_Server: [system_ui_controller.cpp:(OnAccessibilityEvent)] Capture scroll begin
+06-26 23:13:30.811 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.812 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.815  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.815 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2247
+06-26 23:13:30.816 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.816 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.826   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.826   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.827  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.828 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.828 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.830 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2248
+06-26 23:13:30.830 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.830 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.837  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.838 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2249
+06-26 23:13:30.841   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.841   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.842   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 2051003 speed 1682k/s API_num 11391
+06-26 23:13:30.843   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.843   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.849  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.849   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.850 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2250
+06-26 23:13:30.854 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.855 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.855 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.855 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+06-26 23:13:30.858   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:13:30.859   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:13:30.861 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: onViewSizeChange refreshMgmtImgWidth old is 343.42857142857144 new is 343.42857142857144
+06-26 23:13:30.861 23297 23297 I A01a01/NC: NotificationManagement-Main-SettingsComponent: containerWidth 343.42857142857144 ntfMgmtItemWidth 96.47619047619048
+06-26 23:13:30.862   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:13:30.862   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:13:30.862   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:13:30.863  6527  6527 W C0392a/AceUiExtensionComponent: [(100001:100001:scope)] The PointerEvent has no extra data.
+06-26 23:13:30.863 23297 23530 I C0420c/WMSEvent: HandleTransferPointerEvent: id:2251
+06-26 23:13:30.864 23297 23576 E C02801/MultimodalInputConnect: Read result failed, code is: 22.
+06-26 23:13:30.864 23297 23576 E C02806/ANRHandler: [][MarkProcessed:74] Send to server failed, ret:-1
+5
+ngability.abc failed
+CALLBACK_CLIENT.
+7ê  

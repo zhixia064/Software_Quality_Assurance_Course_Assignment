@@ -1,0 +1,26 @@
+{
+  "no_dmp": {
+    "matched": [
+      "CreatePixelMap success, id:1782486845145989,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 6603 us",
+      "CreatePixelMap success, id:1782486873167922,dSize:144,144,sSize:144,144,dHdr:1,sHdr:1,memType:2,cost 990 us",
+      "CreatePixelMap success, id:1782486876695390,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 24936 us",
+      "CreatePixelMap success, id:1782486878057023,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 17606 us",
+      "CreatePixelMap success, id:1782486879272915,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 20643 us",
+      "CreatePixelMap success, id:1782486900707308,dSize:0,0,sSize:356,356,dHdr:1,sHdr:1,memType:2,cost 1365 us",
+      "CreatePixelMap success, id:1782486901282056,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 9791 us",
+      "CreatePixelMap success, id:1782486903317961,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 500 us",
+      "CreatePixelMap success, id:1782486903333544,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 436 us",
+      "CreatePixelMap success, id:1782486903453898,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 605 us"
+    ]
+  },
+  "big_image_with_target_size": {
+    "matched": []
+  },
+  "big_image_without_target_size": {
+    "matched": []
+  },
+  "image_same_size": {
+    "matched": []
+  },
+  "其他": []
+}

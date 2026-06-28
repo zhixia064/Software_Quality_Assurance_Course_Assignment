@@ -1,0 +1,524 @@
+06-26 23:18:36.096   463  1564 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:18:36.101   793   370 I C01202/Unordered: Pid 3054 publish SCENE_PANEL_EVENT to 100 end(4,4,0,0)
+06-26 23:18:36.103   323   439 I C015b0/NetPolicyService: query setting name:20020008, num is 0
+06-26 23:18:36.109  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeLock file enable del monitor sysno = 25
+06-26 23:18:36.109  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:18:36.109  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:18:36.109   844 12468 I C04614/ShareManagerService: [CommonEventReceiver.cpp:54] HandleScenePanelStateEvent# HandleScenePanelStateEvent invoked, eventType: SCENE_PANEL_STATE_CHANGE.
+06-26 23:18:36.109   844 12468 I C04614/ShareManagerService: [CommonEventReceiver.cpp:56] HandleScenePanelStateEvent# HandleScenePanelStateEvent invoked, state: 0.
+06-26 23:18:36.110   844  2970 I C04615/CFWKService: [common_event_receiver.cpp:52]HandleScenePanelStateEvent# HandleScenePanelStateEvent eventType: SCENE_PANEL_STATE_CHANGE.
+06-26 23:18:36.110   844  2970 I C04615/CFWKService: [common_event_receiver.cpp:54]HandleScenePanelStateEvent# HandleScenePanelStateEvent state: 0.
+06-26 23:18:36.110  3054  3456 E C04202/WMSMain: Snapshot: Save snapshot failed, id: 72
+06-26 23:18:36.110  3054  3456 I C0420a/WMSLife: Disconnect: [id: 72] Disconnect session, state: 3
+06-26 23:18:36.110  3054  3456 I C0420a/WMSLife: OnSessionStateChange: id: 72, state: 5
+06-26 23:18:36.110  3054  3456 I C04201/DMS: Notify ability EntryAbility bundle arkanalyzer.hapray.agent update toScreen id: 0
+06-26 23:18:36.112  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:18:36.113  3054  3456 I C0420a/WMSLife: OnSessionStateChange: id: 72, state: 0
+06-26 23:18:36.113  3054  3456 I C0420a/WMSLife: The windows of pid 30299 change to invisibility.
+06-26 23:18:36.113  3054  3456 I C0420a/WMSLife: SetAbilitySessionInfo: Is SCB Call, set flag:1, persistentId:72, requestId:-1
+06-26 23:18:36.113  3054  3456 I C04202/WMSMain: ResetSceneSessionInfoWant: keySessionId: 
+06-26 23:18:36.113  3054  3456 I C04202/WMSMain: RequestSceneSessionDestructionInner: [id: 72] Begin CloseUIAbility, system: 0
+06-26 23:18:36.113  3054  3456 I C04202/WMSMain: RequestSceneSessionDestructionInner: reset want: 72
+06-26 23:18:36.113  3054  3456 I C0420a/WMSLife: ClearRequestTaskInfo: persistentId:72
+06-26 23:18:36.113  3054  3456 I C04200/WMS: NotifySessionForCallback: id: 72, needRemoveSession: 0
+06-26 23:18:36.113  3054  3456 I C04200/WMS: NotifySessionForCallback: NotifyClosed, id: 72
+06-26 23:18:36.113  3054  3456 I C04200/SessionListenerController: NotifySessionClosed: Id:72
+06-26 23:18:36.113  3054  3456 I C04200/SessionListenerController: NotifySessionDestroyed: Id:72
+06-26 23:18:36.113  3054  3456 I C0420a/WMSLife: operator(): start notify listeners, bundleName:arkanalyzer.hapray.agent, Id:72, event:1, reason: 4
+06-26 23:18:36.113   793  1624 I C01311/AppMS: [window_pid_visibility_changed_listener38]NotifyWindowPidVisibilityChanged called, pid:30299, visibilityState:1.
+06-26 23:18:36.114  3054   458 I C01336/AMS: [AMC526]scb call, CloseUIAbilityBySCB persistentId: 72
+06-26 23:18:36.114  3054  3456 I C04214/WMSPipeLine: UpdateVisibilityInner: id: 72, visibility: 1 -> 0
+06-26 23:18:36.114  3054  3456 E C0420a/WMSLife: The count of visible windows in same pid:30299 is less than 0.
+06-26 23:18:36.114  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:18:36.115  3054  3456 E C04215/WMSHierarchy: SceneZOrderCheckProcess: ZOrderCheck start
+06-26 23:18:36.115   793  1624 I C01336/AMS: [ABMS4906]close session: 72, resultCode: -1, isClearSession: 0
+06-26 23:18:36.115   793  1624 E C01336/AMS: [ABMS4912]nullptr
+06-26 23:18:36.118   793   371 E C01311/AppMS: [AMSI7168]App running record is nullptr.
+06-26 23:18:36.120  3054  3456 I C04217/WMSAttribute: Visibility changed, size: 4, WindowVisibilityInfos [name, winId, visibleState]: [BackgroundBlurView2, 8, 0], [SCBWallpaper5, 11, 0], [SCBDesktop6, 13, 0], [SCBFormCenter13, 20, 0], 
+06-26 23:18:36.120  3054  3456 I C04202/WMSMain: NotifyRSSWindowModeTypeUpdate: Notify RSS Window Mode Type Update, type : 5
+06-26 23:18:36.121   295  3036 I C04202/WMSMain: NotifyWindowModeChange: WindowManager::Impl UpdateWindowModeTypeInfo type: 5
+06-26 23:18:36.121   295   449 I C01702/CgroupAdjuster: [a92abe984c1d7e7] AdjustProcessGroup for 3054, source : 10
+06-26 23:18:36.121   295   449 I C01702/CgroupAdjuster: [a92abf984c1d841] AdjustProcessGroup for 3054, source : 10
+06-26 23:18:36.121   295   449 I C01702/CgroupAdjuster: [a92abf984c1d841] AdjustProcessGroup for 3054, source : 10
+06-26 23:18:36.121   295   449 I C01702/CgroupAdjuster: [a92abf984c1d841] AdjustProcessGroup for 3054, source : 10
+06-26 23:18:36.121   793   370 I C01311/AppMS: [ARR2077]wnd call, com.ohos.sceneboard_3054, isEmpty_0, c_2 -> p_0
+06-26 23:18:36.122  3054   458 I C0420a/WMSLife: RequestSceneSessionDestructionInner close ability ret:22, persistentId:72
+06-26 23:18:36.129   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:18:36.129   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:36.129   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:18:36.129   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:36.129   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:18:36.129   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:36.129   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:18:36.129   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:18:36.129   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:18:36.129   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:18:36.129   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:18:36.129   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:18:36.129   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:18:36.132   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.133   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.138  3054  3459 I C0420c/WMSEvent: LogWinInfo: eid:444,size:9,idList:7|0|1|100|3054|3054|1;8|0|1|101|3054|3054|1;11|0|0|1|3054|3054|1;13|0|0|2|3054|3054|1;20|0|1|5|3054|3054|1;22|0|0|2200|3054|3054|1;24|0|0|2202|3054|3054|1;29|0|0|4102|3054|3054|2;72|0|0|102|30299|30299|1;13|0,0|1,1|0,0,1320,2856
+06-26 23:18:36.140   267   467 I C02803/InputWindowsManager: [][PrintWindowNavbar:1948] 22|0|2758|1320|98|1,0|0|1320|98
+06-26 23:18:36.140  3054  3459 I C0420c/WMSEvent: LogWinInfo: eid:445,size:8,idList:7|0|1|100|3054|3054|1;8|0|1|101|3054|3054|1;11|0|0|1|3054|3054|1;13|0|0|2|3054|3054|1;20|0|1|5|3054|3054|1;22|0|0|2200|3054|3054|1;24|0|0|2202|3054|3054|1;29|0|0|4102|3054|3054|2;13|0,0|1,1|0,0,1320,2856
+06-26 23:18:36.141   267   467 I C02803/InputWindowsManager: [][PrintWindowNavbar:1948] 22|0|2758|1320|98|1,0|0|1320|98
+06-26 23:18:36.144   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 15149290 speed 651k/s API_num 822
+06-26 23:18:36.145   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.145   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.145   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.153   209   435 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:36.160  3054  3054 I C04207/WMSFocus: HandleGetFocusSessionInfo: start reply
+06-26 23:18:36.165  3054  3054 I C03933/AceKeyboard: [(100000:100000:scope)] scbSoftKeyboard Closes Successfully.
+06-26 23:18:36.165  3054  3054 I C0392a/AceUiExtensionComponent: [(100000:100000:scope)] [@1825][ID: 1] HandleVisibleAreaChange visible: 1, curVisible: 1, ratio: 1.000000, displayArea: RectT (0.00, 0.00) - [1320.00 x 2856.00].
+06-26 23:18:36.166  3054  3054 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+06-26 23:18:36.166  3054  3054 I A04200/WINDOW: SCBSceneSession: onSessionStateChange state:5
+06-26 23:18:36.167  3054  3054 I A04200/WINDOW: SCBScreenSM: unRegisterScreenPropertyChangeCallbacks caller: at onSessionStateChange (SCBSceneSession.ts:3157:55)screenId: undefined true null
+06-26 23:18:36.167  3054  3054 I A04200/WINDOW: SCBScreenSM: recordEventFromScb
+06-26 23:18:36.168  3054  3054 I A04200/WINDOW: SCBScreenSM: callbackRegisterMap callerStack: at onSessionStateChange (SCBSceneSession.ts:3157:55)
+06-26 23:18:36.168  3054  3054 I A04200/WINDOW: SCBScreenSM: unRegisterScreenPropertyChangeCallbacks index:24 removed:1
+06-26 23:18:36.168  3054  3054 I A04209/WMSImms: win:72 background
+06-26 23:18:36.169  3054  3054 I A04200/WINDOW: SCBSSM: fullScreenLayoutChange screenId:0 isFullScreenLayout:false notifyType:SCBStatusBar
+06-26 23:18:36.169  3054  3054 I A04200/WINDOW: SCBSSM: fullScreenLayoutChange screenId:0 isFullScreenLayout:false notifyType:FixedLayout
+06-26 23:18:36.169  3054  3054 I A04200/WINDOW: SCBSSM: onGestureBarVisibleChange isVisible:false, screenId:0
+06-26 23:18:36.169  3054  3054 I A04209/WMSImms: update prop, use desktop
+06-26 23:18:36.169  3054  3054 I A04209/WMSImms: update prop to callbacks. screenId:0 mainscreenId:0 window:0, prop:[5,true,"#00FFFFFF","#FFFFFFFF",true,true,null], size:6
+06-26 23:18:36.169  3054  3054 I A01a00/SYS_UI: [LiveView]LiveCapsuleAnimMgr: set shadow capsule background color(#4DFFFFFF)
+06-26 23:18:36.169  3054  3054 I A01a00/SYS_UI: StatusBar-Index: registerSystemBarPropertyCallbacks, enable: true, enableAnimation:true, scenePanelState: 0
+06-26 23:18:36.169  3054  3054 W A01a00/SYS_UI: StatusBar-Index: isEnable changed: true, statusBarOpacity is 1, immersive is false, enable animation: true
+06-26 23:18:36.170  3054  3054 W A01a00/SYS_UI: StatusBarVMV2: System bar property change from #FF000000 to #FFFFFFFF #00FFFFFF
+06-26 23:18:36.170  3054  3054 I A01a00/SYS_UI: StatusBarVMV2: updateTintContentColor enable true, enableAnimation true contentColor #FFFFFFFF
+06-26 23:18:36.170  3054  3054 W A01a00/SYS_UI: StatusBarBridgeView: onPluginContentColorChange #FFFFFFFF
+06-26 23:18:36.170  3054  3054 I A01a00/SYS_UI: StatusBarBackgroundVM: content color change from #FF000000 to #FFFFFFFF.
+06-26 23:18:36.170  3054  3054 I A01a00/SYS_UI: StatusBarBackgroundVM: refresh linear gradient type from 2 to 1
+06-26 23:18:36.170  3054  3054 I A01a00/SYS_UI: SystemUI_BannerVm --> onSystemBarProperty
+06-26 23:18:36.170  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 0 area top [0 0 1320 136] .
+06-26 23:18:36.171  3054  3054 I A04200/WINDOW: SCBSSM: updateNavigationBarProperty navigationBarEnable: true
+06-26 23:18:36.171  3054  3054 I A04200/WINDOW: SCBSSM: updateNavigationBarProperty 0
+06-26 23:18:36.171  3054  3054 I A01b0a/GESTURE: FloatingNavigationManager: checkShowFloatingNavigation swich is closed
+06-26 23:18:36.172  3054  3054 I A04200/WINDOW: SCBSSM: update navi bar, home
+06-26 23:18:36.172  3054  3054 I C03f01/NAPI: ID: 49472, cnt: 1614
+06-26 23:18:36.172  3054  3054 I A01b0a/GESTURE: GestureDockPreferenceUtil: onSceneStateChange,isForegroud:false,bundleName:arkanalyzer.hapray.agent,appIndex:0 sceneInfo.abilityName:EntryAbility
+06-26 23:18:36.173  3054  3054 I A01b09/RECENT: RecentGestureEventManager: onSceneStateChange,isForegroud:false,bundleName:arkanalyzer.hapray.agent abilityName:EntryAbility
+06-26 23:18:36.173   547   547 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [547 2000 2000] failed
+06-26 23:18:36.173   547   547 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.173   547   547 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.174  3054  3054 I A04200/WINDOW: SCBSceneSession: onSessionStateChange state:0
+06-26 23:18:36.175   793  1092 I C04201/DMS: screen_cutout_controller.cpp GetCutoutArea: display:[ID: 0, W: 1320, H: 2856, R: 0,Mode 0]
+06-26 23:18:36.175  3054  3054 I C04216/WMSPattern: GetCallerSessionColorMode: bundle arkanalyzer.hapray.agent, caller 
+06-26 23:18:36.177   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.177   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.178   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.183   209   435 I C01d00/accessibility: [(SetAccessibilityFocusedWindow:992)]Active window updated: 13
+06-26 23:18:36.183   209   435 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:36.184  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 1 area top [512 37 292 83] .
+06-26 23:18:36.184  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 2 area empty.
+06-26 23:18:36.184  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 3 area empty.
+06-26 23:18:36.184  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 4 area bottom [429 2758 462 98] .
+06-26 23:18:36.184  3054  3054 I C04216/WMSPattern: GetIsDarkFromConfiguration: colorMode: light
+06-26 23:18:36.184  3054  3054 I C04216/WMSPattern: GetIsDarkFromConfiguration: colorMode: light
+06-26 23:18:36.184  3054  3054 I C04216/WMSPattern: GetStartWindowColorFollowApp: follow sys: arkanalyzer.hapray.agent
+06-26 23:18:36.184  3054  3054 W C04216/WMSPattern: GetStartingWindowInfoFromCache: ffffffff, resource:///16777231.png, 0, , 0
+06-26 23:18:36.184  3054  3054 I C04216/WMSPattern: GetPreLoadStartingWindow: arkanalyzer.hapray.agent_entry_EntryAbility not found
+06-26 23:18:36.184   209   435 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 13
+06-26 23:18:36.184   209   435 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:36.185   553   553 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [553 2000 2000] failed
+06-26 23:18:36.185   553   553 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.185   553   553 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.185  3054  3054 I C0393b/AceWindowScene: [(100000:100000:scope)] AddChild StartingWindow, 11054
+06-26 23:18:36.186  3054  3054 I A01a00/SYS_UI: StatusBarBridgeView: FrameCallback do
+06-26 23:18:36.187  3054  3054 I A01a00/SYS_UI: WifiComponent-WifiIcon --> onContentColorChange #FFFFFFFF
+06-26 23:18:36.187  3054  3054 I A01a00/SYS_UI: ImageIconModifier: modify(WifiComponent-WifiIcon_Image_wifi_signal_level) content color from #FF000000 to #FFFFFFFF 
+06-26 23:18:36.187  3054  3054 I A01a00/SYS_UI: ImageIconModifier: modify(WifiComponent-WifiIcon_Image_wifi_data_flow) content color from #FF000000 to #FFFFFFFF 
+06-26 23:18:36.188  3054  3054 I A01a00/SYS_UI: LiveCapsuleListVm: shadow capsule color = #4DFFFFFF
+06-26 23:18:36.188  3054  3054 I C03f01/NAPI: ID: 49480, cnt: 1615
+06-26 23:18:36.190  3054  3054 I A01a00/SYS_UI: GroupBackgroundEffect --> left_group LightNess: 100 colorStr: #FFFFFFFF
+06-26 23:18:36.190  3054  3054 I A01a00/SYS_UI: StatusBarHeightVm: preSetShowHeight setName: GroupBackgroundEffect newHeight: 58 changeHotArea: false
+06-26 23:18:36.190  3054  3054 I A01a00/SYS_UI: StatusBarHeightVm: checkHeightChange: cacheUseHeight 39 maxHeight 58 maxHotArea: 39
+06-26 23:18:36.191  3054  3054 I A01b00/SCB: BaseViewController: updateArea: STATUS_BAR,left:0,top:0,width:377.14285714285717,height:58
+06-26 23:18:36.191  3054  3054 I A01b00/SCB: BaseViewController: updateRect: STATUS_BAR,left:0,top:0,width:377.14285714285717,height:58
+06-26 23:18:36.191  3054  3054 I A04200/WINDOW: SCBSystemScene: [SCBSystem][WMSLayout]onUpdateRect: {"left":{"value":0},"top":{"value":0},"width":{"value":1320},"height":{"value":203}} name: SCBStatusBar17
+06-26 23:18:36.191  3054  3054 I A01a00/SYS_UI: StatusBar-Index: refreshStatusBarRegion width 377.14285714285717 height 58
+06-26 23:18:36.191  3054  3054 I A01a00/SYS_UI: MaintenanceRecord: add info in queue, cur len 1, max len 4000
+06-26 23:18:36.191  3054  3054 I A01a00/SYS_UI: StatusBar-Index: specialResponseRegionForPrivacy: 0
+06-26 23:18:36.191  3054  3054 I A01a00/SYS_UI: StatusBar-Index: specialResponseRegion: 0
+06-26 23:18:36.191  3054  3054 I A01a00/SYS_UI: StatusBar-Index: reset hot region, specialResponseRegion: 0
+06-26 23:18:36.191  3054  3054 I A04200/WINDOW: SCBSystemSceneSession: SCBSystemSceneSession
+06-26 23:18:36.192  3054  3054 I A01a00/SYS_UI: StatusBarHeightVm: confirmedStatusBarHeightChange: height 58 hotArea: 39
+06-26 23:18:36.192  3054  3054 I A01a00/SYS_UI: GroupBackgroundEffect --> right_group LightNess: 100 colorStr: #FFFFFFFF
+06-26 23:18:36.192   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.192  3054  3054 I A01a00/SYS_UI: StatusBarHeightVm: preSetShowHeight setName: GroupBackgroundEffect newHeight: 58 changeHotArea: false
+06-26 23:18:36.192   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.192  3054  3054 I A01a00/SYS_UI: StatusBarHeightVm: checkHeightChange: cacheUseHeight 58 maxHeight 58 maxHotArea: 39
+06-26 23:18:36.200  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:553, nodeId:555, sessionId:24
+06-26 23:18:36.207   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.207   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.207  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:18:36.214  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:18:36.215  3054  3054 I A01b01/HOME: SubscriberController: subscribe, success: DESKTOP
+06-26 23:18:36.215  3054  3054 I A01b01/HOME: SubscriberController: onDeskTopEvent event: SCENE_PANEL_EVENT
+06-26 23:18:36.215  3054  3054 I A01b01/HOME: SubscriberController: onDeskTopEvent CUSTOM_SCENE_PANEL_EVENT: true
+06-26 23:18:36.215  3054  3054 I A04200/WINDOW: SCBMultiWindowManager: receive custom scenePanel event to: 0
+06-26 23:18:36.215  3054  3054 I A04200/WINDOW: SCBSceneWindowAiSplitSwitchUtils --> [getIntent] get delete intent: undefined
+06-26 23:18:36.216  3054  3456 I C04208/WMSLayout: UpdateRect: id:24, reason:0 OnBoundsChanged rect:win=[0 0 1320 203] client=[0 0 0 0]
+06-26 23:18:36.216  3054  3456 I C0420a/WMSLife: CheckEmptyKeyboardAvoidAreaIfNeeded: check keyboard avoid area, isPhoneNotFreeMultiWindow: 1, isPadNotFreeMultiWindow: 0
+06-26 23:18:36.216  3054  3456 I C04209/WMSImms: NotifyAvoidAreaChangeForRoot: type 0 area top [0 0 1320 136] .
+06-26 23:18:36.218  3054  3456 E C04215/WMSHierarchy: SceneZOrderCheckProcess: ZOrderCheck start
+06-26 23:18:36.222  3054   469 I C02b61/ImageSource: CreatePixelMap success, id:1782487116219239,dSize:144,144,sSize:144,144,dHdr:1,sHdr:1,memType:2,cost 2558 us
+06-26 23:18:36.222  3054   469 E C02b61/PixelMap: set ashmem name failed
+06-26 23:18:36.224  3054  3054 E C02b61/PixelMap: set ashmem name failed
+06-26 23:18:36.224   547   547 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:18:36.225   547   547 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -e --list --since 2026-06-26 16:12:58 , calllingUid=2000, calllingPid=547, ppid:870.
+06-26 23:18:36.226   267   467 I C02803/InputWindowsManager: [][PrintWindowNavbar:1948] 22|0|2758|1320|98|1,0|0|1320|98
+06-26 23:18:36.239  7078  7557 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=547
+06-26 23:18:36.240  7078  7557 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:18:36.240  7078  7557 I C02d20/DumperService: PreExecute# info|EventListDumper PreExecute
+06-26 23:18:36.240  7078  7557 I C02d20/DumperService: Execute# info|EventListDumper Execute
+06-26 23:18:36.242   154  2870 I C02d10/HiView-SysEventQueryBuilder: BaseEventQueryWrapper: uid is 1212, pid is 7078 of querier
+06-26 23:18:36.243   569   569 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [569 2000 2000] failed
+06-26 23:18:36.243   569   569 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.243   569   569 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.247   562   562 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [562 2000 2000] failed
+06-26 23:18:36.247   562   562 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.247   562   562 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.251  7078  7557 I C02d20/DumperService: Execute# info|EventListDumper Execute end
+06-26 23:18:36.253   568   568 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [568 2000 2000] failed
+06-26 23:18:36.254   568   568 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.254   568   568 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.266   576   576 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [576 2000 2000] failed
+06-26 23:18:36.266   576   576 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.266   576   576 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.266   577   577 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [577 2000 2000] failed
+06-26 23:18:36.266   577   577 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.266   577   577 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.319  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:18:36.319  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:18:36.319  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:18:36.509   583   583 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [583 2000 2000] failed
+06-26 23:18:36.509   583   583 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.509   583   583 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.520   585   585 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [585 2000 2000] failed
+06-26 23:18:36.520   585   585 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.520   585   585 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.534   586   586 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [586 2000 2000] failed
+06-26 23:18:36.534   586   586 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.534   586   586 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.558   295   441 W C02948/ThermalAware: [thermal_aware_event_handler.cpp] there is no food for dog, rebind thermal service
+06-26 23:18:36.558   295   441 W C02948/ThermalAware: [temperature_collector.cpp] subscribe temperature list is empty
+06-26 23:18:36.558   295   441 W C02948/ThermalAware: [thermal_action_receiver.cpp] subscribe temperature list is empty
+06-26 23:18:36.558   295   441 E C02948/ThermalAware: [thermal_aware_event_handler.cpp] thermal service subscribe failed
+06-26 23:18:36.622   209   435 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:36.624   209   435 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 13
+06-26 23:18:36.633   209   435 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:36.635   792   862 W C01406/OHOS::RS: RSJankStats::SetJankStats jank frames 26
+06-26 23:18:36.644   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.645   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.645   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.647   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.656 20668 21184 E A00000/NK_CPP: [ERROR][OnLogMessage] GetSockOpt failed, errno:92, strerror:Protocol not available
+06-26 23:18:36.657 20668 21184 I A00000/NK_CPP: [INFO][OnLogMessage] networkkit Connection closed erro_code: 25 ,error_details: No recent network activity after 299056803us. Timeout:299s ,is attempted 0rtt: 0
+06-26 23:18:36.659   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.659   209   435 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:36.669   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.669   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.670   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.670   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.672   209   435 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 13
+06-26 23:18:36.673   792   862 I C01406/OHOS::GE: GEKawaseBlurShaderFilter radius(0) should be [1, 8k], ignore blur.
+06-26 23:18:36.687  3054  3054 I C03f01/NAPI: ID: 49479, cnt: 1616
+06-26 23:18:36.688   209   435 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:36.689  3054  3054 I A01b0d/HICAR: TopAppManager --> COMMON_EVENT_TOP_APP_CHANGE success
+06-26 23:18:36.691   793   370 I C01202/Unordered: Pid 3054 publish COMMON_EVENT_TOP_APP_CHANGE to 100 end(0,0,0,0)
+06-26 23:18:36.691   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.705   792   951 I C01406/RSHardwareThread: CommitAndReleaseLayers report load event frameTime: 35460 missedFrame: 2 frameRate:60 SurfaceName: [ScreenNode]
+06-26 23:18:36.720  2851 28599 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:510,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:18:36.720  2851 28599 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:18:36.720   209   435 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:36.720   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.720   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.721   792   862 I C01406/OHOS::GE: GEKawaseBlurShaderFilter radius(0) should be [1, 8k], ignore blur.
+06-26 23:18:36.721   209   435 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 13
+06-26 23:18:36.721   209   435 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:36.730   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.730   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.735  3054  3054 I A01b01/HOME: LauncherAnimUtil: SCBScenePanelViewModel reset isUiBusy after 500ms
+06-26 23:18:36.740   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.740   209   435 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:36.751   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.751   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.752   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.753   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.753   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.754   792   862 I C01406/OHOS::GE: GEKawaseBlurShaderFilter radius(0) should be [1, 8k], ignore blur.
+06-26 23:18:36.763  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo finish, cnt:635
+06-26 23:18:36.763  3054  3054 I A01b09/RECENT: SCBDesktopCacheManager: FreezeTrack setWallPaperScale old:1, new:1, reason:onInactive
+06-26 23:18:36.788   591   591 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [591 2000 2000] failed
+06-26 23:18:36.789   591   591 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:36.789   591   591 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:36.795   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.795   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.796   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.797   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.797   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.798   792   862 I C01406/OHOS::GE: GEKawaseBlurShaderFilter radius(0) should be [1, 8k], ignore blur.
+06-26 23:18:36.827   591   591 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:18:36.829   591   591 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:18:36.832   591   591 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:18:36.832   133  1029 I C01800/SAMGR: SubscribeSA:200,591_68_1
+06-26 23:18:36.833   133  1029 I C01800/SAMGR: NotifyAddSA:200,591_1
+06-26 23:18:36.835   793  1092 I C01120/BMS: [bundle_mgr_host.cpp(HandleDumpInfos:2096)]dump info arkanalyzer.hapray.agent
+06-26 23:18:36.836   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.836   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.836   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.837   793  1092 I C01120/BMS: [inner_bundle_info.h(GetAllPluginBundleInfo:2194)]pluginBundleInfos size: 0
+06-26 23:18:36.838   591   591 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:18:36.838   591   591 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:18:36.856   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.857   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.857  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo finish, cnt:634
+06-26 23:18:36.858  3054  3054 W A01b01/HOME: SCBScenePanelAnimator: requestSceneContainerDestructionWithTransition animateToImmediately onFinish
+06-26 23:18:36.858  3054  3054 W A01b00/SCB: SCBSCS: getTransitionCount from session 22, 1
+06-26 23:18:36.858  3054  3054 W A01b00/SCB: SCBTM: getTransitionCount from animationMap 22, 1
+06-26 23:18:36.858  3054  3054 I A01b09/RECENT: RecentGestureEventManager: reportEventForRSSIfNeed event:7 args:arkanalyzer.hapray.agent
+06-26 23:18:36.860   842   845 I C01409/APS_MANAGER: SetScene pkgName = com.ohos.sceneboard, scene = BACK_DESKTOP, state = 0
+06-26 23:18:36.860   842   845 W C01409/APS_MANAGER: FrameRateControl removeSceneInfo: unknow scene!
+06-26 23:18:36.860  3054  3054 I A01b00/SCB: AnimateToScheduleUtils: report name: arkanalyzer.hapray.agent event:7
+06-26 23:18:36.862  3054  3054 I A01b01/HOME: LauncherAnimUtil: tag=SCBScenePanelViewModel isUiBusy=false
+06-26 23:18:36.862  3054  3054 W A01b01/HOME: SCBScenePanelAnimator: ExitAppAnimation end.
+06-26 23:18:36.862  3054  3054 I A01b00/SCB: SCBTM: reduceStartExitAnimationCount reason:requestSceneContainerDestructionWithTransition end animationCount:0
+06-26 23:18:36.862  3054  3054 I A01b00/SCB: LocalEventManager: sendLocalEvent, send local event with no receiver
+06-26 23:18:36.862  3054  3054 W A01b00/SCB: SCBSCS: getTransitionCount from session 22, 1
+06-26 23:18:36.862  3054  3054 W A01b00/SCB: SCBTM: getTransitionCount from animationMap 22, 1
+06-26 23:18:36.862  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:18:36.862  3054  3054 I A0001b/AA: OutSideWindowManager: globalSearchStatus: 0
+06-26 23:18:36.862  3054  3054 I A01b09/RECENT: SCBDesktopCacheManager: setDesktopCacheWithDfx Validate cacheFlag:false reason:transitionOutFinishIfNeed
+06-26 23:18:36.862  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:18:36.865  3054  3054 I A0001b/AA: IntelligentAHome --> SCENE_CONTAINER_TRANSITION_OUT_END
+06-26 23:18:36.865  3054  3054 W A01b00/SCB: SCBSCS: transitionOutFinish, id: 22
+06-26 23:18:36.865   295   440 I C01702/CgroupSchedEnhance: [a92ab6984cd2344] HandleGestureAnimation bundleName is arkanalyzer.hapray.agent value 7
+06-26 23:18:36.867  3054  3054 W A01b00/SCB: SCBSCS: clearTransitionCount 22, 1
+06-26 23:18:36.868  3054  3054 I A01b00/SCB: SCBTM: clearTransitionCount 22, 1
+06-26 23:18:36.868  3054  3054 I A01b00/SCB: SCBTM: cleanTransition isCurrentController:true, updateAnimSwipe: true
+06-26 23:18:36.868  3054  3054 W A01b00/SCB: SCBSCS: [SCBSCS] translateX from -135.45714405604772 to 0. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.868  3054  3054 W A01b00/SCB: SCBSCS: [SCBSCS] translateY from 11.285718645368291 to 0. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.868  3054  3054 I A01b00/SCB: SCBSCS: [SCBSCS] scaleX from 0.15378787878787878 to 1. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.868  3054  3054 I A01b00/SCB: SCBSCS: [SCBSCS] scaleY from 0.15378787878787878 to 1. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.869  3054  3054 W A01b00/SCB: SCBSCS: [SCBSCS] border radius from topLeft: 97.77777777777779, topRight: 97.77777777777779, bottomLeft: 97.77777777777779, bottomRight: 97.77777777777779 to 36. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.869  3054  3054 W A01b00/SCB: SCBSCS: [SCBSCS] sceneAlpha from 0 to 1. reason: init, extra: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22)
+06-26 23:18:36.870  3054  3054 I A01b00/SCB: SCBSCS: set NeedRenderClip clipHeight type of number from 1320 to 2856
+06-26 23:18:36.870  3054  3054 W A01b01/HOME: SCBScenePanelAnimator: requestSceneContainerDestructionWithTransition onFinish, animationNum: 1, needRemoved: true, pendingRemove: false
+06-26 23:18:36.870  3054  3054 I A01b00/SCB: SCBTM: exitToFolderEnd folderId: undefined; index: undefined
+06-26 23:18:36.870  3054  3054 W A01c06/ICON: AppIconCommonEvent: onInactive bundleName:arkanalyzer.hapray.agent, [SCBScenePanelViewModel] set icon from hidden to [show], caller: inactiveController, extra info: undefined.
+06-26 23:18:36.870  3054  3054 W A01c06/ICON: AppIconData: [SCBScenePanelViewModel] set icon opacity from [0] to [1], caller: inactiveController, extra: undefined, iconId: AppIcon_Image_arkanalyzer.hapray.agentEntryAbilityentry0_undefined_0
+06-26 23:18:36.871  3054  3456 I C04200/WMS: SetDefaultRequestedOrientation id: 72 defaultRequestedOrientation: 0
+06-26 23:18:36.871  3054  3054 I A01b00/SCB: SCBSCS: clearContainerSessionData
+06-26 23:18:36.871  3054  3054 E A01c06/ICON: CloseAppManager --> deleteCardCache AppIcon_Image_arkanalyzer.hapray.agentEntryAbilityentry0_undefined_0 is not touched card
+06-26 23:18:36.871  3054  3054 W A01c06/ICON: CloseAppManager --> clearAdaptiveIconCache item0 is empty: false
+06-26 23:18:36.873  3054  3054 W A01c06/ICON: CloseAppManager --> clearAdaptiveIconCache item1 is empty: false
+06-26 23:18:36.880   133  1029 I C057c2/IPCObjectProxy: hd:474 ct:1
+06-26 23:18:36.880   133  1029 I C01800/SAMGR: rm SAListener 591,67
+06-26 23:18:36.881   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.881   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.882   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.891   792   862 E C01406/OHOS::RS: RSJankStats::SetReportRsSceneJankEnd error scene
+06-26 23:18:36.891   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.891   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.895  3054  3054 W A01c06/ICON: AppIconCommonEvent: onInactive bundleName:arkanalyzer.hapray.agent, [SCBScenePanelViewModel] set icon from show to [show], caller: requestSceneContainerDestructionWithTransition, extra info: undefined.
+06-26 23:18:36.895  3054  3054 I A01b01/HOME: SCBScenePanelAnimator: destructionWithTransition onFinish controller is false
+06-26 23:18:36.895  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:18:36.895  3054  3054 W A01b01/HOME: SCBSceneContainer: [SCBMain] EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22) enableShow change from true to false. Detail:isPrebuildStageEnableShow:false, showInRecent:false, sceneContainerSession.enableShow:false, showInScrolling:false
+06-26 23:18:36.896  3054  3054 E C03947/AceStateMgmt: [(100000:100000:scope)] FIX THIS APPLICATION ERROR: @Component 'SCBSceneContainer': State variable 'primarySceneParam' has changed during render! It's illegal to change @Component state while build (initial render or re-render) is on-going. Application error! Current log drops 83 line(s).
+06-26 23:18:36.902  3054  3054 E C03947/AceStateMgmt: [(100000:100000:scope)] FIX THIS APPLICATION ERROR: @Component 'SCBSceneContainer:: New UINode objects added to update queue while re-render! - Likely caused by @Component state change during build phase, not allowed. Application error! Current log drops 100 line(s).
+06-26 23:18:36.904  3054  3054 W A01c06/ICON: AppIconModel --> disableShadow:false, isBarPhone:true, isOuterHome:false, isOnlineTheme:false, extra:true, enforceEnableShadow: false
+06-26 23:18:36.908  3054  3054 I A04200/WINDOW: SCBSceneSession: unRegisterAll: 72.
+06-26 23:18:36.909  3054  3054 I A04200/WINDOW: SCBSceneSession: nativeRefAvailability checking with active:false, refCount:0, reason:scene goto destroy.
+06-26 23:18:36.909  3054  3054 I A04200/WINDOW: SCBKioskModeManager: sceneType=SCBScene72 unRegisterKioskModeChangeEvent success
+06-26 23:18:36.910  3054  3054 I A04200/WINDOW: SCBSceneViewModel: release.
+06-26 23:18:36.912  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] OnDetachFromFrameNode id: 72, node id: 11054, type: 1, name: arkanalyzer.hapray.agent
+06-26 23:18:36.912  3054  3054 I C04202/WMSMain: SetShowRecent: in recents: 0, id: 72
+06-26 23:18:36.912  3054  3054 I C01406/OHOS::RS: RSSurfaceNode::~RSSurfaceNode, Node: 130133214101506, Name: agent0
+06-26 23:18:36.912  3054  3054 W C01406/OHOS::RS: RSNodeMap::UnregisterNode: node id 130133214101506 not found
+06-26 23:18:36.913   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.915  3054  3054 I A01c06/ICON: CompanionIcon: aboutToDisappear
+06-26 23:18:36.917  3054  3054 I A04200/WINDOW: SCBScreenSM: screenId: 0, rotationChangeCallbacks: Cannot get source code of funtion, notifyWrapRotateEntry called
+06-26 23:18:36.917  3054  3054 I A04200/WINDOW: SCBScreenSM: notifyWrapRotateEntry: at aboutToAppear (SCBScenePanel.ts:5563:47)
+06-26 23:18:36.917  3054  3054 I A0421d/WMSRotation: [wrapRotationEntryCallback] rotateFuncType:1, reason:2, containerSession:EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22), needAnimation:false, isFromRecent:false, fromUser:false
+06-26 23:18:36.918  3054  3054 I A0421d/WMSRotation: [exitSceneWithRotationRecover] rotateScreenWhenExitScene reason:2
+06-26 23:18:36.918  3054  3054 W A04200/WINDOW: SCBScreenSession: this.rotation: 0getRotatedScreenProperty: {"left":0,"top":0,"width":1320,"height":2856,"radius":0,"rotation":0,"screenId":0,"rsId":0,"defaultScreenOrientation":0,"_rotationOffset":0,"_correctingRotation":0,"_defaultRotation":0,"translateX":0,"translateY":0}
+06-26 23:18:36.918  3054  3054 I A0001b/AA: OutSideWindowManager: globalSearchStatus: 0
+06-26 23:18:36.918  3054  3054 I A01b09/RECENT: SCBDesktopCacheManager: setDesktopCacheWithDfx Validate cacheFlag:false reason:requestSceneContainerDestructionWithTransition animation onFinish
+06-26 23:18:36.918  3054  3054 I A01b00/SCB: UIExceptionDetection --> backgroundBlur exception detection result:false
+06-26 23:18:36.918  3054  3054 I A01b00/SCB: UIExceptionDetection --> clearAllIconCallback is null
+06-26 23:18:36.918  3054  3054 W A01b01/HOME: StartAndExitVisualEffectManager: isStartExitWallpaperBlurDisable mIsStartExitBlurDisable: false, startExitMotionLevel: 1 
+06-26 23:18:36.918  3054  3054 I A01b01/HOME: StartAndExitVisualEffectManager: mIsPowerSaveMode: false
+06-26 23:18:36.918  3054  3054 I A04200/WINDOW: SCBSPM: onBlurTransitionFinish 7 blurComponentTransitionCount:9
+06-26 23:18:36.918  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:APPEXIT_LANDSCAPE setEventExclusive false.
+06-26 23:18:36.919  3054  3054 I A01b0a/GESTURE: SCBGestureNavBar: [AIBAR] receive APP_EXIT_LANDSCAPE event, params=false
+06-26 23:18:36.919  3054  3054 I A01b0a/GESTURE: SCBGestureNavBar: isInExitLandScape is not change
+06-26 23:18:36.919  3054  3054 I A01b09/RECENT: RecentPanelViewModel: requestSceneContainerDestructionWithTransition EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22) notShowSessionDestroy
+06-26 23:18:36.919  3054  3054 I A01b00/SCB: SCBSCS: setMotionBlurRadius: 0, caller: requestSceneContainerDestructionWithTransition end
+06-26 23:18:36.941   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: WindowScene_agent72, id: 13116830125292], on tree: 0, nodeType: 4, uniqueId: null, screenNodeId: 0
+06-26 23:18:36.941   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: WindowScene_agent72, id: 13116830125292], on tree: 0, nodeType: 4, uniqueId: null, screenNodeId: 0
+06-26 23:18:36.942   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:36.942   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:36.953   792   862 I C01406/RsSubThreadCache: ClearCacheSurfaceInThread id:130133214101506
+06-26 23:18:36.953   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:36.954   792   862 I C01401/Bufferqueue: <consumer_surface.cpp:60-~ConsumerSurface>: ~ConsumerSurface, producer_ sptrCnt: 1, uniqueId: 3401614098551.
+06-26 23:18:36.954   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:36.954   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:36.969   257   465 I C02699/MM: HandleAppDied appName=arkanalyzer.hapray.agent appId=20020059
+06-26 23:18:36.969   143   143 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:18:37.036  2851 30478 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:18:37.036  2851 30478 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:18:37.064  2851 32655 I C01560/EmlsrManager: CheckEmlsrSwitchStatus emlsrSwitchCond: 9a, wifiLinkType: 0, wifiConnState: 1, isScreenOn:0, hotspot: 0, p2p: 0, powerSave: 0, HML: 0, throughputValid:0, foregroundAppValid: 0, networkQualityValid: 0, isWhiteApp_:0,isThermalValid: 1
+06-26 23:18:37.073   618   618 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [618 2000 2000] failed
+06-26 23:18:37.073   618   618 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:37.073   618   618 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:37.082   620   620 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:18:37.084   620   620 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s 1201 -a -p Faultlogger -LogSuffixWithMs , calllingUid=2000, calllingPid=620, ppid:618.
+06-26 23:18:37.087  7078  7557 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=620
+06-26 23:18:37.087  7078  7557 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:18:37.089  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo finish, cnt:636
+06-26 23:18:37.089  3054  3054 I A04200/WINDOW: SCBSPM: onBlurTransitionFinish 9 blurComponentTransitionCount:9
+06-26 23:18:37.089  3054  3054 W A01b09/RECENT: SCBScenePanelSession: setBgBlurEnable, isBlurEnable: false, caller function name: onBlurTransitionFinish
+06-26 23:18:37.089  3054  3054 W A01b01/HOME: StartAndExitVisualEffectManager: isStartExitWallpaperBlurDisable mIsStartExitBlurDisable: false, startExitMotionLevel: 1 
+06-26 23:18:37.090  3054  3054 I A01b01/HOME: StartAndExitVisualEffectManager: mIsPowerSaveMode: false
+06-26 23:18:37.090   154  2870 I C02d11/Faultlogger: DumpByCommands: DumpRequest: detail:0, list:0, file:, name:, time:-1
+06-26 23:18:37.090  3054  3054 I A0001b/AA: OutSideWindowManager: globalSearchStatus: 0
+06-26 23:18:37.090  3054  3054 I A01b09/RECENT: SCBDesktopCacheManager: setDesktopCacheWithDfx Validate cacheFlag:false reason:startBlurAnimation
+06-26 23:18:37.090  3054  3054 W A01a00/SYS_UI: LiveCapsuleListVm: start to toggleCapsuleList, param:  {"isUpwards":true,"isUpdateImmediately":false,"needAnimation":true,"needShowStatusBar":false}
+06-26 23:18:37.090  3054  3054 W A01a00/SYS_UI: LiveCapsuleListVm: Visible is not changed, stop toggleCapsuleList.
+06-26 23:18:37.091  7078  7557 I C02d20/DumperService: GetData# SA name:1201 dump success, cmd:-p Faultlogger -LogSuffixWithMs , calllingPid=620!
+06-26 23:18:37.095   436   452 W C01c42/TimeService: t3 25609110
+06-26 23:18:37.096   323   709 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:18:37.097   323   709 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:18:37.101  3054  3054 I A04200/WINDOW: SCBSpecialScenePanel: isBgBlurEnable, isEnableBlur, isTripleAnimBlur:
+06-26 23:18:37.101  3054  3054 I A04200/WINDOW:      false, true, false
+06-26 23:18:37.102   631   631 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [631 2000 2000] failed
+06-26 23:18:37.102   631   631 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:37.102   631   631 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:37.102  3054  3054 I C0393b/AceWindowScene: [(100000:100000:scope)] OnDetachFromFrameNode id: 8, node id: 11071, type: 2109, name: BackgroundBlurView2
+06-26 23:18:37.104  3054  3054 I C01406/RSNode: RSNode::RemoveChild, Id: 13116830122080, SurfaceNode:[Id: 13116830121992, name: BackgroundBlurView2]
+06-26 23:18:37.104  3054  3456 I C04214/WMSPipeLine: UpdateVisibilityInner: id: 8, visibility: 1 -> 0
+06-26 23:18:37.104  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:18:37.105   209   472 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 13
+06-26 23:18:37.105   209   472 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 13, activeWindowId_: -1
+06-26 23:18:37.112   631   631 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [631 2000 2000] failed
+06-26 23:18:37.112   631   631 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:37.112   631   631 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:37.114  3054  3456 E C04215/WMSHierarchy: SceneZOrderCheckProcess: ZOrderCheck start
+06-26 23:18:37.115  3054  3459 I C0420c/WMSEvent: LogWinInfo: eid:446,size:7,idList:7|0|1|100|3054|3054|1;11|0|0|1|3054|3054|1;13|0|0|2|3054|3054|1;20|0|1|5|3054|3054|1;22|0|0|2200|3054|3054|1;24|0|0|2202|3054|3054|1;29|0|0|4102|3054|3054|2;13|0,0|1,1|0,0,1320,2856
+06-26 23:18:37.116   267   467 I C02803/InputWindowsManager: [][PrintWindowNavbar:1948] 22|0|2758|1320|98|1,0|0|1320|98
+06-26 23:18:37.116   154 32534 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/ithermal/lpm/lpm_freq failed.
+06-26 23:18:37.116   154 32534 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/power_supply/Battery/status failed.
+06-26 23:18:37.128   792   792 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: BackgroundBlurView2, id: 13116830121992], on tree: 0, nodeType: 1, uniqueId: 3401614098470, screenNodeId: 0
+06-26 23:18:37.128   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:18:37.128   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:18:37.129   792   792 I C01406/RSUniRenderVisitor: OcclusionInfo [SCBGestureBack22, 13116830122193, 0], [SCBStatusBar17, 13116830122180, 0], [SCBGestureNavBar15, 13116830122176, 0], [SCBFormCenter13, 13116830122166, 0], [SCBDesktop6, 13116830122004, 0], [SCBWallpaper5, 13116830121995, 0], 
+06-26 23:18:37.135   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:18:37.135   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:37.135   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:18:37.135   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:37.135   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:18:37.135   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:37.135   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:18:37.135   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:18:37.135   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:18:37.135   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:18:37.135   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:18:37.135   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:18:37.135   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:18:37.136  3054  3456 I C04217/WMSAttribute: Visibility changed, size: 1, WindowVisibilityInfos [name, winId, visibleState]: [BackgroundBlurView2, 8, 2], 
+06-26 23:18:37.145   295   455 I C01702/CgroupAdjuster: [a92aba984d218a9] AdjustProcessGroup for 3054, source : 10
+06-26 23:18:37.146   793   370 I C01311/AppMS: [ARR2077]wnd call, com.ohos.sceneboard_3054, isEmpty_0, c_2 -> p_0
+06-26 23:18:37.147   209   472 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 13
+06-26 23:18:37.226  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:18:37.228   133  1029 I C01800/SAMGR: NF SA:65962,842_20504
+06-26 23:18:37.229   793  1092 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:18:37.229   793  1092 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:18:37.229   463  1564 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:18:37.230   463  1564 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:18:37.230   463  1564 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:18:37.230   463  1564 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:18:37.231  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:18:37.326  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:18:37.326  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:18:37.326  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:18:37.379   556   595 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:18:37.379   556   595 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:18:37.379   556   595 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:18:37.389   639   639 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [639 2000 2000] failed
+06-26 23:18:37.389   639   639 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:37.389   639   639 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:37.400   639   639 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [639 2000 2000] failed
+06-26 23:18:37.400   639   639 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:18:37.400   639   639 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:18:37.443   133  1029 I C01800/SAMGR: NF SA:65962,842_20505
+06-26 23:18:37.656   133  1029 I C01800/SAMGR: NF SA:65962,842_20506
+06-26 23:18:37.868   133  1029 I C01800/SAMGR: NF SA:65962,842_20507
+06-26 23:18:38.058   295 31967 I C01727/SceneRecognizeExt: [a92abc984c0c074] [ReportExitUserInteractionSceneInner]report exit user interaction scene
+06-26 23:18:38.073  3054  3054 W A01b01/HOME: FormModel: get all forms from layout
+06-26 23:18:38.073   133  1029 I C01800/SAMGR: NF SA:65962,842_20508
+06-26 23:18:38.073  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 0, pageList: 0, is outer: false
+06-26 23:18:38.073  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:18:38.138   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:18:38.138   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:38.138   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:18:38.138   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:38.138   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:18:38.138   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:18:38.138   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:18:38.138   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:18:38.138   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:18:38.138   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:18:38.138   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:18:38.138   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:18:38.138   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:18:38.237  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:18:38.241   793  1092 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:18:38.241   793  1092 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:18:38.241   463  1564 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:18:38.242   463  1564 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:18:38.242   463  1564 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:18:38.242   463  1564 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:18:38.243  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:18:38.288   133  1029 I C01800/SAMGR: NF SA:65962,842_20509
+06-26 23:18:38.331  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:18:38.331  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:18:38.331  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+: SCBGestureManager: onGainFocus
+06-26 23:18:36.085  3054  3054 I A01b0a/GESTURE: SCBGestureManager: resetThirdAppEnable.
+06-26 23:18:36.085  3054  3054 W A01b0a/GESTURE: SCBGestureManager: caller is SceneBoard caller.
+06-26 23:18:36.085  3054  3054 I A01b01/HOME: SCBDesktop: Desktop focus
+06-26 23:18:36.085  3054  3054 I A01a00/SYS_UI: SystemUIView: onDeskTopChange: true
+06-26 23:18:36.085  3054  3054 W A01b01/HOME: ExposureManager --> handleDesktopExposureTimeStart
+06-26 23:18:36.085  3054  3054 I A0001b/AA: OutSideWindowManager: OutSideWindowManager
+06-26 23:18:36.085  3054  3054 I A01b01/HOME: GlobalSearchViewModel: onGlobalSearchStatusChange status: 0, this.searchState : 0
+06-26 23:18:36.085  3054  3054 I A0ff00/SEARCH: GlobalSearchPowerMonitor: desktop or negative screen gain focus
+06-26 23:18:36.085  3054  3054 I A0ff00/SEARCH: GlobalSearchPowerMonitor: isBlockOpen: false
+06-26 23:18:36.086  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] view: WindowScene/127 show
+06-26 23:18:36.086  3054  3054 I C03900/Ace: [(100000:100000:scope)] Update application state , state: ON_ACTIVE
+06-26 23:18:36.086  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] Window: 1 get focus.
+06-26 23:18:36.086  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] Request focus on rootFocusHub: root/0
+06-26 23:18:36.087  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] Request focus on focusView: WindowScene/127.
+06-26 23:18:36.088   792   862 E C01406/OHOS::RS: RenderFrame task too long: 22636 ms
+06-26 23:18:36.090  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeLock file enable del monitor sysno = 25
+06-26 23:18:36.090  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:18:36.090  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:18:36.090   792   862 I C01406/skia: RSSurfaceRenderNodeDrawable::OnDraw name:com.ohos.sceneboardEngineServiceAbility, the number of total processedNodes: 9
+06-26 23:18:36.095  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] WindowScene/secure_field RequestFocusImmediately isOnMainTree:1
+06-26 23:18:36.095  3054  3054 I C0391c/AceFocus: [(100000:100000:scope)] WinFocusMove end, Stack/secure_field onBlur, Stack/secure_field onFocus, start: 2, end: 1, update: 2
+06-26 23:18:36.095  3054  3054 I C03933/AceKeyboard: [(100000:100000:scope)] current focus node: (Stack/153). isDynamic: 0
+06-26 23:18:36.095  3054  3054 I C03933/AceKeyboard: [(100000:100000:scope)] SCB Window focus first, ready to hide keyboard.
+06-26 23:18:36.095  3054  3054 I C03933/AceKeyboard: [(100000:100000:scope)] FrameNode(Stack/153) notNeedSoftKeyboard, Keep:1, Need:1)
+06-26 23:18:36.095   724   748 I C01c10/ImsaKit: line: 179, function: OnRemoteRequest,IMSA, code = 9, callingPid/Uid/timestamp: 3054/20020008/1782487116095
+06-26 23:18:36.095   793  1624 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:18:36.096   793  1624 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:18:36.096   463  1564 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:18:36.096   463  1564 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:18:36.096   463  1564 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+i: Read node failed, title = cpu7_max_freq
+
+ 7
+
+
+7ñ  

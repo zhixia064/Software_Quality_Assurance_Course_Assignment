@@ -1,0 +1,15 @@
+{
+    "app_id": "arkanalyzer.hapray.agent",
+    "app_name": "arkanalyzer.hapray.agent",
+    "app_version": "1.0.0",
+    "scene": "arkanalyzer.hapray.agent_scene5",
+    "device": {
+        "sn": "127.0.0.1:5555",
+        "model": "emulator",
+        "type": "phone",
+        "platform": "HarmonyOS NEXT",
+        "version": "emulator 6.0.0.130(SP7DEVC00E130R4P11)",
+        "others": {}
+    },
+    "timestamp": 1782486855872
+}

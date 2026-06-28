@@ -1,0 +1,51 @@
+{
+  "no_dmp": {
+    "matched": [
+      "CreatePixelMap success, id:1782486900707308,dSize:0,0,sSize:356,356,dHdr:1,sHdr:1,memType:2,cost 1365 us",
+      "CreatePixelMap success, id:1782486901282056,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 9791 us",
+      "CreatePixelMap success, id:1782486903317961,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 500 us",
+      "CreatePixelMap success, id:1782486903333544,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 436 us",
+      "CreatePixelMap success, id:1782486903453898,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 605 us",
+      "CreatePixelMap success, id:1782486904177636,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 352 us",
+      "CreatePixelMap success, id:1782486904178710,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 423 us",
+      "CreatePixelMap success, id:1782486904179727,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 255 us",
+      "CreatePixelMap success, id:1782486904180401,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 211 us",
+      "CreatePixelMap success, id:1782486904181091,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 336 us",
+      "CreatePixelMap success, id:1782486904686659,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 342 us",
+      "CreatePixelMap success, id:1782486904687964,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 267 us",
+      "CreatePixelMap success, id:1782486904688999,dSize:0,0,sSize:95,95,dHdr:1,sHdr:1,memType:2,cost 450 us",
+      "CreatePixelMap success, id:1782486907498218,dSize:0,0,sSize:1280,2340,dHdr:1,sHdr:1,memType:2,cost 42820 us",
+      "CreatePixelMap success, id:1782486919145648,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 2184 us",
+      "CreatePixelMap success, id:1782486919153536,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 14945 us",
+      "CreatePixelMap success, id:1782486919182977,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 2198 us",
+      "CreatePixelMap success, id:1782486919192395,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 3026 us",
+      "CreatePixelMap success, id:1782486919204262,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 11084 us",
+      "CreatePixelMap success, id:1782486919215580,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 10545 us",
+      "CreatePixelMap success, id:1782486919229281,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 2018 us",
+      "CreatePixelMap success, id:1782486919231696,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 1423 us",
+      "CreatePixelMap success, id:1782486919235701,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 1125 us",
+      "CreatePixelMap success, id:1782486919329554,dSize:0,0,sSize:288,288,dHdr:1,sHdr:1,memType:2,cost 1100 us",
+      "CreatePixelMap success, id:1782486919333156,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 426 us",
+      "CreatePixelMap success, id:1782486919468417,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 8200 us",
+      "CreatePixelMap success, id:1782486919477248,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 8732 us",
+      "CreatePixelMap success, id:1782486919493607,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 7410 us",
+      "CreatePixelMap success, id:1782486919501308,dSize:0,0,sSize:512,512,dHdr:1,sHdr:1,memType:2,cost 9252 us",
+      "CreatePixelMap success, id:1782486919512491,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 944 us",
+      "CreatePixelMap success, id:1782486922574144,dSize:144,144,sSize:144,144,dHdr:1,sHdr:1,memType:2,cost 713 us",
+      "CreatePixelMap success, id:1782486929166039,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 179208 us",
+      "CreatePixelMap success, id:1782486929238922,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 144401 us",
+      "CreatePixelMap success, id:1782486932872032,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 72744 us",
+      "CreatePixelMap success, id:1782486932871522,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 94785 us"
+    ]
+  },
+  "big_image_with_target_size": {
+    "matched": []
+  },
+  "big_image_without_target_size": {
+    "matched": []
+  },
+  "image_same_size": {
+    "matched": []
+  },
+  "其他": []
+}

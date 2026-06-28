@@ -1,0 +1,15 @@
+[
+    {
+        "inspector": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene8\\ui\\step1\\inspector_page_1.json",
+        "screenshot": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene8\\ui\\step1\\screenshot_page_1.png",
+        "element_tree": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene8\\ui\\step1\\element_tree_page_1.txt",
+        "rs_tree": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene8\\ui\\step1\\rs_tree_page_1.txt",
+        "page_idx": 1,
+        "description": "step0",
+        "gui_agent": {
+            "action": "",
+            "thinking": "",
+            "message": "Model error: Connection error."
+        }
+    }
+]

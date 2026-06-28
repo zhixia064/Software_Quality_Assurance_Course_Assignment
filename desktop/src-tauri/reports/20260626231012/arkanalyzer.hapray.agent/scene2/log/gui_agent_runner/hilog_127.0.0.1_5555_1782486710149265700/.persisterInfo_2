@@ -1,0 +1,685 @@
+06-26 23:11:25.903  5,136115,25174931398,-;audit: type=1400 audit(1782486685.826:1382280): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:hook_param:s0" dev="tmpfs" ino=51 scontext=u:r:sh:s0 tcontext=u:object_r:hook_param:s0 tclass=file permissive=0
+06-26 23:11:25.903  5,136116,25174931400,-;audit: type=1400 audit(1782486685.826:1382281): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:versiontype_param:s0" dev="tmpfs" ino=113 scontext=u:r:sh:s0 tcontext=u:object_r:versiontype_param:s0 tclass=file permissive=0
+06-26 23:11:25.903  5,136117,25174931402,-;audit: type=1400 audit(1782486685.826:1382282): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:persist_param:s0" dev="tmpfs" ino=52 scontext=u:r:sh:s0 tcontext=u:object_r:persist_param:s0 tclass=file permissive=0
+06-26 23:11:25.903  5,136118,25174931404,-;audit: type=1400 audit(1782486685.826:1382283): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:25.903  5,136119,25174931406,-;audit: type=1400 audit(1782486685.826:1382284): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:26.049  7,136120,25175047019,-;ieee80211 phy0: get_station
+06-26 23:11:26.049   SUBSYSTEM=ieee80211
+06-26 23:11:26.049   DEVICE=+ieee80211:phy0
+06-26 23:11:26.237  4,136121,25175261511,-;express_hotplug open
+06-26 23:11:26.341  4,136122,25175261516,-;express_hotplug read
+06-26 23:11:26.341  3,136123,25175351102,-;[AUTH_CTRL] no auth data for this pid = 600\x0a, tgid
+06-26 23:11:26.341  3,136124,25175352089,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.105  3,136125,25176120247,-;[AUTH_CTRL] no auth data for this pid = 1407\x0a, tgid
+06-26 23:11:27.105  3,136126,25176120249,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.105  3,136127,25176120472,-;[AUTH_CTRL] no auth data for this pid = 2074\x0a, tgid
+06-26 23:11:27.105  7,136128,25176120622,-;ieee80211 phy0: get_station
+06-26 23:11:27.105   SUBSYSTEM=ieee80211
+06-26 23:11:27.105   DEVICE=+ieee80211:phy0
+06-26 23:11:27.105  3,136129,25176121225,-;[AUTH_CTRL] no auth data for this pid = 1197\x0a, tgid
+06-26 23:11:27.105  3,136130,25176121226,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.148  3,136131,25176168296,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.254  4,136132,25176269467,-;express_hotplug open
+06-26 23:11:27.790  4,136133,25176269473,-;express_hotplug read
+06-26 23:11:27.790  3,136134,25176803262,-;[AUTH_CTRL] no auth data for this pid = 16520\x0a, tgid
+06-26 23:11:27.790  3,136135,25176805432,-;[AUTH_CTRL] no auth data for this pid = 133\x0a, tgid
+06-26 23:11:27.790  3,136136,25176806199,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.790  3,136137,25176817289,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:27.893  3,136138,25176911500,-;[AUTH_CTRL] no auth data for this pid = 19384\x0a, tgid
+06-26 23:11:27.893  3,136139,25176911503,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:28.113  7,136140,25177129682,-;ieee80211 phy0: get_station
+06-26 23:11:28.113   SUBSYSTEM=ieee80211
+06-26 23:11:28.113   DEVICE=+ieee80211:phy0
+06-26 23:11:28.153  3,136141,25177157199,-;[AUTH_CTRL] no auth data for this pid = 600\x0a, tgid
+06-26 23:11:28.153  3,136142,25177157202,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:28.266  4,136143,25177282300,-;express_hotplug open
+06-26 23:11:29.125  4,136144,25177282305,-;express_hotplug read
+06-26 23:11:29.125  7,136145,25178140484,-;ieee80211 phy0: get_station
+06-26 23:11:29.125   SUBSYSTEM=ieee80211
+06-26 23:11:29.125   DEVICE=+ieee80211:phy0
+06-26 23:11:29.171  3,136146,25178187042,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:29.171  3,136147,25178187047,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:29.183  3,136148,25178208579,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:29.183  3,136149,25178208582,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:29.207  3,136150,25178233911,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:29.207  3,136151,25178233914,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:29.275  4,136152,25178291165,-;express_hotplug open
+06-26 23:11:29.783  4,136153,25178291173,-;express_hotplug read
+06-26 23:11:29.783  3,136154,25178796361,-;[AUTH_CTRL] no auth data for this pid = 267\x0a, tgid
+06-26 23:11:29.783  3,136155,25178800427,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:30.119  3,136156,25179133385,-;[AUTH_CTRL] no auth data for this pid = 6527\x0a, tgid
+06-26 23:11:30.119  3,136157,25179133389,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:30.141  3,136158,25179133413,-;[AUTH_CTRL] no auth data for this pid = 1435\x0a, tgid
+06-26 23:11:30.141  3,136159,25179154992,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:30.141  7,136160,25179165273,-;ieee80211 phy0: get_station
+06-26 23:11:30.141   SUBSYSTEM=ieee80211
+06-26 23:11:30.141   DEVICE=+ieee80211:phy0
+06-26 23:11:30.283  4,136161,25179298105,-;express_hotplug open
+06-26 23:11:30.454  4,136162,25179298115,-;express_hotplug read
+06-26 23:11:30.454  12,136163,25179461078,-;[pid=1][Init][WARNING][init_signal_handler.c:47]Child process watchdog_service(pid 19176) exit with code : 1
+06-26 23:11:30.472  12,136164,25179464864,-;[pid=1][Init][WARNING][init_signal_handler.c:55]Service warning watchdog_service, SIGCHLD received, pid:19176 uid:1100 status:256.
+06-26 23:11:30.497  14,136165,25179482254,-;[pid=1][Init][INFO][init_common_service.c:887]ServiceReap info watchdog_service pid 19176.
+06-26 23:11:30.498  14,136166,25179500448,-;[pid=1][Init][INFO][init_common_service.c:676]ServiceStart starting:watchdog_service
+06-26 23:11:30.498  14,136167,25179515330,-;[pid=1][Init][INFO][init_common_service.c:702]ServiceStart started info watchdog_service(pid 19487 uid 1100)
+06-26 23:11:30.498  14,136168,25179515898,-;[pid=19487][Init][INFO][init_service.c:120]ServiceExec watchdog_service
+06-26 23:11:30.523  14,136169,25179525815,-;[pid=1][Init][INFO][init_common_service.c:705]starttime:1782486690-472477553, prefork:1782486690-486745473, startedtime:1782486690-487362084
+06-26 23:11:30.548  3,136170,25179543140,-;[AUTH_CTRL] no auth data for this pid = 133\x0a, tgid
+06-26 23:11:30.548  3,136171,25179568549,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:31.063  4,136172,25180079996,-;kauditd_printk_skb: 1337 callbacks suppressed
+06-26 23:11:31.063  5,136173,25180079998,-;audit: type=1400 audit(1782486691.046:1383621): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:31.107  4,136174,25180118145,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:31.108  5,136175,25180133110,-;audit: type=1400 audit(1782486691.046:1383622): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:hitrace_param:s0" dev="tmpfs" ino=55 scontext=u:r:sh:s0 tcontext=u:object_r:hitrace_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136176,25180133113,-;audit: type=1400 audit(1782486691.046:1383623): avc:  denied  { read } for  pid=19496 comm="sh" name="libdfx_signalhandler.z.so" dev="vda" ino=5993 scontext=u:r:sh:s0 tcontext=u:object_r:system_lib_file:s0 tclass=lnk_file permissive=0
+06-26 23:11:31.108  5,136177,25180133115,-;audit: type=1400 audit(1782486691.046:1383624): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:hook_param:s0" dev="tmpfs" ino=51 scontext=u:r:sh:s0 tcontext=u:object_r:hook_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136178,25180133117,-;audit: type=1400 audit(1782486691.046:1383625): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:versiontype_param:s0" dev="tmpfs" ino=113 scontext=u:r:sh:s0 tcontext=u:object_r:versiontype_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136179,25180133119,-;audit: type=1400 audit(1782486691.046:1383626): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:persist_param:s0" dev="tmpfs" ino=52 scontext=u:r:sh:s0 tcontext=u:object_r:persist_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136180,25180133123,-;audit: type=1400 audit(1782486691.046:1383627): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136181,25180133125,-;audit: type=1400 audit(1782486691.046:1383628): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:31.108  5,136182,25180133128,-;audit: type=1400 audit(1782486691.046:1383629): avc:  denied  { read } for  pid=19496 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:31.199  7,136183,25180186499,-;ieee80211 phy0: get_station
+06-26 23:11:31.199   SUBSYSTEM=ieee80211
+06-26 23:11:31.199   DEVICE=+ieee80211:phy0
+06-26 23:11:31.351  4,136184,25180305505,-;express_hotplug open
+06-26 23:11:32.307  4,136185,25180373559,-;express_hotplug read
+06-26 23:11:32.307  7,136186,25181323890,-;ieee80211 phy0: get_station
+06-26 23:11:32.307   SUBSYSTEM=ieee80211
+06-26 23:11:32.307   DEVICE=+ieee80211:phy0
+06-26 23:11:32.361  3,136187,25181367431,-;[AUTH_CTRL] no auth data for this pid = 154\x0a, tgid
+06-26 23:11:32.361  3,136188,25181367435,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:32.361  4,136189,25181384829,-;express_hotplug open
+06-26 23:11:32.449  4,136190,25181389594,-;express_hotplug read
+06-26 23:11:32.450  3,136191,25181459494,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:11:32.450  3,136192,25181464434,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:32.895  3,136193,25181898744,-;[AUTH_CTRL] no auth data for this pid = 12162\x0a, tgid
+06-26 23:11:32.895  3,136194,25181898750,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:33.158  3,136195,25182166595,-;[AUTH_CTRL] no auth data for this pid = 3418\x0a, tgid
+06-26 23:11:33.159  3,136196,25182166600,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:33.325  7,136197,25182343826,-;ieee80211 phy0: get_station
+06-26 23:11:33.325   SUBSYSTEM=ieee80211
+06-26 23:11:33.325   DEVICE=+ieee80211:phy0
+06-26 23:11:33.392  4,136198,25182407154,-;express_hotplug open
+06-26 23:11:33.660  4,136199,25182407165,-;express_hotplug read
+06-26 23:11:33.661  12,136200,25182659498,-;APPSPAWN: [appspawn_kickdog.c:83]App enable -1
+06-26 23:11:34.329  7,136201,25183353944,-;ieee80211 phy0: get_station
+06-26 23:11:34.329   SUBSYSTEM=ieee80211
+06-26 23:11:34.329   DEVICE=+ieee80211:phy0
+06-26 23:11:34.404  4,136202,25183415385,-;express_hotplug open
+06-26 23:11:35.348  4,136203,25183415395,-;express_hotplug read
+06-26 23:11:35.349  7,136204,25184364798,-;ieee80211 phy0: get_station
+06-26 23:11:35.349   SUBSYSTEM=ieee80211
+06-26 23:11:35.349   DEVICE=+ieee80211:phy0
+06-26 23:11:35.420  4,136205,25184431837,-;express_hotplug open
+06-26 23:11:35.758  4,136206,25184431846,-;express_hotplug read
+06-26 23:11:35.758  14,136207,25184753085,-;[pid=1][Init][INFO][kickdog_init.c:130]Kickdog: KickInitdog start
+06-26 23:11:35.758  14,136208,25184768695,-;[pid=1][Init][INFO][kickdog_init.c:79]Kickdog: OpenInitWatchdogFile
+06-26 23:11:35.758  11,136209,25184784327,-;[pid=1][Init][ERROR][kickdog_init.c:52]Kickdog:open /proc/sys/hguard/user_list fail,errno:2
+06-26 23:11:35.783  14,136210,25184800435,-;[pid=1][Init][INFO][kickdog_init.c:93]Kickdog: open end,result:-1
+06-26 23:11:35.889  3,136211,25184900471,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:35.890  3,136212,25184900473,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:35.915  12,136213,25184927464,-;APPSPAWN: [appspawn_kickdog.c:83]Nweb enable -1
+06-26 23:11:36.098  3,136214,25185111628,-;[AUTH_CTRL] no auth data for this pid = 6356\x0a, tgid
+06-26 23:11:36.098  3,136215,25185111632,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.114  3,136216,25185127579,-;[AUTH_CTRL] no auth data for this pid = 1165\x0a, tgid
+06-26 23:11:36.114  3,136217,25185127629,-;[AUTH_CTRL] no auth data for this pid = 1646\x0a, tgid
+06-26 23:11:36.114  3,136218,25185127631,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.114  3,136219,25185132415,-;[AUTH_CTRL] no auth data for this pid = 3269\x0a, tgid
+06-26 23:11:36.114  3,136220,25185132417,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.137  3,136221,25185147453,-;[AUTH_CTRL] no auth data for this pid = 1466\x0a, tgid
+06-26 23:11:36.138  3,136222,25185155934,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.138  3,136223,25185165369,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.364  7,136224,25185377142,-;ieee80211 phy0: get_station
+06-26 23:11:36.364   SUBSYSTEM=ieee80211
+06-26 23:11:36.364   DEVICE=+ieee80211:phy0
+06-26 23:11:36.433  4,136225,25185406418,-;kauditd_printk_skb: 931 callbacks suppressed
+06-26 23:11:36.433  5,136226,25185406422,-;audit: type=1400 audit(1782486696.377:1384538): avc:  denied  { ioctl } for  pid=3054 comm="ohos.sceneboard" path="/dev/access_token_id" dev="tmpfs" ino=228 ioctlcmd=0x5413 scontext=u:r:sceneboard_hap:s0 tcontext=u:object_r:dev_at_file:s0 tclass=chr_file permissive=0
+06-26 23:11:36.433  4,136227,25185450844,-;express_hotplug open
+06-26 23:11:36.438  4,136228,25185460291,-;express_hotplug read
+06-26 23:11:36.439  5,136229,25185461474,-;audit: type=1400 audit(1782486696.407:1384539): avc:  denied  { read } for  pid=19618 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:36.439  3,136230,25185463073,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:36.439  3,136231,25185463076,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.439  3,136232,25185463498,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:36.439  3,136233,25185463500,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.453  4,136234,25185474779,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:36.453  4,136235,25185474973,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:36.453  4,136236,25185474978,-;audit: audit_lost=18785 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:36.453  3,136237,25185474979,-;audit: backlog limit exceeded
+06-26 23:11:36.453  4,136238,25185475183,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:36.453  4,136239,25185475362,-;audit: audit_lost=18786 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:36.453  3,136240,25185475367,-;audit: backlog limit exceeded
+06-26 23:11:36.453  4,136241,25185475592,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:36.611  3,136242,25185587706,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:36.613  3,136243,25185624463,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.613  3,136244,25185633556,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:36.629  3,136245,25185639159,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:36.630  3,136246,25185646391,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.630  3,136247,25185657844,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:36.667  3,136248,25185692572,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:36.667  3,136249,25185692576,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:37.366  7,136250,25186385332,-;ieee80211 phy0: get_station
+06-26 23:11:37.366   SUBSYSTEM=ieee80211
+06-26 23:11:37.366   DEVICE=+ieee80211:phy0
+06-26 23:11:37.440  3,136251,25186443483,-;[AUTH_CTRL] no auth data for this pid = 154\x0a, tgid
+06-26 23:11:37.440  3,136252,25186443488,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:37.446  3,136253,25186470075,-;[AUTH_CTRL] no auth data for this pid = 154\x0a, tgid
+06-26 23:11:37.446  3,136254,25186470080,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:37.476  4,136255,25186488579,-;express_hotplug open
+06-26 23:11:37.577  4,136256,25186495953,-;express_hotplug read
+06-26 23:11:37.577  3,136257,25186591059,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:37.577  3,136258,25186595879,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:37.660  14,136259,25186670920,-;[pid=1][PARAM][INFO][param_service.c:195]Handle set param msgId 2 pid 19651 key: hilog.loggable.global
+06-26 23:11:37.660  3,136260,25186671999,-;[AUTH_CTRL] no auth data for this pid = 18254\x0a, tgid
+06-26 23:11:37.660  3,136261,25186682378,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:38.374  7,136262,25187395017,-;ieee80211 phy0: get_station
+06-26 23:11:38.374   SUBSYSTEM=ieee80211
+06-26 23:11:38.374   DEVICE=+ieee80211:phy0
+06-26 23:11:38.497  4,136263,25187510189,-;express_hotplug open
+06-26 23:11:39.115  4,136264,25187510195,-;express_hotplug read
+06-26 23:11:39.115  3,136265,25188127810,-;[AUTH_CTRL] no auth data for this pid = 2074\x0a, tgid
+06-26 23:11:39.115  3,136266,25188128089,-;[AUTH_CTRL] no auth data for this pid = 1197\x0a, tgid
+06-26 23:11:39.115  3,136267,25188128135,-;[AUTH_CTRL] no auth data for this pid = 1407\x0a, tgid
+06-26 23:11:39.115  3,136268,25188128137,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:39.115  3,136269,25188134770,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:39.162  3,136270,25188179400,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:39.245  3,136271,25188252736,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:39.245  3,136272,25188252740,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:39.245  3,136273,25188273263,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:39.245  3,136274,25188273266,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:39.397  7,136275,25188412066,-;ieee80211 phy0: get_station
+06-26 23:11:39.397   SUBSYSTEM=ieee80211
+06-26 23:11:39.397   DEVICE=+ieee80211:phy0
+06-26 23:11:39.511  4,136276,25188524224,-;express_hotplug open
+06-26 23:11:40.405  4,136277,25188524231,-;express_hotplug read
+06-26 23:11:40.405  7,136278,25189425933,-;ieee80211 phy0: get_station
+06-26 23:11:40.405   SUBSYSTEM=ieee80211
+06-26 23:11:40.405   DEVICE=+ieee80211:phy0
+06-26 23:11:40.516  4,136279,25189531570,-;express_hotplug open
+06-26 23:11:40.731  4,136280,25189531581,-;express_hotplug read
+06-26 23:11:40.732  12,136281,25189726656,-;[pid=1][Init][WARNING][init_signal_handler.c:47]Child process watchdog_service(pid 19487) exit with code : 1
+06-26 23:11:40.769  12,136282,25189731811,-;[pid=1][Init][WARNING][init_signal_handler.c:55]Service warning watchdog_service, SIGCHLD received, pid:19487 uid:1100 status:256.
+06-26 23:11:40.769  14,136283,25189760148,-;[pid=1][Init][INFO][init_common_service.c:887]ServiceReap info watchdog_service pid 19487.
+06-26 23:11:40.796  14,136284,25189779944,-;[pid=1][Init][INFO][init_common_service.c:676]ServiceStart starting:watchdog_service
+06-26 23:11:40.797  14,136285,25189799701,-;[pid=1][Init][INFO][init_common_service.c:702]ServiceStart started info watchdog_service(pid 19746 uid 1100)
+06-26 23:11:40.797  14,136286,25189799968,-;[pid=19746][Init][INFO][init_service.c:120]ServiceExec watchdog_service
+06-26 23:11:41.017  14,136287,25189810545,-;[pid=1][Init][INFO][init_common_service.c:705]starttime:1782486700-751970294, prefork:1782486700-770068776, startedtime:1782486700-771733453
+06-26 23:11:41.017  3,136288,25190019998,-;[AUTH_CTRL] no auth data for this pid = 133\x0a, tgid
+06-26 23:11:41.017  3,136289,25190034560,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:41.438  7,136290,25190452456,-;ieee80211 phy0: get_station
+06-26 23:11:41.438   SUBSYSTEM=ieee80211
+06-26 23:11:41.438   DEVICE=+ieee80211:phy0
+06-26 23:11:41.488  4,136291,25190466861,-;kauditd_printk_skb: 1492 callbacks suppressed
+06-26 23:11:41.488  5,136292,25190466864,-;audit: type=1400 audit(1782486701.436:1385965): avc:  denied  { ioctl } for  pid=3054 comm="ohos.sceneboard" path="/dev/access_token_id" dev="tmpfs" ino=228 ioctlcmd=0x5413 scontext=u:r:sceneboard_hap:s0 tcontext=u:object_r:dev_at_file:s0 tclass=chr_file permissive=0
+06-26 23:11:41.541  4,136293,25190554306,-;express_hotplug open
+06-26 23:11:41.591  4,136294,25190554317,-;express_hotplug read
+06-26 23:11:41.592  5,136295,25190592273,-;audit: type=1400 audit(1782486701.556:1385966): avc:  denied  { read } for  pid=19771 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:41.592  4,136296,25190614331,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:41.592  4,136297,25190616241,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:41.592  4,136298,25190616245,-;audit: audit_lost=18810 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:41.592  3,136299,25190616247,-;audit: backlog limit exceeded
+06-26 23:11:41.592  4,136300,25190617392,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:41.592  4,136301,25190617396,-;audit: audit_lost=18811 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:41.592  3,136302,25190617397,-;audit: backlog limit exceeded
+06-26 23:11:41.630  5,136303,25190644685,-;audit: type=1400 audit(1782486701.556:1385967): avc:  denied  { read } for  pid=19771 comm="sh" name="u:object_r:hitrace_param:s0" dev="tmpfs" ino=55 scontext=u:r:sh:s0 tcontext=u:object_r:hitrace_param:s0 tclass=file permissive=0
+06-26 23:11:42.132  3,136304,25191136730,-;[AUTH_CTRL] no auth data for this pid = 1435\x0a, tgid
+06-26 23:11:42.132  3,136305,25191136732,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:42.152  3,136306,25191137232,-;[AUTH_CTRL] no auth data for this pid = 6527\x0a, tgid
+06-26 23:11:42.152  3,136307,25191164015,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:42.453  7,136308,25191467495,-;ieee80211 phy0: get_station
+06-26 23:11:42.453   SUBSYSTEM=ieee80211
+06-26 23:11:42.453   DEVICE=+ieee80211:phy0
+06-26 23:11:42.539  3,136309,25191545374,-;[AUTH_CTRL] no auth data for this pid = 154\x0a, tgid
+06-26 23:11:42.539  3,136310,25191545377,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:42.548  4,136311,25191567481,-;express_hotplug open
+06-26 23:11:43.468  4,136312,25191567487,-;express_hotplug read
+06-26 23:11:43.468  7,136313,25192484871,-;ieee80211 phy0: get_station
+06-26 23:11:43.468   SUBSYSTEM=ieee80211
+06-26 23:11:43.468   DEVICE=+ieee80211:phy0
+06-26 23:11:43.546  3,136314,25192560357,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:11:43.546  3,136315,25192560361,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:43.562  4,136316,25192571465,-;express_hotplug open
+06-26 23:11:43.673  4,136317,25192583165,-;express_hotplug read
+06-26 23:11:43.673  12,136318,25192687352,-;APPSPAWN: [appspawn_kickdog.c:83]App enable -1
+06-26 23:11:44.396  4,136319,25193412015,-;express_gpu invoke_id a0000000d 
+06-26 23:11:44.446  4,136320,25193412020,-;express_gpu device id 10, func id 13
+06-26 23:11:44.446  4,136321,25193458368,-;express_gpu invoke_id a0000000d 
+06-26 23:11:44.489  4,136322,25193466268,-;express_gpu device id 10, func id 13
+06-26 23:11:44.489  7,136323,25193504876,-;ieee80211 phy0: get_station
+06-26 23:11:44.489   SUBSYSTEM=ieee80211
+06-26 23:11:44.489   DEVICE=+ieee80211:phy0
+06-26 23:11:44.504  4,136324,25193519034,-;express_gpu invoke_id a0000000d 
+06-26 23:11:44.564  4,136325,25193519037,-;express_gpu device id 10, func id 13
+06-26 23:11:44.564  4,136326,25193575043,-;express_gpu invoke_id a0000000d 
+06-26 23:11:44.564  4,136327,25193581474,-;express_gpu device id 10, func id 13
+06-26 23:11:44.577  4,136328,25193592016,-;express_hotplug open
+06-26 23:11:44.890  4,136329,25193599219,-;express_hotplug read
+06-26 23:11:44.890  3,136330,25193894461,-;[AUTH_CTRL] no auth data for this pid = 12162\x0a, tgid
+06-26 23:11:44.890  3,136331,25193904742,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:45.172  3,136332,25194175935,-;[AUTH_CTRL] no auth data for this pid = 3418\x0a, tgid
+06-26 23:11:45.172  3,136333,25194175942,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:45.504  7,136334,25194520215,-;ieee80211 phy0: get_station
+06-26 23:11:45.504   SUBSYSTEM=ieee80211
+06-26 23:11:45.504   DEVICE=+ieee80211:phy0
+06-26 23:11:45.592  4,136335,25194615760,-;express_hotplug open
+06-26 23:11:45.818  4,136336,25194615766,-;express_hotplug read
+06-26 23:11:45.819  14,136337,25194815247,-;[pid=1][Init][INFO][kickdog_init.c:130]Kickdog: KickInitdog start
+06-26 23:11:45.819  14,136338,25194833817,-;[pid=1][Init][INFO][kickdog_init.c:79]Kickdog: OpenInitWatchdogFile
+06-26 23:11:45.819  11,136339,25194846215,-;[pid=1][Init][ERROR][kickdog_init.c:52]Kickdog:open /proc/sys/hguard/user_list fail,errno:2
+06-26 23:11:45.844  14,136340,25194860062,-;[pid=1][Init][INFO][kickdog_init.c:93]Kickdog: open end,result:-1
+06-26 23:11:45.908  3,136341,25194916867,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:45.909  3,136342,25194916871,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:45.934  12,136343,25194947411,-;APPSPAWN: [appspawn_kickdog.c:83]Nweb enable -1
+06-26 23:11:46.178  3,136344,25195189793,-;[AUTH_CTRL] no auth data for this pid = 133\x0a, tgid
+06-26 23:11:46.178  3,136345,25195189798,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:46.508  7,136346,25195531597,-;ieee80211 phy0: get_station
+06-26 23:11:46.508   SUBSYSTEM=ieee80211
+06-26 23:11:46.508   DEVICE=+ieee80211:phy0
+06-26 23:11:46.510  4,136347,25195532830,-;kauditd_printk_skb: 1038 callbacks suppressed
+06-26 23:11:46.510  5,136348,25195532835,-;audit: type=1400 audit(1782486706.501:1386992): avc:  denied  { ioctl } for  pid=3054 comm="ohos.sceneboard" path="/dev/access_token_id" dev="tmpfs" ino=228 ioctlcmd=0x5413 scontext=u:r:sceneboard_hap:s0 tcontext=u:object_r:dev_at_file:s0 tclass=chr_file permissive=0
+06-26 23:11:46.591  3,136349,25195597921,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:46.591  3,136350,25195615367,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:46.617  4,136351,25195631358,-;express_hotplug open
+06-26 23:11:46.724  4,136352,25195641137,-;express_hotplug read
+06-26 23:11:46.725  5,136353,25195709459,-;audit: type=1400 audit(1782486706.676:1386993): avc:  denied  { read } for  pid=19889 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:46.725  4,136354,25195726330,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:46.725  5,136355,25195743106,-;audit: type=1400 audit(1782486706.680:1386994): avc:  denied  { read } for  pid=19889 comm="sh" name="u:object_r:hitrace_param:s0" dev="tmpfs" ino=55 scontext=u:r:sh:s0 tcontext=u:object_r:hitrace_param:s0 tclass=file permissive=0
+06-26 23:11:46.725  4,136356,25195752512,-;audit: audit_lost=18817 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:46.725  3,136357,25195752514,-;audit: backlog limit exceeded
+06-26 23:11:46.755  4,136358,25195753155,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:46.755  5,136359,25195783661,-;audit: type=1400 audit(1782486706.680:1386995): avc:  denied  { read } for  pid=19889 comm="sh" name="libdfx_signalhandler.z.so" dev="vda" ino=5993 scontext=u:r:sh:s0 tcontext=u:object_r:system_lib_file:s0 tclass=lnk_file permissive=0
+06-26 23:11:46.755  5,136360,25195783664,-;audit: type=1400 audit(1782486706.680:1386996): avc:  denied  { read } for  pid=19889 comm="sh" name="u:object_r:hook_param:s0" dev="tmpfs" ino=51 scontext=u:r:sh:s0 tcontext=u:object_r:hook_param:s0 tclass=file permissive=0
+06-26 23:11:46.756  5,136361,25195783667,-;audit: type=1400 audit(1782486706.680:1386997): avc:  denied  { read } for  pid=19889 comm="sh" name="u:object_r:versiontype_param:s0" dev="tmpfs" ino=113 scontext=u:r:sh:s0 tcontext=u:object_r:versiontype_param:s0 tclass=file permissive=0
+06-26 23:11:47.540  7,136362,25196554857,-;ieee80211 phy0: get_station
+06-26 23:11:47.540   SUBSYSTEM=ieee80211
+06-26 23:11:47.540   DEVICE=+ieee80211:phy0
+06-26 23:11:47.646  4,136363,25196659010,-;express_hotplug open
+06-26 23:11:48.096  4,136364,25196659017,-;express_hotplug read
+06-26 23:11:48.096  3,136365,25197106568,-;[AUTH_CTRL] no auth data for this pid = 6356\x0a, tgid
+06-26 23:11:48.096  3,136366,25197111436,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.117  3,136367,25197123287,-;[AUTH_CTRL] no auth data for this pid = 3269\x0a, tgid
+06-26 23:11:48.117  3,136368,25197132518,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.127  3,136369,25197137756,-;[AUTH_CTRL] no auth data for this pid = 1466\x0a, tgid
+06-26 23:11:48.127  3,136370,25197146478,-;[AUTH_CTRL] no auth data for this pid = 1646\x0a, tgid
+06-26 23:11:48.127  3,136371,25197146870,-;[AUTH_CTRL] no auth data for this pid = 1165\x0a, tgid
+06-26 23:11:48.127  3,136372,25197146873,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.139  3,136373,25197157489,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.188  3,136374,25197207802,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.563  7,136375,25197577253,-;ieee80211 phy0: get_station
+06-26 23:11:48.563   SUBSYSTEM=ieee80211
+06-26 23:11:48.563   DEVICE=+ieee80211:phy0
+06-26 23:11:48.590  3,136376,25197606487,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:11:48.591  3,136377,25197606491,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:48.659  4,136378,25197677968,-;express_hotplug open
+06-26 23:11:49.293  4,136379,25197678060,-;express_hotplug read
+06-26 23:11:49.293  3,136380,25198300687,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:49.293  3,136381,25198305594,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.310  3,136382,25198332187,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:11:49.310  3,136383,25198332191,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.567  7,136384,25198582982,-;ieee80211 phy0: get_station
+06-26 23:11:49.567   SUBSYSTEM=ieee80211
+06-26 23:11:49.567   DEVICE=+ieee80211:phy0
+06-26 23:11:49.664  3,136385,25198672316,-;[AUTH_CTRL] no auth data for this pid = 18254\x0a, tgid
+06-26 23:11:49.664  3,136386,25198672318,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.684  4,136387,25198696639,-;express_hotplug open
+06-26 23:11:49.935  4,136388,25198696645,-;express_hotplug read
+06-26 23:11:49.935  3,136389,25198954134,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:49.935  3,136390,25198955016,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.935  3,136391,25198955091,-;[AUTH_CTRL] no auth data for this pid = 209\x0a, tgid
+06-26 23:11:49.935  3,136392,25198955092,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.935  3,136393,25198955198,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.935  3,136394,25198955199,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.960  3,136395,25198964707,-;[AUTH_CTRL] no auth data for this pid = 792\x0a, tgid
+06-26 23:11:49.960  3,136396,25198974715,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.960  3,136397,25198976357,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.960  3,136398,25198976359,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.960  3,136399,25198976817,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.960  3,136400,25198976819,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.960  3,136401,25198976998,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.960  3,136402,25198977000,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.960  3,136403,25198988136,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136404,25198989162,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:49.972  3,136405,25198997277,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136406,25198997280,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136407,25198998603,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136408,25198998605,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136409,25198999324,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136410,25198999325,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136411,25198999372,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136412,25198999373,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136413,25198999493,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136414,25198999494,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136415,25198999549,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136416,25198999550,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136417,25198999589,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.972  3,136418,25198999590,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.972  3,136419,25198999667,-;[AUTH_CTRL] no auth data for this pid = 397\x0a, tgid
+06-26 23:11:49.972  3,136420,25198999668,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.995  3,136421,25199012743,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:49.995  3,136422,25199016659,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:49.995  3,136423,25199016661,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:49.995  3,136424,25199023045,-;[AUTH_CTRL] no auth data for this pid = 397\x0a, tgid
+06-26 23:11:49.995  3,136425,25199023046,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.007  3,136426,25199023482,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.007  3,136427,25199025929,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:50.007  3,136428,25199032102,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.013  3,136429,25199036015,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:50.013  3,136430,25199036016,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.013  3,136431,25199041697,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.059  3,136432,25199052296,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.059  6,136433,25199071349,-;binder: 3054:3456 transaction failed 29189/-22, size 80-0 line 3328
+06-26 23:11:50.059  3,136434,25199077768,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.059  3,136435,25199079679,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.059  3,136436,25199081960,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.059  3,136437,25199081961,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.078  3,136438,25199094382,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.078  3,136439,25199095651,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.078  3,136440,25199106508,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.114  3,136441,25199114839,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.114  3,136442,25199137360,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.114  6,136443,25199137379,-;binder: 3054:3456 transaction failed 29189/-22, size 368-0 line 3328
+06-26 23:11:50.114  6,136444,25199139593,-;binder: 3054:3456 transaction failed 29189/-22, size 52-0 line 3328
+06-26 23:11:50.131  3,136445,25199148461,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.184  4,136446,25199164075,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.184  3,136447,25199196429,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:50.243  4,136448,25199203651,-;express_gpu device id 10, func id 11
+06-26 23:11:50.243  3,136449,25199212854,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.243  3,136450,25199221157,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:50.243  4,136451,25199238125,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.243  3,136452,25199249934,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.243  3,136453,25199251977,-;[AUTH_CTRL] no auth data for this pid = 1435\x0a, tgid
+06-26 23:11:50.243  3,136454,25199260180,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.243  3,136455,25199260383,-;[AUTH_CTRL] no auth data for this pid = 209\x0a, tgid
+06-26 23:11:50.243  3,136456,25199260384,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.243  3,136457,25199260758,-;[AUTH_CTRL] no auth data for this pid = 257\x0a, tgid
+06-26 23:11:50.243  3,136458,25199260759,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.243  4,136459,25199261147,-;express_gpu device id 10, func id 11
+06-26 23:11:50.243  3,136460,25199261271,-;[AUTH_CTRL] no auth data for this pid = 209\x0a, tgid
+06-26 23:11:50.243  3,136461,25199261272,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.310  3,136462,25199274170,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.310  4,136463,25199327187,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.310  3,136464,25199331649,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.310  3,136465,25199332084,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.310  3,136466,25199332183,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.310  3,136467,25199332465,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.310  3,136468,25199332763,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.340  3,136469,25199341000,-;[AUTH_CTRL] no auth data for this pid = 1435\x0a, tgid
+06-26 23:11:50.340  4,136470,25199350433,-;express_gpu device id 10, func id 11
+06-26 23:11:50.340  3,136471,25199350649,-;[AUTH_CTRL] no auth data for this pid = 154\x0a, tgid
+06-26 23:11:50.340  3,136472,25199365229,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.397  4,136473,25199398821,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.397  3,136474,25199403766,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.397  4,136475,25199411613,-;express_gpu device id 10, func id 11
+06-26 23:11:50.397  3,136476,25199415774,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.397  3,136477,25199416258,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:50.531  3,136478,25199505166,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:50.532  4,136479,25199540462,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.532  3,136480,25199548182,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:50.594  7,136481,25199596918,-;ieee80211 phy0: get_station
+06-26 23:11:50.594   SUBSYSTEM=ieee80211
+06-26 23:11:50.594   DEVICE=+ieee80211:phy0
+06-26 23:11:50.720  4,136482,25199607244,-;express_gpu device id 10, func id 11
+06-26 23:11:50.720  4,136483,25199709598,-;express_hotplug open
+06-26 23:11:50.720  4,136484,25199722151,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.720  4,136485,25199730841,-;express_hotplug read
+06-26 23:11:50.947  4,136486,25199737976,-;express_gpu device id 10, func id 11
+06-26 23:11:50.947  4,136487,25199965055,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.961  4,136488,25199969077,-;express_gpu device id 10, func id 11
+06-26 23:11:50.961  4,136489,25199980810,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.995  4,136490,25199984932,-;express_gpu device id 10, func id 11
+06-26 23:11:50.995  4,136491,25200008958,-;express_gpu invoke_id a0000000b 
+06-26 23:11:50.995  4,136492,25200016138,-;express_gpu device id 10, func id 11
+06-26 23:11:51.008  12,136493,25200019322,-;[pid=1][Init][WARNING][init_signal_handler.c:47]Child process watchdog_service(pid 19746) exit with code : 1
+06-26 23:11:51.022  12,136494,25200029562,-;[pid=1][Init][WARNING][init_signal_handler.c:55]Service warning watchdog_service, SIGCHLD received, pid:19746 uid:1100 status:256.
+06-26 23:11:51.054  4,136495,25200045347,-;express_gpu invoke_id a0000000b 
+06-26 23:11:51.054  14,136496,25200058225,-;[pid=1][Init][INFO][init_common_service.c:887]ServiceReap info watchdog_service pid 19746.
+06-26 23:11:51.070  4,136497,25200068334,-;express_gpu device id 10, func id 11
+06-26 23:11:51.105  14,136498,25200095211,-;[pid=1][Init][INFO][init_common_service.c:676]ServiceStart starting:watchdog_service
+06-26 23:11:51.105  4,136499,25200100345,-;express_gpu invoke_id a0000000b 
+06-26 23:11:51.105  14,136500,25200100735,-;[pid=1][Init][INFO][init_common_service.c:702]ServiceStart started info watchdog_service(pid 20038 uid 1100)
+06-26 23:11:51.105  4,136501,25200114496,-;express_gpu device id 10, func id 11
+06-26 23:11:51.105  14,136502,25200118518,-;[pid=1][Init][INFO][init_common_service.c:705]starttime:1782486711-67245728, prefork:1782486711-72039350, startedtime:1782486711-72762635
+06-26 23:11:51.110  3,136503,25200130767,-;[AUTH_CTRL] no auth data for this pid = 1407\x0a, tgid
+06-26 23:11:51.139  14,136504,25200134970,-;[pid=20038][Init][INFO][init_service.c:120]ServiceExec watchdog_service
+06-26 23:11:51.139  3,136505,25200139439,-;[AUTH_CTRL] no auth data for this pid = 1197\x0a, tgid
+06-26 23:11:51.139  3,136506,25200154016,-;[AUTH_CTRL] no auth data for this pid = 2074\x0a, tgid
+06-26 23:11:51.139  3,136507,25200154019,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:51.139  3,136508,25200156808,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:51.139  3,136509,25200163535,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:51.180  4,136510,25200185128,-;express_gpu invoke_id a0000000b 
+06-26 23:11:51.180  3,136511,25200201734,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:51.192  4,136512,25200202023,-;express_gpu device id 10, func id 11
+06-26 23:11:51.192  3,136513,25200209167,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:51.237  4,136514,25200253214,-;express_gpu invoke_id a0000000b 
+class=file permissive=0
+06-26 23:11:20.761  4,135898,25169784699,-;express_gpu device id 10, func id 11
+06-26 23:11:20.761  5,135899,25169789389,-;audit: type=1400 audit(1782486680.708:1381121): avc:  denied  { read } for  pid=19182 comm="sh" name="libdfx_signalhandler.z.so" dev="vda" ino=5993 scontext=u:r:sh:s0 tcontext=u:object_r:system_lib_file:s0 tclass=lnk_file permissive=0
+06-26 23:11:20.862  5,135900,25169852263,-;audit: type=1400 audit(1782486680.708:1381122): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:hook_param:s0" dev="tmpfs" ino=51 scontext=u:r:sh:s0 tcontext=u:object_r:hook_param:s0 tclass=file permissive=0
+06-26 23:11:20.862  5,135901,25169890249,-;audit: type=1400 audit(1782486680.708:1381123): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:versiontype_param:s0" dev="tmpfs" ino=113 scontext=u:r:sh:s0 tcontext=u:object_r:versiontype_param:s0 tclass=file permissive=0
+06-26 23:11:20.904  3,135902,25169896589,-;[AUTH_CTRL] no auth data for this pid = 12162\x0a, tgid
+06-26 23:11:20.904  5,135903,25169922459,-;audit: type=1400 audit(1782486680.708:1381124): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:persist_param:s0" dev="tmpfs" ino=52 scontext=u:r:sh:s0 tcontext=u:object_r:persist_param:s0 tclass=file permissive=0
+06-26 23:11:20.904  3,135904,25169922460,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:20.977  5,135905,25169976915,-;audit: type=1400 audit(1782486680.708:1381125): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:20.978  5,135906,25170005712,-;audit: type=1400 audit(1782486680.708:1381126): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:21.041  5,135907,25170035144,-;audit: type=1400 audit(1782486680.708:1381127): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:21.041  5,135908,25170068748,-;audit: type=1400 audit(1782486680.708:1381128): avc:  denied  { read } for  pid=19182 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:21.108  3,135909,25170119407,-;[AUTH_CTRL] no auth data for this pid = 1435\x0a, tgid
+06-26 23:11:21.108  3,135910,25170119411,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.142  4,135911,25170158350,-;express_hotplug open
+06-26 23:11:21.175  4,135912,25170158358,-;express_hotplug read
+06-26 23:11:21.175  3,135913,25170185627,-;[AUTH_CTRL] no auth data for this pid = 3418\x0a, tgid
+06-26 23:11:21.175  3,135914,25170190920,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.279  3,135915,25170289776,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:21.279  3,135916,25170289779,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.301  3,135917,25170318914,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:21.301  3,135918,25170318917,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.428  6,135919,25170364097,-;sharefs: mounted on top of /mnt/sandbox/100/arkanalyzer.hapray.agent/mnt/storage/Users type tmpfs
+06-26 23:11:21.429  6,135920,25170381103,-;sharefs: mounted on top of /mnt/sandbox/100/arkanalyzer.hapray.agent/mnt/storage/external type tmpfs
+06-26 23:11:21.429  6,135921,25170402280,-;sharefs: mounted on top of /mnt/sandbox/100/arkanalyzer.hapray.agent/mnt/storage/userExternal type tmpfs
+06-26 23:11:21.429  3,135922,25170407794,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:11:21.429  3,135923,25170414918,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.429  6,135924,25170415385,-;sharefs: mounted on top of /mnt/sandbox/100/arkanalyzer.hapray.agent/mnt/storage/hmdfs type tmpfs
+06-26 23:11:21.429  3,135925,25170416462,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:21.429  3,135926,25170416468,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.429  3,135927,25170422796,-;[AUTH_CTRL] no auth data for this pid = 3269\x0a, tgid
+06-26 23:11:21.429  6,135928,25170431951,-;sharefs: mounted on top of /mnt/sandbox/100/arkanalyzer.hapray.agent/mnt/storage/ANCO_APP_DATA type tmpfs
+06-26 23:11:21.429  3,135929,25170442462,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.475  3,135930,25170491035,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:21.523  3,135931,25170538495,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:21.523  3,135932,25170538499,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.535  4,135933,25170552445,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.535  3,135934,25170553617,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:11:21.535  3,135935,25170553619,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.553  3,135936,25170564152,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:21.553  3,135937,25170567243,-;[AUTH_CTRL] no auth data for this pid = 323\x0a, tgid
+06-26 23:11:21.553  3,135938,25170567246,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.553  4,135939,25170568723,-;express_gpu device id 10, func id 11
+06-26 23:11:21.553  3,135940,25170580526,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.565  6,135941,25170583926,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:11:21.614  3,135942,25170608489,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.614  4,135943,25170632727,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.614  3,135944,25170638819,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.614  3,135945,25170640682,-;[AUTH_CTRL] no auth data for this pid = 295\x0a, tgid
+06-26 23:11:21.614  3,135946,25170640684,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.669  4,135947,25170645286,-;express_gpu device id 10, func id 11
+06-26 23:11:21.722  4,135948,25170685245,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.723  4,135949,25170718653,-;express_gpu device id 10, func id 11
+06-26 23:11:21.723  3,135950,25170718947,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.723  3,135951,25170738171,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.751  4,135952,25170740240,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.751  3,135953,25170757652,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.760  4,135954,25170760947,-;express_gpu device id 10, func id 11
+06-26 23:11:21.760  3,135955,25170780063,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.778  4,135956,25170786891,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.806  4,135957,25170799151,-;express_gpu device id 10, func id 11
+06-26 23:11:21.806  4,135958,25170817032,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.834  4,135959,25170824230,-;express_gpu device id 10, func id 11
+06-26 23:11:21.834  4,135960,25170846616,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.877  4,135961,25170852367,-;express_gpu device id 10, func id 11
+06-26 23:11:21.877  4,135962,25170889519,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.891  4,135963,25170897190,-;express_gpu device id 10, func id 11
+06-26 23:11:21.911  3,135964,25170913153,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.911  3,135965,25170923111,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.929  4,135966,25170926533,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.957  4,135967,25170949791,-;express_gpu device id 10, func id 11
+06-26 23:11:21.967  3,135968,25170961314,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.968  4,135969,25170968122,-;express_gpu invoke_id a0000000b 
+06-26 23:11:21.968  3,135970,25170969541,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:21.985  4,135971,25170978482,-;express_gpu device id 10, func id 11
+06-26 23:11:21.985  3,135972,25170997953,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:21.985  7,135973,25171004044,-;ieee80211 phy0: get_station
+06-26 23:11:21.985   SUBSYSTEM=ieee80211
+06-26 23:11:21.985   DEVICE=+ieee80211:phy0
+06-26 23:11:21.985  3,135974,25171004727,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.001  4,135975,25171022498,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.002  4,135976,25171022502,-;express_gpu device id 10, func id 11
+06-26 23:11:22.022  3,135977,25171022563,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.022  3,135978,25171036232,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.042  4,135979,25171061024,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.066  4,135980,25171061026,-;express_gpu device id 10, func id 11
+06-26 23:11:22.066  4,135981,25171080585,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.066  4,135982,25171084875,-;express_gpu device id 10, func id 11
+06-26 23:11:22.089  3,135983,25171086616,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.089  3,135984,25171103436,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.106  3,135985,25171123780,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.106  3,135986,25171123783,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.118  3,135987,25171144622,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.118  3,135988,25171144625,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.141  4,135989,25171145593,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.141  4,135990,25171167709,-;express_gpu device id 10, func id 11
+06-26 23:11:22.167  3,135991,25171168066,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.167  4,135992,25171173953,-;express_hotplug open
+06-26 23:11:22.167  3,135993,25171182837,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.171  4,135994,25171194548,-;express_hotplug read
+06-26 23:11:22.182  4,135995,25171199295,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.182  6,135996,25171201842,-;binder: undelivered transaction 674893, process died.
+06-26 23:11:22.182  6,135997,25171201845,-;binder: undelivered death notification, 00007fefac2c8d00
+06-26 23:11:22.186  3,135998,25171204478,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.221  4,135999,25171213967,-;express_gpu device id 10, func id 11
+06-26 23:11:22.221  4,136000,25171227280,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.221  3,136001,25171229899,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.247  4,136002,25171234448,-;express_gpu device id 10, func id 11
+06-26 23:11:22.278  3,136003,25171249885,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.278  3,136004,25171293401,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.308  6,136005,25171326993,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:11:22.309  4,136006,25171331080,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.335  4,136007,25171335184,-;express_gpu device id 10, func id 11
+06-26 23:11:22.335  4,136008,25171345565,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.335  4,136009,25171353561,-;express_gpu device id 10, func id 11
+06-26 23:11:22.335  6,136010,25171358013,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:11:22.359  3,136011,25171376408,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:22.359  3,136012,25171376410,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.372  3,136013,25171387696,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:11:22.372  3,136014,25171392960,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.386  3,136015,25171409385,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:22.386  3,136016,25171409528,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:22.386  3,136017,25171409530,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.415  3,136018,25171425494,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:11:22.415  3,136019,25171429422,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.415  3,136020,25171433492,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.418  3,136021,25171444313,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.439  4,136022,25171459974,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.452  4,136023,25171463941,-;express_gpu device id 10, func id 11
+06-26 23:11:22.452  6,136024,25171473645,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:11:22.452  3,136025,25171473796,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.497  4,136026,25171517679,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.526  4,136027,25171517683,-;express_gpu device id 10, func id 11
+06-26 23:11:22.526  3,136028,25171526150,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.526  3,136029,25171544421,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.526  4,136030,25171545452,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.540  4,136031,25171554051,-;express_gpu device id 10, func id 11
+06-26 23:11:22.540  3,136032,25171567531,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.573  4,136033,25171569992,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.573  3,136034,25171584300,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.609  4,136035,25171592890,-;express_gpu device id 10, func id 11
+06-26 23:11:22.610  3,136036,25171602585,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.658  3,136037,25171663951,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.658  3,136038,25171663955,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.658  4,136039,25171679673,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.676  4,136040,25171686055,-;express_gpu device id 10, func id 11
+06-26 23:11:22.676  3,136041,25171694456,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.704  3,136042,25171705593,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.704  3,136043,25171716903,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.704  3,136044,25171718665,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.733  3,136045,25171749160,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.752  3,136046,25171766514,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.752  3,136047,25171766517,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.799  4,136048,25171774798,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.799  3,136049,25171781198,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.799  4,136050,25171788892,-;express_gpu device id 10, func id 11
+06-26 23:11:22.799  3,136051,25171809780,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.826  3,136052,25171832561,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.826  3,136053,25171832669,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.851  3,136054,25171858489,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.851  3,136055,25171858491,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.864  3,136056,25171879683,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.864  3,136057,25171879686,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.890  3,136058,25171905085,-;[AUTH_CTRL] no auth data for this pid = 18850\x0a, tgid
+06-26 23:11:22.890  3,136059,25171905089,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:22.890  3,136060,25171910320,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.915  3,136061,25171942761,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.933  3,136062,25171952656,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.945  4,136063,25171953692,-;express_gpu invoke_id a0000000b 
+06-26 23:11:22.945  3,136064,25171961748,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:11:22.988  4,136065,25171984415,-;express_gpu device id 10, func id 11
+06-26 23:11:22.988  4,136066,25172004274,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.013  4,136067,25172011159,-;express_gpu device id 10, func id 11
+06-26 23:11:23.014  4,136068,25172028207,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.034  4,136069,25172034917,-;express_gpu device id 10, func id 11
+06-26 23:11:23.035  4,136070,25172049031,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.057  4,136071,25172056220,-;express_gpu device id 10, func id 11
+06-26 23:11:23.057  4,136072,25172076868,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.084  4,136073,25172080948,-;express_gpu device id 10, func id 11
+06-26 23:11:23.084  4,136074,25172102611,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.116  4,136075,25172106961,-;express_gpu device id 10, func id 11
+06-26 23:11:23.116  4,136076,25172127338,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.116  4,136077,25172134626,-;express_gpu device id 10, func id 11
+06-26 23:11:23.129  4,136078,25172144098,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.146  4,136079,25172150097,-;express_gpu device id 10, func id 11
+06-26 23:11:23.147  4,136080,25172162907,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.187  4,136081,25172169518,-;express_gpu device id 10, func id 11
+06-26 23:11:23.187  4,136082,25172202321,-;express_hotplug open
+06-26 23:11:23.187  4,136083,25172203435,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.200  4,136084,25172209679,-;express_hotplug read
+06-26 23:11:23.215  4,136085,25172215490,-;express_gpu device id 10, func id 11
+06-26 23:11:23.215  4,136086,25172229153,-;express_gpu invoke_id a0000000b 
+06-26 23:11:23.625  4,136087,25172236211,-;express_gpu device id 10, func id 11
+06-26 23:11:23.625  12,136088,25172635841,-;APPSPAWN: [appspawn_kickdog.c:83]App enable -1
+06-26 23:11:24.106  3,136089,25173112932,-;[AUTH_CTRL] no auth data for this pid = 6356\x0a, tgid
+06-26 23:11:24.106  3,136090,25173112940,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:24.106  3,136091,25173128539,-;[AUTH_CTRL] no auth data for this pid = 1646\x0a, tgid
+06-26 23:11:24.106  3,136092,25173128731,-;[AUTH_CTRL] no auth data for this pid = 1466\x0a, tgid
+06-26 23:11:24.106  3,136093,25173128734,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:24.106  3,136094,25173129537,-;[AUTH_CTRL] no auth data for this pid = 1165\x0a, tgid
+06-26 23:11:24.106  3,136095,25173129540,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:24.176  3,136096,25173196347,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:24.216  4,136097,25173228780,-;express_hotplug open
+06-26 23:11:25.013  4,136098,25173228786,-;express_hotplug read
+06-26 23:11:25.013  7,136099,25174024177,-;ieee80211 phy0: get_station
+06-26 23:11:25.013   SUBSYSTEM=ieee80211
+06-26 23:11:25.013   DEVICE=+ieee80211:phy0
+06-26 23:11:25.228  4,136100,25174237711,-;express_hotplug open
+06-26 23:11:25.660  4,136101,25174237719,-;express_hotplug read
+06-26 23:11:25.661  14,136102,25174673548,-;[pid=1][Init][INFO][kickdog_init.c:130]Kickdog: KickInitdog start
+06-26 23:11:25.661  3,136103,25174675754,-;[AUTH_CTRL] no auth data for this pid = 18254\x0a, tgid
+06-26 23:11:25.661  14,136104,25174680250,-;[pid=1][Init][INFO][kickdog_init.c:79]Kickdog: OpenInitWatchdogFile
+06-26 23:11:25.661  3,136105,25174688704,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:11:25.700  11,136106,25174713196,-;[pid=1][Init][ERROR][kickdog_init.c:52]Kickdog:open /proc/sys/hguard/user_list fail,errno:2
+06-26 23:11:25.701  14,136107,25174728726,-;[pid=1][Init][INFO][kickdog_init.c:93]Kickdog: open end,result:-1
+06-26 23:11:25.862  4,136108,25174855494,-;kauditd_printk_skb: 1148 callbacks suppressed
+06-26 23:11:25.863  5,136109,25174855496,-;audit: type=1400 audit(1782486685.822:1382277): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:11:25.863  4,136110,25174880961,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:11:25.863  5,136111,25174891010,-;audit: type=1400 audit(1782486685.822:1382278): avc:  denied  { read } for  pid=19345 comm="sh" name="u:object_r:hitrace_param:s0" dev="tmpfs" ino=55 scontext=u:r:sh:s0 tcontext=u:object_r:hitrace_param:s0 tclass=file permissive=0
+06-26 23:11:25.893  4,136112,25174899045,-;audit: audit_lost=18776 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:11:25.893  12,136113,25174909451,-;APPSPAWN: [appspawn_kickdog.c:83]Nweb enable -1
+06-26 23:11:25.903  5,136114,25174931393,-;audit: type=1400 audit(1782486685.826:1382279): avc:  denied  { read } for  pid=19345 comm="sh" name="libdfx_signalhandler.z.so" dev="vda" ino=5993 scontext=u:r:sh:s0 tcontext=u:object_r:system_lib_file:s0 tclass=lnk_file permissive=0
+000000b 
+06-26 23:11:09.511  4,135459,25158528388,-;express_hotplug open
+06-26 23:11:09.511  4,135460,25158528393,-;express_hotplug read
+= 18254\x0a, tgid
+ not authorized
+x0a, tgid
+
+d
+33\x0a, tgid
+id
+sive=0
+n
+ܩ  

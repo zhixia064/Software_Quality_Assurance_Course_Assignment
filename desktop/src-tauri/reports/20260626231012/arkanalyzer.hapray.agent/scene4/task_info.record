@@ -1,0 +1,13 @@
+{
+  "command": "run -l gui_agent_runner  -tcpath E:\\A\\homework\\ArkAnalyzer-HapRay\\dist\\tools\\perf-testing\\_internal\\hapray\\core\\gui_agent -rp E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene4 -ta gui_agent:C:\\Users\\Chen\\AppData\\Local\\Temp\\tmpe894qy7w.yaml",
+  "session_id": "scene4",
+  "report_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene4",
+  "unsuccessful_params": {
+    "gui_agent_runner": [
+      "gui_agent_runner#gui_agent_runner"
+    ]
+  },
+  "data_reports": {
+    "gui_agent_runner": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene4\\result\\gui_agent_runner.xml"
+  }
+}

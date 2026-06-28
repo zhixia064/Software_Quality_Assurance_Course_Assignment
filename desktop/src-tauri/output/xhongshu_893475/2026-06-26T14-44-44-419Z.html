@@ -1,0 +1,2915 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAP静态分析报告 - xhongshu_893475.hap</title>
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif; line-height: 1.6; color: #2c3e50; background: #f8f9fa; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+
+        /* Header */
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3); }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; font-weight: 600; }
+        .header .meta { opacity: 0.95; font-size: 1em; }
+
+        /* Card */
+        .card { background: white; border-radius: 12px; padding: 30px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border: 1px solid #e9ecef; }
+        .card h2 { color: #2c3e50; margin-bottom: 20px; font-size: 1.6em; font-weight: 600; border-bottom: 2px solid #667eea; padding-bottom: 12px; }
+
+        /* Summary */
+        .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 20px; }
+        .summary-item { text-align: center; padding: 25px 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-radius: 10px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2); transition: transform 0.2s; }
+        .summary-item:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(102, 126, 234, 0.3); }
+        .summary-item .number { font-size: 2.2em; font-weight: 700; display: block; margin-bottom: 5px; }
+        .summary-item .label { font-size: 0.95em; opacity: 0.95; }
+
+        /* Filter Buttons */
+        .filter-container { margin: 20px 0; }
+        .filter-label { font-size: 0.95em; font-weight: 600; color: #495057; margin-bottom: 10px; display: block; }
+        .filter-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+        .filter-btn {
+            padding: 8px 16px;
+            border: 2px solid #dee2e6;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: 500;
+            color: #495057;
+            transition: all 0.2s;
+            user-select: none;
+        }
+        .filter-btn:hover {
+            border-color: #667eea;
+            color: #667eea;
+            background: #f8f9ff;
+        }
+        .filter-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: #667eea;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+        }
+
+        /* DataTables Override */
+        .dataTables_wrapper { margin-top: 20px; }
+        .dataTables_wrapper .dataTables_length select,
+        .dataTables_wrapper .dataTables_filter input {
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 6px 12px;
+            font-size: 0.9em;
+        }
+        .dataTables_wrapper .dataTables_filter input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        .dataTables_wrapper .dataTables_paginate .paginate_button {
+            border-radius: 6px;
+            padding: 6px 12px;
+            margin: 0 2px;
+        }
+        .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white !important;
+            border: none;
+        }
+
+        /* Table */
+        table.dataTable {
+            border-collapse: separate !important;
+            border-spacing: 0;
+            table-layout: fixed;
+            width: 100% !important;
+        }
+        table.dataTable thead th {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            font-weight: 600;
+            color: #2c3e50;
+            border-bottom: 2px solid #667eea;
+            padding: 14px 12px;
+            font-size: 0.9em;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        table.dataTable tbody td {
+            padding: 12px;
+            border-bottom: 1px solid #f1f3f5;
+            font-size: 0.9em;
+            max-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        table.dataTable tbody td code {
+            display: inline-block;
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            vertical-align: bottom;
+        }
+        table.dataTable tbody tr { transition: background-color 0.2s; }
+        table.dataTable tbody tr:hover { background-color: #f8f9ff; }
+        table.dataTable tbody tr:hover td {
+            white-space: normal;
+            word-break: break-all;
+        }
+
+        /* Badge */
+        .badge { display: inline-block; padding: 5px 10px; border-radius: 6px; font-size: 0.85em; font-weight: 500; }
+        .badge-primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .badge-info { background: linear-gradient(135deg, #17a2b8 0%, #138496 100%); color: white; }
+        .badge-success { background: linear-gradient(135deg, #28a745 0%, #218838 100%); color: white; }
+        .badge-warning { background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%); color: white; }
+        .badge-danger { background: linear-gradient(135deg, #dc3545 0%, #c82333 100%); color: white; }
+        .badge-secondary { background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%); color: white; }
+        .badge-light { background: #f8f9fa; color: #6c757d; border: 1px solid #dee2e6; }
+
+        code {
+            background: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            color: #e83e8c;
+            font-family: 'Consolas', 'Monaco', monospace;
+        }
+        .tech-stacks { margin: 15px 0; }
+        .tech-stack-tag { display: inline-block; margin: 3px; padding: 6px 12px; background: #3498db; color: white; border-radius: 20px; font-size: 0.9em; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: top; }
+        .flutter-analysis { font-size: 0.9em; }
+        .flutter-analysis ul { margin: 5px 0; padding-left: 20px; }
+        .flutter-analysis li { margin: 2px 0; }
+        .flutter-analysis code { background: #f4f4f4; padding: 2px 4px; border-radius: 3px; font-size: 0.85em; }
+        .badge-secondary { background: #6c757d; color: white; }
+        .badge-light { background: #f8f9fa; color: #6c757d; border: 1px solid #dee2e6; }
+
+        /* 递归压缩包样式 */
+        .archive-tree { margin: 10px 0; }
+        .archive-item { margin: 8px 0; padding: 12px; border: 1px solid #e0e0e0; border-radius: 6px; background: #fafafa; word-break: break-word; overflow-wrap: anywhere; }
+        .archive-header { display: flex; align-items: center; margin-bottom: 8px; }
+        .archive-icon { margin-right: 8px; font-size: 1.2em; }
+        .archive-name { font-weight: bold; color: #2c3e50; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .archive-info { margin-left: auto; font-size: 0.9em; color: #7f8c8d; }
+        .archive-stats { margin: 8px 0; font-size: 0.9em; color: #555; }
+        .nested-files { margin-left: 20px; margin-top: 10px; }
+        .nested-file { padding: 6px 10px; margin: 3px 0; background: white; border-left: 3px solid #3498db; border-radius: 3px; font-size: 0.9em; word-break: break-word; overflow-wrap: anywhere; }
+        .nested-archive { margin-left: 20px; margin-top: 10px; border-left: 2px solid #e74c3c; padding-left: 15px; }
+        .depth-indicator { display: inline-block; padding: 2px 6px; background: #e74c3c; color: white; border-radius: 10px; font-size: 0.8em; margin-left: 8px; }
+        .extraction-status { display: inline-block; padding: 2px 6px; border-radius: 10px; font-size: 0.8em; margin-left: 8px; }
+        .extracted { background: #27ae60; color: white; }
+        .not-extracted { background: #e74c3c; color: white; }
+        .file-type-tag { display: inline-block; padding: 2px 6px; background: #95a5a6; color: white; border-radius: 3px; font-size: 0.8em; margin-right: 4px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: top; }
+        .collapsible { cursor: pointer; user-select: none; }
+        .collapsible:hover { background: #f0f0f0; }
+        .collapsible::before { content: '▼ '; color: #3498db; font-weight: bold; }
+        .collapsible.collapsed::before { content: '▶ '; }
+        .collapsible-content { display: block; }
+        .collapsible-content.collapsed { display: none; }
+
+        /* 搜索和过滤功能 */
+        .search-container { margin: 20px 0; }
+        .search-box { width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 1em; }
+        .search-box:focus { border-color: #3498db; outline: none; }
+        .filter-buttons { margin: 10px 0; }
+        .filter-btn { padding: 8px 16px; margin: 4px; border: none; border-radius: 20px; cursor: pointer; font-size: 0.9em; transition: all 0.3s; }
+        .filter-btn.active { background: #3498db; color: white; }
+        .filter-btn:not(.active) { background: #ecf0f1; color: #2c3e50; }
+        .filter-btn:hover { transform: translateY(-1px); box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+
+        /* 统计图表样式 */
+        .chart-container { margin: 20px 0; }
+        .chart-item { margin: 8px 0; }
+        .chart-bar {
+            height: 30px;
+            background: linear-gradient(90deg, #3498db, #2980b9);
+            border-radius: 10px;
+            position: relative;
+            min-width: 120px;
+            transition: all 0.3s ease;
+        }
+        .chart-bar:hover {
+            background: linear-gradient(90deg, #2980b9, #1f4e79);
+            transform: translateX(5px);
+        }
+        .chart-label {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-weight: bold;
+            font-size: 0.9em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            right: 70px;
+        }
+        .chart-value {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 0.8em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            white-space: nowrap;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container { padding: 10px; }
+            .summary-grid { grid-template-columns: repeat(2, 1fr); }
+            .table { font-size: 0.9em; table-layout: fixed; }
+            .nested-files { margin-left: 10px; }
+            .nested-archive { margin-left: 10px; }
+            .tech-stack-tag, .file-type-tag { max-width: 160px; }
+        }
+
+        .no-data { text-align: center; color: #7f8c8d; font-style: italic; padding: 40px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; color: #7f8c8d; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>HAP静态分析报告</h1>
+            <div class="meta">
+                <div>应用包: xhongshu_893475.hap</div>
+                <div>分析时间: 2026/06/26 22:48:16</div>
+                <div>版本: 2.0.0</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📊 分析摘要</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <span class="number">185</span>
+                    <span class="label">技术栈文件</span>
+                </div>
+                <div class="summary-item">
+                    <span class="number">182.58 MB</span>
+                    <span class="label">总大小</span>
+                </div>
+                <div class="summary-item">
+                    <span class="number">5</span>
+                    <span class="label">检测到的技术栈</span>
+                </div>
+                <div class="summary-item">
+                    <span class="number">SO</span>
+                    <span class="label">主要技术栈</span>
+                </div>
+            </div>
+            
+            <div class="tech-stacks">
+                <strong>检测到的技术栈:</strong>
+                <span class="tech-stack-tag">RN</span>
+                <span class="tech-stack-tag">SO</span>
+                <span class="tech-stack-tag">@ohos/ijkplayer</span>
+                <span class="tech-stack-tag">@tencent/mmkv</span>
+                <span class="tech-stack-tag">@tencent/libpag</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🔧 技术栈信息</h2>
+            <p style="color: #6c757d; margin-bottom: 15px; font-size: 0.95em;">文件名、路径、技术栈、文件大小、文件类型、置信度、来源信息及元数据</p>
+
+            <!-- 技术栈筛选按钮 -->
+            <div class="filter-container">
+                <span class="filter-label">按技术栈筛选：</span>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterTechStack('all')">全部</button>
+                    <button class="filter-btn" onclick="filterTechStack('@ohos/ijkplayer')">@ohos/ijkplayer</button>
+                    <button class="filter-btn" onclick="filterTechStack('@tencent/libpag')">@tencent/libpag</button>
+                    <button class="filter-btn" onclick="filterTechStack('@tencent/mmkv')">@tencent/mmkv</button>
+                    <button class="filter-btn" onclick="filterTechStack('RN')">RN</button>
+                    <button class="filter-btn" onclick="filterTechStack('SO')">SO</button>
+                </div>
+            </div>
+
+            <table id="technologyStackTable" class="table display" style="width:100%">
+                <thead>
+                    <tr>
+                        <th style="width: 12%">文件名</th>
+                        <th style="width: 15%">路径</th>
+                        <th style="width: 8%">技术栈</th>
+                        <th style="width: 8%">文件大小</th>
+                        <th style="width: 8%">文件类型</th>
+                        <th style="width: 6%">置信度</th>
+                        <th style="width: 12%">来源HAP包</th>
+                        <th style="width: 10%">来源包名</th>
+                        <th style="width: 6%">来源版本号</th>
+                        <th style="width: 8%">来源版本名称</th>
+                        <th style="width: 8%" title="soExportsCount">soExportsCount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-techstack="RN">
+                        <td title="main.android.jsbundle.hbc"><strong>main.android.jsbundle.hbc</strong></td>
+                        <td title="output_android_hbc/main.android.jsbundle.hbc"><code>output_android_hbc/main.android.jsbundle.hbc</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>1.31 MB</td>
+                        <td>RN bundles</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="business.android.jsbundle.hbc"><strong>business.android.jsbundle.hbc</strong></td>
+                        <td title="output_android_hbc/business.android.jsbundle.hbc"><code>output_android_hbc/business.android.jsbundle.hbc</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>3.43 KB</td>
+                        <td>RN bundles</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="business.android.jsbundle.hbc"><strong>business.android.jsbundle.hbc</strong></td>
+                        <td title="output_android_hbc/business.android.jsbundle.hbc"><code>output_android_hbc/business.android.jsbundle.hbc</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>5.06 MB</td>
+                        <td>RN bundles</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="business.android.jsbundle.hbc"><strong>business.android.jsbundle.hbc</strong></td>
+                        <td title="output_android_hbc/business.android.jsbundle.hbc"><code>output_android_hbc/business.android.jsbundle.hbc</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>6.56 MB</td>
+                        <td>RN bundles</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="business.android.jsbundle.hbc"><strong>business.android.jsbundle.hbc</strong></td>
+                        <td title="output_android_hbc/business.android.jsbundle.hbc"><code>output_android_hbc/business.android.jsbundle.hbc</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>919.6 KB</td>
+                        <td>RN bundles</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libAMapSDK_MAP_v9_6_0.so"><strong>libAMapSDK_MAP_v9_6_0.so</strong></td>
+                        <td title="lib/arm64-v8a/libAMapSDK_MAP_v9_6_0.so"><code>lib/arm64-v8a/libAMapSDK_MAP_v9_6_0.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>13.88 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="136">136</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libBaiduMapSDK_base_v7_5_4.so"><strong>libBaiduMapSDK_base_v7_5_4.so</strong></td>
+                        <td title="lib/arm64-v8a/libBaiduMapSDK_base_v7_5_4.so"><code>lib/arm64-v8a/libBaiduMapSDK_base_v7_5_4.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>554.12 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="794">794</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libBaiduMapSDK_map_v7_5_4.so"><strong>libBaiduMapSDK_map_v7_5_4.so</strong></td>
+                        <td title="lib/arm64-v8a/libBaiduMapSDK_map_v7_5_4.so"><code>lib/arm64-v8a/libBaiduMapSDK_map_v7_5_4.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>7.79 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="1721">1721</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libCtaApiLib.so"><strong>libCtaApiLib.so</strong></td>
+                        <td title="lib/arm64-v8a/libCtaApiLib.so"><code>lib/arm64-v8a/libCtaApiLib.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>490.5 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="128">128</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libGMediaFramework.so"><strong>libGMediaFramework.so</strong></td>
+                        <td title="lib/arm64-v8a/libGMediaFramework.so"><code>lib/arm64-v8a/libGMediaFramework.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>314.16 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="540">540</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libInsightWrapper.so"><strong>libInsightWrapper.so</strong></td>
+                        <td title="lib/arm64-v8a/libInsightWrapper.so"><code>lib/arm64-v8a/libInsightWrapper.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.07 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="3142">3142</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libLinearGradientView_registration.so"><strong>libLinearGradientView_registration.so</strong></td>
+                        <td title="lib/arm64-v8a/libLinearGradientView_registration.so"><code>lib/arm64-v8a/libLinearGradientView_registration.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>86.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libREIFDecoder.so"><strong>libREIFDecoder.so</strong></td>
+                        <td title="lib/arm64-v8a/libREIFDecoder.so"><code>lib/arm64-v8a/libREIFDecoder.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>704.16 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="25">25</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libYTCommonLiveness.so"><strong>libYTCommonLiveness.so</strong></td>
+                        <td title="lib/arm64-v8a/libYTCommonLiveness.so"><code>lib/arm64-v8a/libYTCommonLiveness.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>742.57 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="19">19</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libYTLiveness.so"><strong>libYTLiveness.so</strong></td>
+                        <td title="lib/arm64-v8a/libYTLiveness.so"><code>lib/arm64-v8a/libYTLiveness.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.34 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libagora-ffmpeg.so"><strong>libagora-ffmpeg.so</strong></td>
+                        <td title="lib/arm64-v8a/libagora-ffmpeg.so"><code>lib/arm64-v8a/libagora-ffmpeg.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.05 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="19">19</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libagora-rtc-sdk.so"><strong>libagora-rtc-sdk.so</strong></td>
+                        <td title="lib/arm64-v8a/libagora-rtc-sdk.so"><code>lib/arm64-v8a/libagora-rtc-sdk.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>10.14 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="407">407</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libagora-soundtouch.so"><strong>libagora-soundtouch.so</strong></td>
+                        <td title="lib/arm64-v8a/libagora-soundtouch.so"><code>lib/arm64-v8a/libagora-soundtouch.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>169.84 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="24">24</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libagora_ai_noise_suppression_extension.so"><strong>libagora_ai_noise_suppression_extension.so</strong></td>
+                        <td title="lib/arm64-v8a/libagora_ai_noise_suppression_extension.so"><code>lib/arm64-v8a/libagora_ai_noise_suppression_extension.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>3.76 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libares.so"><strong>libares.so</strong></td>
+                        <td title="lib/arm64-v8a/libares.so"><code>lib/arm64-v8a/libares.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>7.55 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="8157">8157</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libbytehook.so"><strong>libbytehook.so</strong></td>
+                        <td title="lib/arm64-v8a/libbytehook.so"><code>lib/arm64-v8a/libbytehook.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>53.21 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="15">15</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libc++_shared.so"><strong>libc++_shared.so</strong></td>
+                        <td title="lib/arm64-v8a/libc++_shared.so"><code>lib/arm64-v8a/libc++_shared.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>890.33 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="616">616</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libcachemanager.so"><strong>libcachemanager.so</strong></td>
+                        <td title="lib/arm64-v8a/libcachemanager.so"><code>lib/arm64-v8a/libcachemanager.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="4">4</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libcronet.98.0.4758.79.so"><strong>libcronet.98.0.4758.79.so</strong></td>
+                        <td title="lib/arm64-v8a/libcronet.98.0.4758.79.so"><code>lib/arm64-v8a/libcronet.98.0.4758.79.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.72 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="261">261</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libcustomlogger.so"><strong>libcustomlogger.so</strong></td>
+                        <td title="lib/arm64-v8a/libcustomlogger.so"><code>lib/arm64-v8a/libcustomlogger.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>6.38 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="4">4</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libdownloadproxy.so"><strong>libdownloadproxy.so</strong></td>
+                        <td title="lib/arm64-v8a/libdownloadproxy.so"><code>lib/arm64-v8a/libdownloadproxy.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>2.39 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="1527">1527</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libepic_lib.so"><strong>libepic_lib.so</strong></td>
+                        <td title="lib/arm64-v8a/libepic_lib.so"><code>lib/arm64-v8a/libepic_lib.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>16.04 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libfabricjni.so"><strong>libfabricjni.so</strong></td>
+                        <td title="lib/arm64-v8a/libfabricjni.so"><code>lib/arm64-v8a/libfabricjni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.01 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="130">130</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libfb.so"><strong>libfb.so</strong></td>
+                        <td title="lib/arm64-v8a/libfb.so"><code>lib/arm64-v8a/libfb.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libfbjni.so"><strong>libfbjni.so</strong></td>
+                        <td title="lib/arm64-v8a/libfbjni.so"><code>lib/arm64-v8a/libfbjni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>166.2 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="134">134</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libffavc.so"><strong>libffavc.so</strong></td>
+                        <td title="lib/arm64-v8a/libffavc.so"><code>lib/arm64-v8a/libffavc.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>970.35 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libfolly_runtime.so"><strong>libfolly_runtime.so</strong></td>
+                        <td title="lib/arm64-v8a/libfolly_runtime.so"><code>lib/arm64-v8a/libfolly_runtime.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>730.14 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="233">233</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libfreetype.so"><strong>libfreetype.so</strong></td>
+                        <td title="lib/arm64-v8a/libfreetype.so"><code>lib/arm64-v8a/libfreetype.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>714 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="238">238</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libgifimage.so"><strong>libgifimage.so</strong></td>
+                        <td title="lib/arm64-v8a/libgifimage.so"><code>lib/arm64-v8a/libgifimage.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>278.41 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="95">95</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libglog.so"><strong>libglog.so</strong></td>
+                        <td title="lib/arm64-v8a/libglog.so"><code>lib/arm64-v8a/libglog.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>150.15 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="98">98</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libglog_init.so"><strong>libglog_init.so</strong></td>
+                        <td title="lib/arm64-v8a/libglog_init.so"><code>lib/arm64-v8a/libglog_init.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>30.04 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libgnustl_shared.so"><strong>libgnustl_shared.so</strong></td>
+                        <td title="lib/arm64-v8a/libgnustl_shared.so"><code>lib/arm64-v8a/libgnustl_shared.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.05 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="581">581</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libgpuimage-library.so"><strong>libgpuimage-library.so</strong></td>
+                        <td title="lib/arm64-v8a/libgpuimage-library.so"><code>lib/arm64-v8a/libgpuimage-library.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.32 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libhermes-executor-release.so"><strong>libhermes-executor-release.so</strong></td>
+                        <td title="lib/arm64-v8a/libhermes-executor-release.so"><code>lib/arm64-v8a/libhermes-executor-release.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>218.04 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="28">28</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libhermes.so"><strong>libhermes.so</strong></td>
+                        <td title="lib/arm64-v8a/libhermes.so"><code>lib/arm64-v8a/libhermes.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>1.86 MB</td>
+                        <td>Hermes JavaScript Engine</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="40">40</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libhisisr.so"><strong>libhisisr.so</strong></td>
+                        <td title="lib/arm64-v8a/libhisisr.so"><code>lib/arm64-v8a/libhisisr.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>58.02 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="32">32</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libhttpdns.so"><strong>libhttpdns.so</strong></td>
+                        <td title="lib/arm64-v8a/libhttpdns.so"><code>lib/arm64-v8a/libhttpdns.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>245.34 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="78">78</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libijkencoder.so"><strong>libijkencoder.so</strong></td>
+                        <td title="lib/arm64-v8a/libijkencoder.so"><code>lib/arm64-v8a/libijkencoder.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>30.09 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="45">45</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libijkffmpeg.so"><strong>libijkffmpeg.so</strong></td>
+                        <td title="lib/arm64-v8a/libijkffmpeg.so"><code>lib/arm64-v8a/libijkffmpeg.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>10.17 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="9810">9810</td>
+                    </tr>
+                    <tr data-techstack="@ohos/ijkplayer">
+                        <td title="libijkplayer.so"><strong>libijkplayer.so</strong></td>
+                        <td title="lib/arm64-v8a/libijkplayer.so"><code>lib/arm64-v8a/libijkplayer.so</code></td>
+                        <td><span class="badge badge-primary">@ohos/ijkplayer</span></td>
+                        <td>517.18 KB</td>
+                        <td>@ohos/ijkplayer</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="485">485</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libijkpreload.so"><strong>libijkpreload.so</strong></td>
+                        <td title="lib/arm64-v8a/libijkpreload.so"><code>lib/arm64-v8a/libijkpreload.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>22.23 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libijkprelru.so"><strong>libijkprelru.so</strong></td>
+                        <td title="lib/arm64-v8a/libijkprelru.so"><code>lib/arm64-v8a/libijkprelru.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>54.26 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="58">58</td>
+                    </tr>
+                    <tr data-techstack="@ohos/ijkplayer">
+                        <td title="libijksdl.so"><strong>libijksdl.so</strong></td>
+                        <td title="lib/arm64-v8a/libijksdl.so"><code>lib/arm64-v8a/libijksdl.so</code></td>
+                        <td><span class="badge badge-primary">@ohos/ijkplayer</span></td>
+                        <td>442.3 KB</td>
+                        <td>@ohos/ijkplayer</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="1069">1069</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libimagepipeline.so"><strong>libimagepipeline.so</strong></td>
+                        <td title="lib/arm64-v8a/libimagepipeline.so"><code>lib/arm64-v8a/libimagepipeline.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.86 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libindoor.so"><strong>libindoor.so</strong></td>
+                        <td title="lib/arm64-v8a/libindoor.so"><code>lib/arm64-v8a/libindoor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.52 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="672">672</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libio-canary.so"><strong>libio-canary.so</strong></td>
+                        <td title="lib/arm64-v8a/libio-canary.so"><code>lib/arm64-v8a/libio-canary.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>978.26 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="625">625</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libjcore300.so"><strong>libjcore300.so</strong></td>
+                        <td title="lib/arm64-v8a/libjcore300.so"><code>lib/arm64-v8a/libjcore300.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.7 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libjcore324.so"><strong>libjcore324.so</strong></td>
+                        <td title="lib/arm64-v8a/libjcore324.so"><code>lib/arm64-v8a/libjcore324.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.7 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libjscexecutor.so"><strong>libjscexecutor.so</strong></td>
+                        <td title="lib/arm64-v8a/libjscexecutor.so"><code>lib/arm64-v8a/libjscexecutor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>194.01 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="105">105</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libjsi.so"><strong>libjsi.so</strong></td>
+                        <td title="lib/arm64-v8a/libjsi.so"><code>lib/arm64-v8a/libjsi.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>102.05 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="45">45</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libjsijniprofiler.so"><strong>libjsijniprofiler.so</strong></td>
+                        <td title="lib/arm64-v8a/libjsijniprofiler.so"><code>lib/arm64-v8a/libjsijniprofiler.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>34.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libjsinspector.so"><strong>libjsinspector.so</strong></td>
+                        <td title="lib/arm64-v8a/libjsinspector.so"><code>lib/arm64-v8a/libjsinspector.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>42.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="6">6</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libkasa_sdk.so"><strong>libkasa_sdk.so</strong></td>
+                        <td title="lib/arm64-v8a/libkasa_sdk.so"><code>lib/arm64-v8a/libkasa_sdk.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>10.48 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="549">549</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libkoom-java.so"><strong>libkoom-java.so</strong></td>
+                        <td title="lib/arm64-v8a/libkoom-java.so"><code>lib/arm64-v8a/libkoom-java.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>13.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="11">11</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libkwai-linker.so"><strong>libkwai-linker.so</strong></td>
+                        <td title="lib/arm64-v8a/libkwai-linker.so"><code>lib/arm64-v8a/libkwai-linker.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>13.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="6">6</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libliteavsdk.so"><strong>libliteavsdk.so</strong></td>
+                        <td title="lib/arm64-v8a/libliteavsdk.so"><code>lib/arm64-v8a/libliteavsdk.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>6.97 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="610">610</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="liblocSDK8b.so"><strong>liblocSDK8b.so</strong></td>
+                        <td title="lib/arm64-v8a/liblocSDK8b.so"><code>lib/arm64-v8a/liblocSDK8b.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>359.93 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="68">68</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="liblogger.so"><strong>liblogger.so</strong></td>
+                        <td title="lib/arm64-v8a/liblogger.so"><code>lib/arm64-v8a/liblogger.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>30.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="7">7</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libloghook.so"><strong>libloghook.so</strong></td>
+                        <td title="lib/arm64-v8a/libloghook.so"><code>lib/arm64-v8a/libloghook.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>11.69 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libloghook_api30.so"><strong>libloghook_api30.so</strong></td>
+                        <td title="lib/arm64-v8a/libloghook_api30.so"><code>lib/arm64-v8a/libloghook_api30.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>8.7 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libmapbufferjni.so"><strong>libmapbufferjni.so</strong></td>
+                        <td title="lib/arm64-v8a/libmapbufferjni.so"><code>lib/arm64-v8a/libmapbufferjni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>74.04 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="7">7</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libmarsxlog.so"><strong>libmarsxlog.so</strong></td>
+                        <td title="lib/arm64-v8a/libmarsxlog.so"><code>lib/arm64-v8a/libmarsxlog.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.15 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="845">845</td>
+                    </tr>
+                    <tr data-techstack="@tencent/mmkv">
+                        <td title="libmmkv.so"><strong>libmmkv.so</strong></td>
+                        <td title="lib/arm64-v8a/libmmkv.so"><code>lib/arm64-v8a/libmmkv.so</code></td>
+                        <td><span class="badge badge-primary">@tencent/mmkv</span></td>
+                        <td>110.94 KB</td>
+                        <td>@tencent/mmkv</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="11">11</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libmsaoaidauth.so"><strong>libmsaoaidauth.so</strong></td>
+                        <td title="lib/arm64-v8a/libmsaoaidauth.so"><code>lib/arm64-v8a/libmsaoaidauth.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>368 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libmsaoaidsec.so"><strong>libmsaoaidsec.so</strong></td>
+                        <td title="lib/arm64-v8a/libmsaoaidsec.so"><code>lib/arm64-v8a/libmsaoaidsec.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>584.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnative-filters.so"><strong>libnative-filters.so</strong></td>
+                        <td title="lib/arm64-v8a/libnative-filters.so"><code>lib/arm64-v8a/libnative-filters.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>25.79 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnative-imagetranscoder.so"><strong>libnative-imagetranscoder.so</strong></td>
+                        <td title="lib/arm64-v8a/libnative-imagetranscoder.so"><code>lib/arm64-v8a/libnative-imagetranscoder.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>465.91 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="54">54</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnativebitmap.so"><strong>libnativebitmap.so</strong></td>
+                        <td title="lib/arm64-v8a/libnativebitmap.so"><code>lib/arm64-v8a/libnativebitmap.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>12.97 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="12">12</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnativedump-base-native.so"><strong>libnativedump-base-native.so</strong></td>
+                        <td title="lib/arm64-v8a/libnativedump-base-native.so"><code>lib/arm64-v8a/libnativedump-base-native.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>21.9 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="25">25</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnativedump-jni.so"><strong>libnativedump-jni.so</strong></td>
+                        <td title="lib/arm64-v8a/libnativedump-jni.so"><code>lib/arm64-v8a/libnativedump-jni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>17.91 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnativedump-memory.so"><strong>libnativedump-memory.so</strong></td>
+                        <td title="lib/arm64-v8a/libnativedump-memory.so"><code>lib/arm64-v8a/libnativedump-memory.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>21.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnativedump-thread.so"><strong>libnativedump-thread.so</strong></td>
+                        <td title="lib/arm64-v8a/libnativedump-thread.so"><code>lib/arm64-v8a/libnativedump-thread.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>25.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libnetdiagnose.so"><strong>libnetdiagnose.so</strong></td>
+                        <td title="lib/arm64-v8a/libnetdiagnose.so"><code>lib/arm64-v8a/libnetdiagnose.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>250.58 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="173">173</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libopendecoder.so"><strong>libopendecoder.so</strong></td>
+                        <td title="lib/arm64-v8a/libopendecoder.so"><code>lib/arm64-v8a/libopendecoder.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>374.11 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="125">125</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libopenrender.so"><strong>libopenrender.so</strong></td>
+                        <td title="lib/arm64-v8a/libopenrender.so"><code>lib/arm64-v8a/libopenrender.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>646.14 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="302">302</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libopensource.so"><strong>libopensource.so</strong></td>
+                        <td title="lib/arm64-v8a/libopensource.so"><code>lib/arm64-v8a/libopensource.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>74.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="23">23</td>
+                    </tr>
+                    <tr data-techstack="@tencent/libpag">
+                        <td title="libpag.so"><strong>libpag.so</strong></td>
+                        <td title="lib/arm64-v8a/libpag.so"><code>lib/arm64-v8a/libpag.so</code></td>
+                        <td><span class="badge badge-primary">@tencent/libpag</span></td>
+                        <td>2.58 MB</td>
+                        <td>@tencent/libpag</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="781">781</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libpl_droidsonroids_gif.so"><strong>libpl_droidsonroids_gif.so</strong></td>
+                        <td title="lib/arm64-v8a/libpl_droidsonroids_gif.so"><code>lib/arm64-v8a/libpl_droidsonroids_gif.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>41.92 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="45">45</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libpng16.so"><strong>libpng16.so</strong></td>
+                        <td title="lib/arm64-v8a/libpng16.so"><code>lib/arm64-v8a/libpng16.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>314.2 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="448">448</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libpush.so"><strong>libpush.so</strong></td>
+                        <td title="lib/arm64-v8a/libpush.so"><code>lib/arm64-v8a/libpush.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="798">798</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_codegen_LinearGradientView.so"><strong>libreact_codegen_LinearGradientView.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_codegen_LinearGradientView.so"><code>lib/arm64-v8a/libreact_codegen_LinearGradientView.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>58.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_codegen_rncore.so"><strong>libreact_codegen_rncore.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_codegen_rncore.so"><code>lib/arm64-v8a/libreact_codegen_rncore.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>454.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="84">84</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_codegen_rngesturehandler.so"><strong>libreact_codegen_rngesturehandler.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_codegen_rngesturehandler.so"><code>lib/arm64-v8a/libreact_codegen_rngesturehandler.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>58.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="3">3</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_codegen_rnscreens.so"><strong>libreact_codegen_rnscreens.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_codegen_rnscreens.so"><code>lib/arm64-v8a/libreact_codegen_rnscreens.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>138.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="25">25</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_codegen_safeareacontext.so"><strong>libreact_codegen_safeareacontext.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_codegen_safeareacontext.so"><code>lib/arm64-v8a/libreact_codegen_safeareacontext.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>72.71 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_config.so"><strong>libreact_config.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_config.so"><code>lib/arm64-v8a/libreact_config.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>30.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="7">7</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_debug.so"><strong>libreact_debug.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_debug.so"><code>lib/arm64-v8a/libreact_debug.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>5.76 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_nativemodule_core.so"><strong>libreact_nativemodule_core.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_nativemodule_core.so"><code>lib/arm64-v8a/libreact_nativemodule_core.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>222.1 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="72">72</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_animations.so"><strong>libreact_render_animations.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_animations.so"><code>lib/arm64-v8a/libreact_render_animations.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>158.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="27">27</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_attributedstring.so"><strong>libreact_render_attributedstring.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_attributedstring.so"><code>lib/arm64-v8a/libreact_render_attributedstring.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>62.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="31">31</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_componentregistry.so"><strong>libreact_render_componentregistry.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_componentregistry.so"><code>lib/arm64-v8a/libreact_render_componentregistry.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>74.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="15">15</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_core.so"><strong>libreact_render_core.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_core.so"><code>lib/arm64-v8a/libreact_render_core.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>146.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="130">130</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_debug.so"><strong>libreact_render_debug.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_debug.so"><code>lib/arm64-v8a/libreact_render_debug.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>5.54 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_graphics.so"><strong>libreact_render_graphics.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_graphics.so"><code>lib/arm64-v8a/libreact_render_graphics.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>38.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="28">28</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_imagemanager.so"><strong>libreact_render_imagemanager.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_imagemanager.so"><code>lib/arm64-v8a/libreact_render_imagemanager.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>34.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="18">18</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_leakchecker.so"><strong>libreact_render_leakchecker.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_leakchecker.so"><code>lib/arm64-v8a/libreact_render_leakchecker.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>46.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="7">7</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_mapbuffer.so"><strong>libreact_render_mapbuffer.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_mapbuffer.so"><code>lib/arm64-v8a/libreact_render_mapbuffer.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>46.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="20">20</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_mounting.so"><strong>libreact_render_mounting.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_mounting.so"><code>lib/arm64-v8a/libreact_render_mounting.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>266.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="66">66</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_runtimescheduler.so"><strong>libreact_render_runtimescheduler.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_runtimescheduler.so"><code>lib/arm64-v8a/libreact_render_runtimescheduler.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>82.04 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="23">23</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_scheduler.so"><strong>libreact_render_scheduler.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_scheduler.so"><code>lib/arm64-v8a/libreact_render_scheduler.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>182.04 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="58">58</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_telemetry.so"><strong>libreact_render_telemetry.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_telemetry.so"><code>lib/arm64-v8a/libreact_render_telemetry.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>46.06 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="38">38</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_templateprocessor.so"><strong>libreact_render_templateprocessor.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_templateprocessor.so"><code>lib/arm64-v8a/libreact_render_templateprocessor.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>58.04 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_textlayoutmanager.so"><strong>libreact_render_textlayoutmanager.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_textlayoutmanager.so"><code>lib/arm64-v8a/libreact_render_textlayoutmanager.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>150.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="13">13</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_render_uimanager.so"><strong>libreact_render_uimanager.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_render_uimanager.so"><code>lib/arm64-v8a/libreact_render_uimanager.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>194.03 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="43">43</td>
+                    </tr>
+                    <tr data-techstack="RN">
+                        <td title="libreact_utils.so"><strong>libreact_utils.so</strong></td>
+                        <td title="lib/arm64-v8a/libreact_utils.so"><code>lib/arm64-v8a/libreact_utils.so</code></td>
+                        <td><span class="badge badge-primary">RN</span></td>
+                        <td>9.76 KB</td>
+                        <td>React Native</td>
+                        <td>95%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="6">6</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreactnativeblob.so"><strong>libreactnativeblob.so</strong></td>
+                        <td title="lib/arm64-v8a/libreactnativeblob.so"><code>lib/arm64-v8a/libreactnativeblob.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>42.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreactnativejni.so"><strong>libreactnativejni.so</strong></td>
+                        <td title="lib/arm64-v8a/libreactnativejni.so"><code>lib/arm64-v8a/libreactnativejni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>774.19 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="224">224</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreactnativeutilsjni.so"><strong>libreactnativeutilsjni.so</strong></td>
+                        <td title="lib/arm64-v8a/libreactnativeutilsjni.so"><code>lib/arm64-v8a/libreactnativeutilsjni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>782.26 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="265">265</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreactperfloggerjni.so"><strong>libreactperfloggerjni.so</strong></td>
+                        <td title="lib/arm64-v8a/libreactperfloggerjni.so"><code>lib/arm64-v8a/libreactperfloggerjni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.76 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreanimated.so"><strong>libreanimated.so</strong></td>
+                        <td title="lib/arm64-v8a/libreanimated.so"><code>lib/arm64-v8a/libreanimated.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>750.21 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="176">176</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libredbase.so"><strong>libredbase.so</strong></td>
+                        <td title="lib/arm64-v8a/libredbase.so"><code>lib/arm64-v8a/libredbase.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>258.13 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="207">207</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreddb.so"><strong>libreddb.so</strong></td>
+                        <td title="lib/arm64-v8a/libreddb.so"><code>lib/arm64-v8a/libreddb.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.49 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libreddownload.so"><strong>libreddownload.so</strong></td>
+                        <td title="lib/arm64-v8a/libreddownload.so"><code>lib/arm64-v8a/libreddownload.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.9 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="402">402</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libredlog.so"><strong>libredlog.so</strong></td>
+                        <td title="lib/arm64-v8a/libredlog.so"><code>lib/arm64-v8a/libredlog.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="4">4</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libredplayer.so"><strong>libredplayer.so</strong></td>
+                        <td title="lib/arm64-v8a/libredplayer.so"><code>lib/arm64-v8a/libredplayer.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>547.09 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="589">589</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libredstrategycenter.so"><strong>libredstrategycenter.so</strong></td>
+                        <td title="lib/arm64-v8a/libredstrategycenter.so"><code>lib/arm64-v8a/libredstrategycenter.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>278.22 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="104">104</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librngesturehandler_modules.so"><strong>librngesturehandler_modules.so</strong></td>
+                        <td title="lib/arm64-v8a/librngesturehandler_modules.so"><code>lib/arm64-v8a/librngesturehandler_modules.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>162.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="7">7</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librnscreens_common.so"><strong>librnscreens_common.so</strong></td>
+                        <td title="lib/arm64-v8a/librnscreens_common.so"><code>lib/arm64-v8a/librnscreens_common.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>34.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librnscreens_modules.so"><strong>librnscreens_modules.so</strong></td>
+                        <td title="lib/arm64-v8a/librnscreens_modules.so"><code>lib/arm64-v8a/librnscreens_modules.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>242.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_image.so"><strong>librrc_image.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_image.so"><code>lib/arm64-v8a/librrc_image.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>130.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="14">14</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_root.so"><strong>librrc_root.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_root.so"><code>lib/arm64-v8a/librrc_root.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>50.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_scrollview.so"><strong>librrc_scrollview.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_scrollview.so"><code>lib/arm64-v8a/librrc_scrollview.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>118.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="12">12</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_text.so"><strong>librrc_text.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_text.so"><code>lib/arm64-v8a/librrc_text.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>190.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="14">14</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_textinput.so"><strong>librrc_textinput.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_textinput.so"><code>lib/arm64-v8a/librrc_textinput.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>174.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="13">13</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_unimplementedview.so"><strong>librrc_unimplementedview.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_unimplementedview.so"><code>lib/arm64-v8a/librrc_unimplementedview.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>82.03 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="librrc_view.so"><strong>librrc_view.so</strong></td>
+                        <td title="lib/arm64-v8a/librrc_view.so"><code>lib/arm64-v8a/librrc_view.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>222.07 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="56">56</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libruntimeexecutor.so"><strong>libruntimeexecutor.so</strong></td>
+                        <td title="lib/arm64-v8a/libruntimeexecutor.so"><code>lib/arm64-v8a/libruntimeexecutor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.54 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsafeareacontext_common.so"><strong>libsafeareacontext_common.so</strong></td>
+                        <td title="lib/arm64-v8a/libsafeareacontext_common.so"><code>lib/arm64-v8a/libsafeareacontext_common.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>54.93 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsafeareacontext_modules.so"><strong>libsafeareacontext_modules.so</strong></td>
+                        <td title="lib/arm64-v8a/libsafeareacontext_modules.so"><code>lib/arm64-v8a/libsafeareacontext_modules.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>163.14 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libscalpel-art.so"><strong>libscalpel-art.so</strong></td>
+                        <td title="lib/arm64-v8a/libscalpel-art.so"><code>lib/arm64-v8a/libscalpel-art.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libscalpel-hook.so"><strong>libscalpel-hook.so</strong></td>
+                        <td title="lib/arm64-v8a/libscalpel-hook.so"><code>lib/arm64-v8a/libscalpel-hook.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libscalpel.so"><strong>libscalpel.so</strong></td>
+                        <td title="lib/arm64-v8a/libscalpel.so"><code>lib/arm64-v8a/libscalpel.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>38.05 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="16">16</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsecurebase.so"><strong>libsecurebase.so</strong></td>
+                        <td title="lib/arm64-v8a/libsecurebase.so"><code>lib/arm64-v8a/libsecurebase.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>126 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="51">51</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry-fd-monitor.so"><strong>libsentry-fd-monitor.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry-fd-monitor.so"><code>lib/arm64-v8a/libsentry-fd-monitor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>73.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="116">116</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry-gwp-asan.so"><strong>libsentry-gwp-asan.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry-gwp-asan.so"><code>lib/arm64-v8a/libsentry-gwp-asan.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>98.24 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="103">103</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry-hook.so"><strong>libsentry-hook.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry-hook.so"><code>lib/arm64-v8a/libsentry-hook.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>25.91 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="28">28</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry-record.so"><strong>libsentry-record.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry-record.so"><code>lib/arm64-v8a/libsentry-record.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="6">6</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry.so"><strong>libsentry.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry.so"><code>lib/arm64-v8a/libsentry.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>126.49 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="173">173</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsentry_dumper.so"><strong>libsentry_dumper.so</strong></td>
+                        <td title="lib/arm64-v8a/libsentry_dumper.so"><code>lib/arm64-v8a/libsentry_dumper.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>90.49 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgmain.so"><strong>libsgmain.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgmain.so"><code>lib/arm64-v8a/libsgmain.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>35.4 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgmainso-5.5.51.so"><strong>libsgmainso-5.5.51.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgmainso-5.5.51.so"><code>lib/arm64-v8a/libsgmainso-5.5.51.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.34 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgmiddletier.so"><strong>libsgmiddletier.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgmiddletier.so"><code>lib/arm64-v8a/libsgmiddletier.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>30.38 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgmiddletierso-5.5.53.so"><strong>libsgmiddletierso-5.5.53.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgmiddletierso-5.5.53.so"><code>lib/arm64-v8a/libsgmiddletierso-5.5.53.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>642.98 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgsecuritybody.so"><strong>libsgsecuritybody.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgsecuritybody.so"><code>lib/arm64-v8a/libsgsecuritybody.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>42.95 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsgsecuritybodyso-5.5.61.so"><strong>libsgsecuritybodyso-5.5.61.so</strong></td>
+                        <td title="lib/arm64-v8a/libsgsecuritybodyso-5.5.61.so"><code>lib/arm64-v8a/libsgsecuritybodyso-5.5.61.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>874.42 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libshadowhook.so"><strong>libshadowhook.so</strong></td>
+                        <td title="lib/arm64-v8a/libshadowhook.so"><code>lib/arm64-v8a/libshadowhook.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>64.52 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="24">24</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsliver.so"><strong>libsliver.so</strong></td>
+                        <td title="lib/arm64-v8a/libsliver.so"><code>lib/arm64-v8a/libsliver.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>89.99 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="133">133</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libsmsdk.so"><strong>libsmsdk.so</strong></td>
+                        <td title="lib/arm64-v8a/libsmsdk.so"><code>lib/arm64-v8a/libsmsdk.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>553.91 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libstatic-webp.so"><strong>libstatic-webp.so</strong></td>
+                        <td title="lib/arm64-v8a/libstatic-webp.so"><code>lib/arm64-v8a/libstatic-webp.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>598.63 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="223">223</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libswdecoder.so"><strong>libswdecoder.so</strong></td>
+                        <td title="lib/arm64-v8a/libswdecoder.so"><code>lib/arm64-v8a/libswdecoder.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>214.1 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="435">435</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtailor.so"><strong>libtailor.so</strong></td>
+                        <td title="lib/arm64-v8a/libtailor.so"><code>lib/arm64-v8a/libtailor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>74.09 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="24">24</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtencentloc.so"><strong>libtencentloc.so</strong></td>
+                        <td title="lib/arm64-v8a/libtencentloc.so"><code>lib/arm64-v8a/libtencentloc.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>396.27 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="143">143</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtiny.so"><strong>libtiny.so</strong></td>
+                        <td title="lib/arm64-v8a/libtiny.so"><code>lib/arm64-v8a/libtiny.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>2.14 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtinyd.so"><strong>libtinyd.so</strong></td>
+                        <td title="lib/arm64-v8a/libtinyd.so"><code>lib/arm64-v8a/libtinyd.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>113.02 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtpcore-master.so"><strong>libtpcore-master.so</strong></td>
+                        <td title="lib/arm64-v8a/libtpcore-master.so"><code>lib/arm64-v8a/libtpcore-master.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>2.44 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="575">575</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtpthirdparties-master.so"><strong>libtpthirdparties-master.so</strong></td>
+                        <td title="lib/arm64-v8a/libtpthirdparties-master.so"><code>lib/arm64-v8a/libtpthirdparties-master.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>322.08 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="219">219</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtrace-canary.so"><strong>libtrace-canary.so</strong></td>
+                        <td title="lib/arm64-v8a/libtrace-canary.so"><code>lib/arm64-v8a/libtrace-canary.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>846.33 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="608">608</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libturbomodulejsijni.so"><strong>libturbomodulejsijni.so</strong></td>
+                        <td title="lib/arm64-v8a/libturbomodulejsijni.so"><code>lib/arm64-v8a/libturbomodulejsijni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>122.04 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="9">9</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libturingmfa.so"><strong>libturingmfa.so</strong></td>
+                        <td title="lib/arm64-v8a/libturingmfa.so"><code>lib/arm64-v8a/libturingmfa.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>243.11 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtxffmpeg.so"><strong>libtxffmpeg.so</strong></td>
+                        <td title="lib/arm64-v8a/libtxffmpeg.so"><code>lib/arm64-v8a/libtxffmpeg.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>2.46 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="933">933</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libtxsoundtouch.so"><strong>libtxsoundtouch.so</strong></td>
+                        <td title="lib/arm64-v8a/libtxsoundtouch.so"><code>lib/arm64-v8a/libtxsoundtouch.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>228.31 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="123">123</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libv8executor.so"><strong>libv8executor.so</strong></td>
+                        <td title="lib/arm64-v8a/libv8executor.so"><code>lib/arm64-v8a/libv8executor.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>398.09 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="148">148</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libweconvert.so"><strong>libweconvert.so</strong></td>
+                        <td title="lib/arm64-v8a/libweconvert.so"><code>lib/arm64-v8a/libweconvert.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.67 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2">2</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libweibosdkcore.so"><strong>libweibosdkcore.so</strong></td>
+                        <td title="lib/arm64-v8a/libweibosdkcore.so"><code>lib/arm64-v8a/libweibosdkcore.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>25.52 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="11">11</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libweyuv.so"><strong>libweyuv.so</strong></td>
+                        <td title="lib/arm64-v8a/libweyuv.so"><code>lib/arm64-v8a/libweyuv.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>257.87 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="543">543</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhook_lib.so"><strong>libxhook_lib.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhook_lib.so"><code>lib/arm64-v8a/libxhook_lib.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>21.97 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="10">10</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhs_bsdiff.so"><strong>libxhs_bsdiff.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhs_bsdiff.so"><code>lib/arm64-v8a/libxhs_bsdiff.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>72.9 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="38">38</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhsframeeffect.so"><strong>libxhsframeeffect.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhsframeeffect.so"><code>lib/arm64-v8a/libxhsframeeffect.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.79 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="1561">1561</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhsgraphicemobile_jni.so"><strong>libxhsgraphicemobile_jni.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhsgraphicemobile_jni.so"><code>lib/arm64-v8a/libxhsgraphicemobile_jni.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>2.35 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="2274">2274</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhsjvmti.so"><strong>libxhsjvmti.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhsjvmti.so"><code>lib/arm64-v8a/libxhsjvmti.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>34.65 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="5">5</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxhslonglink.so"><strong>libxhslonglink.so</strong></td>
+                        <td title="lib/arm64-v8a/libxhslonglink.so"><code>lib/arm64-v8a/libxhslonglink.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>4.43 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="3161">3161</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxyasf.so"><strong>libxyasf.so</strong></td>
+                        <td title="lib/arm64-v8a/libxyasf.so"><code>lib/arm64-v8a/libxyasf.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1.68 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxyass.so"><strong>libxyass.so</strong></td>
+                        <td title="lib/arm64-v8a/libxyass.so"><code>lib/arm64-v8a/libxyass.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>1015.38 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="0">0</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxybspatch.so"><strong>libxybspatch.so</strong></td>
+                        <td title="lib/arm64-v8a/libxybspatch.so"><code>lib/arm64-v8a/libxybspatch.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>72.83 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="36">36</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxyhttpdns.so"><strong>libxyhttpdns.so</strong></td>
+                        <td title="lib/arm64-v8a/libxyhttpdns.so"><code>lib/arm64-v8a/libxyhttpdns.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>5.76 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="4">4</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxylog.so"><strong>libxylog.so</strong></td>
+                        <td title="lib/arm64-v8a/libxylog.so"><code>lib/arm64-v8a/libxylog.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>677.82 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="18">18</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxyreif.so"><strong>libxyreif.so</strong></td>
+                        <td title="lib/arm64-v8a/libxyreif.so"><code>lib/arm64-v8a/libxyreif.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>9.91 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="3">3</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libxyyoga.so"><strong>libxyyoga.so</strong></td>
+                        <td title="lib/arm64-v8a/libxyyoga.so"><code>lib/arm64-v8a/libxyyoga.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>152.2 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="200">200</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libyoga.so"><strong>libyoga.so</strong></td>
+                        <td title="lib/arm64-v8a/libyoga.so"><code>lib/arm64-v8a/libyoga.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>156.2 KB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="220">220</td>
+                    </tr>
+                    <tr data-techstack="SO">
+                        <td title="libzeusEngine.so"><strong>libzeusEngine.so</strong></td>
+                        <td title="lib/arm64-v8a/libzeusEngine.so"><code>lib/arm64-v8a/libzeusEngine.so</code></td>
+                        <td><span class="badge badge-primary">SO</span></td>
+                        <td>16.32 MB</td>
+                        <td>SO Files</td>
+                        <td>90%</td>
+                        <td title="E:\DDownload\xhongshu_893475.hap">E:\DDownload\xhongshu_893475.hap</td>
+                        <td title=""></td>
+                        <td>0</td>
+                        <td></td>
+                        <td title="3108">3108</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p>报告由 HAP静态分析器 v2.0.0 生成</p>
+            <p>生成时间: 2026/06/26 22:48:16</p>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+    <script>
+        // 全局变量存储 DataTables 实例
+        let techStackTable;
+
+        // 初始化 DataTables
+        $(document).ready(function() {
+            // 技术栈信息表格
+            if ($('#technologyStackTable').length) {
+                techStackTable = $('#technologyStackTable').DataTable({
+                    pageLength: 25,
+                    lengthMenu: [[10, 25, 50, -1], [10, 25, 50, "全部"]],
+                    language: {
+                        "sProcessing": "处理中...",
+                        "sLengthMenu": "显示 _MENU_ 条记录",
+                        "sZeroRecords": "没有匹配的记录",
+                        "sInfo": "显示第 _START_ 至 _END_ 条记录，共 _TOTAL_ 条",
+                        "sInfoEmpty": "显示第 0 至 0 条记录，共 0 条",
+                        "sInfoFiltered": "(由 _MAX_ 条记录过滤)",
+                        "sSearch": "搜索:",
+                        "oPaginate": {
+                            "sFirst": "首页",
+                            "sPrevious": "上一页",
+                            "sNext": "下一页",
+                            "sLast": "末页"
+                        }
+                    },
+                    order: [[0, 'asc']]
+                });
+            }
+        });
+
+        // 技术栈筛选函数
+        function filterTechStack(stack) {
+            // 更新按钮状态
+            const buttons = document.querySelectorAll('.card:has(#technologyStackTable) .filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // 应用筛选
+            if (stack === 'all') {
+                techStackTable.column(2).search('').draw();
+            } else {
+                techStackTable.column(2).search('^' + stack + '$', true, false).draw();
+            }
+        }
+
+        function toggleCollapse(element) {
+            const content = element.nextElementSibling;
+            const isCollapsed = content.classList.contains('collapsed');
+
+            if (isCollapsed) {
+                content.classList.remove('collapsed');
+                element.classList.remove('collapsed');
+            } else {
+                content.classList.add('collapsed');
+                element.classList.add('collapsed');
+            }
+        }
+
+        // 搜索功能
+        function searchFiles(query) {
+            const searchTerm = query.toLowerCase();
+            const allFiles = document.querySelectorAll('.nested-file, .archive-item');
+
+            allFiles.forEach(function(file) {
+                const text = file.textContent.toLowerCase();
+                const shouldShow = text.includes(searchTerm);
+                file.style.display = shouldShow ? 'block' : 'none';
+
+                // 如果是搜索结果，展开父级容器
+                if (shouldShow && searchTerm) {
+                    let parent = file.closest('.collapsible-content');
+                    while (parent) {
+                        parent.classList.remove('collapsed');
+                        const header = parent.previousElementSibling;
+                        if (header && header.classList.contains('collapsible')) {
+                            header.classList.remove('collapsed');
+                        }
+                        parent = parent.parentElement.closest('.collapsible-content');
+                    }
+                }
+            });
+        }
+
+        // 过滤功能
+        function filterFiles(filterType) {
+            // 更新按钮状态
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            const allFiles = document.querySelectorAll('.nested-file, .archive-item');
+
+            allFiles.forEach(function(file) {
+                let shouldShow = true;
+
+                if (filterType === 'all') {
+                    shouldShow = true;
+                } else if (filterType === 'extracted') {
+                    shouldShow = file.querySelector('.extracted') !== null;
+                } else if (filterType === 'not-extracted') {
+                    shouldShow = file.querySelector('.not-extracted') !== null;
+                } else {
+                    // 按文件类型过滤
+                    const typeTag = file.querySelector('.file-type-tag');
+                    shouldShow = typeTag && typeTag.textContent === filterType;
+                }
+
+                file.style.display = shouldShow ? 'block' : 'none';
+
+                // 如果是过滤结果，展开父级容器
+                if (shouldShow && filterType !== 'all') {
+                    let parent = file.closest('.collapsible-content');
+                    while (parent) {
+                        parent.classList.remove('collapsed');
+                        const header = parent.previousElementSibling;
+                        if (header && header.classList.contains('collapsible')) {
+                            header.classList.remove('collapsed');
+                        }
+                        parent = parent.parentElement.closest('.collapsible-content');
+                    }
+                }
+            });
+        }
+
+        // 搜索所有文件
+        function searchAllFiles(query) {
+            const searchTerm = query.toLowerCase();
+            const allRows = document.querySelectorAll('#all-files-table .file-row');
+
+            allRows.forEach(function(row) {
+                const text = row.textContent.toLowerCase();
+                const shouldShow = text.includes(searchTerm);
+                row.style.display = shouldShow ? 'table-row' : 'none';
+            });
+        }
+
+        // 过滤所有文件
+        function filterAllFiles(filterType) {
+            // 更新按钮状态
+            const allFilesCard = document.querySelector('.card:has(#all-files-table)');
+            if (allFilesCard) {
+                const buttons = allFilesCard.querySelectorAll('.filter-btn');
+                buttons.forEach(btn => btn.classList.remove('active'));
+                event.target.classList.add('active');
+            }
+
+            const allRows = document.querySelectorAll('#all-files-table .file-row');
+
+            allRows.forEach(function(row) {
+                let shouldShow = true;
+
+                if (filterType === 'all') {
+                    shouldShow = true;
+                } else if (filterType === 'nested') {
+                    shouldShow = row.dataset.source === 'nested';
+                } else {
+                    // 按技术栈过滤
+                    // 多技术栈文件使用逗号分隔，支持包含判断
+                    const ts = row.dataset.techStack || '';
+                    const arr = ts.split(',').map(s => s.trim()).filter(Boolean);
+                    shouldShow = arr.includes(filterType);
+                }
+
+                row.style.display = shouldShow ? 'table-row' : 'none';
+            });
+        }
+
+        // 初始化：默认展开第一层，折叠深层嵌套
+        document.addEventListener('DOMContentLoaded', function() {
+            const nestedArchives = document.querySelectorAll('.nested-archive .collapsible');
+            nestedArchives.forEach(function(element) {
+                const content = element.nextElementSibling;
+                content.classList.add('collapsed');
+                element.classList.add('collapsed');
+            });
+        });
+    </script>
+</body>
+</html>

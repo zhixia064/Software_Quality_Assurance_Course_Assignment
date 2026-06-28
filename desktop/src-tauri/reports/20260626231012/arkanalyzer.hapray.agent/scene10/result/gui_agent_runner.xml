@@ -1,0 +1,5 @@
+<testsuites name="gui_agent_runner" tests="1" failures="1" disabled="" errors="" starttime="2026-06-26 23:17:52" endtime="2026-06-26 23:18:39" report_version="1.0" repeat="1" round="1" test_type="DeviceTest" devices="[{'sn': '127.0.0.1:5555', 'model': 'emulator', 'type': 'phone', 'platform': 'HarmonyOS NEXT', 'version': 'emulator 6.0.0.130(SP7DEVC00E130R4P11)', 'others': {}}]">
+  <testsuite modulename="gui_agent_runner" name="gui_agent_runner" tests="1" failures="1" disabled="0" time="43.49" result="false" result_kind="Failed" report="details\gui_agent_runner.html">
+    <testcase name="gui_agent_runner" status="run" classname="gui_agent_runner" level="" result="false" result_kind="Failed" message="test func 'process' The actual input value of the checkpoint is inconsistent with the expected result." report="details\gui_agent_runner.html" />
+  </testsuite>
+</testsuites>

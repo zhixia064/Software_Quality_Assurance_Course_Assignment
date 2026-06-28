@@ -23,6 +23,8 @@ struct Index {
       Column({ space: 10 }) {
         Text($r('app.string.LoadTestcases_label'))
           .width('100%')
+        Button('Click Me')
+          .id('btn_performance_test')  // 为按钮添加一个用于测试的ID
         List({ space: 10 }) {
           ForEach(this.availableTestSuites, (item: TestSuite) => {
             ListItem() {

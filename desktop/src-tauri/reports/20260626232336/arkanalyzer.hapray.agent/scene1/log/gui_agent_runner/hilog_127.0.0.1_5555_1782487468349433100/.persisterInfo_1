@@ -1,0 +1,557 @@
+06-26 23:24:32.136  6527  6527 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.136  6527  6527 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.136  6526  6526 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6526 2000 2000] failed
+06-26 23:24:32.137  6526  6526 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.137  6526  6526 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.141  6525  6525 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6525 2000 2000] failed
+06-26 23:24:32.141  6525  6525 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.141  6525  6525 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.149  6528  6528 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6528 2000 2000] failed
+06-26 23:24:32.149  6528  6528 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.149  6528  6528 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.150  6529  6529 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6529 2000 2000] failed
+06-26 23:24:32.150  6529  6529 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.150  6529  6529 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.175  6531  6531 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6531 2000 2000] failed
+06-26 23:24:32.175  6531  6531 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.175  6531  6531 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.183  6531  6531 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6531 2000 2000] failed
+06-26 23:24:32.183  6531  6531 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.183  6531  6531 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.324  6535  6535 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6535 2000 2000] failed
+06-26 23:24:32.324  6535  6535 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.324  6535  6535 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.378  2024  2030 I C02d20/DumperService: GetData# SA name:WindowManagerService dump success, cmd:-w 13 -default -all , calllingPid=6512!
+06-26 23:24:32.379  2024  2030 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute
+06-26 23:24:32.379  2024  2030 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute end
+29   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:29.429   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:29.429   782  1430 I C04201/DMS: screen_session.cpp GetApiVersion: pid:0, bundle:, api:0
+06-26 23:24:29.431   782  1430 E C05a01/ATM: [VerifyAccessToken:371]PermissionName(ohos.permission.CUSTOM_SCREEN_RECORDING) is not exist.
+06-26 23:24:29.431   782  1430 W C04201/DMS: screen_session_manager.cpp GetScreenSnapshot: dma=0, displayId:0
+06-26 23:24:29.431   775   775 I C01406/skia: RSSurfaceCaptureTaskParallel::CreatePixelMapByDisplayNode NodeId[3358664425474],pixelmap[1320, 2856], scale[1.000000, 1.000000], rect[0.000000, 0.000000, 0.000000, 0.000000], dma[0], rotation[0], correction[0], blackList[0], isHDRCapture[0]
+06-26 23:24:29.431   775   833 I C01406/skia: RSScreenRenderNodeDrawable::DrawHardwareEnabledNodes:         process RSScreenRenderNode(id:[3358664425474])         using UniRender buffer with hwcNodes(0, 0)
+06-26 23:24:29.431   775   833 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:24:29.432   775   833 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:24:29.442  6461  6461 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6461 2000 2000] failed
+06-26 23:24:29.442  6461  6461 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.442  6461  6461 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.452  6461  6461 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6461 2000 2000] failed
+06-26 23:24:29.452  6461  6461 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.452  6461  6461 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.457   782  4682 I C01120/BMS: execute begin app_provision_info
+06-26 23:24:29.486  6464  6464 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6464 2000 2000] failed
+06-26 23:24:29.486  6464  6464 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.486  6464  6464 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.491  6464  6464 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6464 2000 2000] failed
+06-26 23:24:29.491  6464  6464 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.491  6464  6464 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.512   782  1429 E C02b61/PixelMap: set ashmem name failed
+06-26 23:24:29.513   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:29.634   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:29.634   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:29.635   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:29.635   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:29.635   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:29.635   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:29.635   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:29.635   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:29.635   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:29.635   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:29.635   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:29.635   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:29.635   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:29.650  1599  4949 W C01719/ffrt: 62:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard,Tid:2522,Qos:3,CWorker:5,EWorker:3,SWorker:2,TaskType:0,timeout:10s
+06-26 23:24:29.664  1599  4949 W C01719/ffrt: 63:RecordSymbolAndBacktrace:405 Tid:2522, Name:OS_FFRT_3_3
+06-26 23:24:29.664  1599  4949 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:29.664  1599  4949 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:29.664  1599  4949 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:29.664  1599  4949 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:29.800  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:29.801   782  1430 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:29.802   782  1430 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:29.802   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:29.802   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:29.802   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:29.802   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:29.802  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:29.807  6468  6468 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6468 2000 2000] failed
+06-26 23:24:29.807  6468  6468 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.807  6468  6468 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.813  6468  6468 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6468 2000 2000] failed
+06-26 23:24:29.813  6468  6468 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.813  6468  6468 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.919  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:29.919  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:29.919  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:29.927  6471  6471 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6471 2000 2000] failed
+06-26 23:24:29.927  6471  6471 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.927  6471  6471 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.934  6473  6473 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6473 2000 2000] failed
+06-26 23:24:29.934  6473  6473 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.934  6473  6473 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:29.939   126   132 E C02510/devsvc_manager_stub: StubGetService service ril_ext not found
+06-26 23:24:29.939   143   657 E C02510/hdi_servmgr_client: get hdi service ril_ext failed, -1
+06-26 23:24:29.939   143   657 I C02d19/CHR_SERVICE: RilRadioRadarTunnel, ConnectRilAdapterService chrRadio_ is nullptr!
+06-26 23:24:29.939   126   132 E C02510/devsvc_manager_stub: StubGetService service hmi_service not found
+06-26 23:24:29.940   143   657 E C02510/hdi_servmgr_client: get hdi service hmi_service failed, -1
+06-26 23:24:29.940   143   657 E C02510/hmi_interface_proxy: Get:get remote object failed!
+06-26 23:24:29.940   143   657 I C02d19/CHR_SERVICE: [HmiClient][chr_client]GetService: hmiInterface is nullptr.
+06-26 23:24:29.940   143   657 I C02d19/CHR_SERVICE: [HmiClient][chr_client]TryGetServiceDelayed: retryCount=31, delayed=4000.
+06-26 23:24:29.946  6474  6474 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6474 2000 2000] failed
+06-26 23:24:29.946  6474  6474 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:29.946  6474  6474 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:30.082  6477  6477 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6477 2000 2000] failed
+06-26 23:24:30.082  6477  6477 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:30.082  6477  6477 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:30.189  6477  6477 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:30.192   134   451 I C01800/SAMGR: NF SA:65962,858_239
+06-26 23:24:30.194  6477  6477 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [6477 2000 2000] failed
+06-26 23:24:30.194  6477  6477 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:24:30.194  6477  6477 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:24:30.195  6477  6477 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:30.195  6477  6477 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:30.195  6477  6477 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:30.201  6477  6477 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [6477 2000 2000] failed
+06-26 23:24:30.201  6477  6477 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:24:30.201  6477  6477 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:24:30.201  6477  6477 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [6477 2000 2000] failed
+06-26 23:24:30.201  6477  6477 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:24:30.201  6477  6477 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:24:30.204   782  1430 E C05a01/ATM: [VerifyAccessToken:371]PermissionName(ohos.permission.CUSTOM_SCREEN_RECORDING) is not exist.
+06-26 23:24:30.204   782  1430 W C04201/DMS: screen_session_manager.cpp GetScreenSnapshot: dma=0, displayId:0
+06-26 23:24:30.204   782  1430 W C04201/DMS: screen_session.cpp GetApiVersion: call BMS
+06-26 23:24:30.204   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:30.204   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:30.204   782  1430 I C04201/DMS: screen_session.cpp GetApiVersion: pid:0, bundle:, api:0
+06-26 23:24:30.205   775   775 I C01406/skia: RSSurfaceCaptureTaskParallel::CreatePixelMapByDisplayNode NodeId[3358664425474],pixelmap[1320, 2856], scale[1.000000, 1.000000], rect[0.000000, 0.000000, 0.000000, 0.000000], dma[0], rotation[0], correction[0], blackList[0], isHDRCapture[0]
+06-26 23:24:30.205   775   833 I C01406/skia: RSScreenRenderNodeDrawable::DrawHardwareEnabledNodes:         process RSScreenRenderNode(id:[3358664425474])         using UniRender buffer with hwcNodes(0, 0)
+06-26 23:24:30.205   775   833 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:24:30.205   775   833 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:24:30.230   782  1429 E C02b61/PixelMap: set ashmem name failed
+06-26 23:24:30.230   782  1430 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:24:30.271  1590  1634 W C01719/ffrt: 6:WorkerStatus:489 3|6|4017,4285,4666,5254,5933,6482
+06-26 23:24:30.271  1590  1634 W C01719/ffrt: 7:WorkerStatus:492 3|5|4017,4285,4666,5254,5933
+06-26 23:24:30.394   134   451 I C01800/SAMGR: NF SA:65962,858_240
+06-26 23:24:30.406  6477  6477 I C02b61/ImageCode: DoEncode:(1320, 2856) cost 165941 us
+06-26 23:24:30.531   126   132 E C02510/devsvc_manager_stub: StubGetService service hmi_service not found
+06-26 23:24:30.531   143   658 E C02510/hdi_servmgr_client: get hdi service hmi_service failed, -1
+06-26 23:24:30.531   143   658 E C02510/hmi_interface_proxy: Get:get remote object failed!
+06-26 23:24:30.531   143   658 I C02d19/CHR_SERVICE: [HmiClient][modem_log_client]GetService: hmiInterface is nullptr.
+06-26 23:24:30.531   143   658 I C02d19/CHR_SERVICE: [HmiClient][modem_log_client]TryGetServiceDelayed: retryCount=32, delayed=4000.
+06-26 23:24:30.596   134   451 I C01800/SAMGR: NF SA:65962,858_241
+06-26 23:24:30.636   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:30.637   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:30.637   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:30.637   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:30.637   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:30.637   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:30.637   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:30.637   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:30.637   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:30.637   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:30.637   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:30.637   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:30.637   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:30.711  6487  6487 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6487 2000 2000] failed
+06-26 23:24:30.711  6487  6487 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:30.711  6487  6487 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:30.716  6490  6490 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6490 2000 2000] failed
+06-26 23:24:30.716  6490  6490 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:30.716  6490  6490 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:30.716  6489  6489 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6489 2000 2000] failed
+06-26 23:24:30.716  6489  6489 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:30.716  6489  6489 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:30.797   134   451 I C01800/SAMGR: NF SA:65962,858_242
+06-26 23:24:30.807  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:30.809   782  1430 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:30.809   782  1430 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:30.809   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:30.809   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:30.809   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:30.809   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:30.809  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:30.932  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:30.932  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:30.932  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:31.006   134   451 I C01800/SAMGR: NF SA:65962,858_243
+06-26 23:24:31.024  6496  6496 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6496 2000 2000] failed
+06-26 23:24:31.024  6496  6496 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.024  6496  6496 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.029  6496  6496 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6496 2000 2000] failed
+06-26 23:24:31.029  6496  6496 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.029  6496  6496 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.075   143  4380 I C02d10/CpuCollector: CalculateProcessCpuStatInfos: startTime=1782487461061, endTime=1782487471075, startBootTime=132722, endBootTime=142736, period=10014, isNeedUpdate=1
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.075   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.076   143  4380 W C02d10/UCollectUtil-CpuCalculator: CalculateCpuLoad: invalid num of max cpu load unit
+06-26 23:24:31.181  6499  6499 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6499 2000 2000] failed
+06-26 23:24:31.181  6499  6499 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.181  6499  6499 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.187  6499  6499 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6499 2000 2000] failed
+06-26 23:24:31.187  6499  6499 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.187  6499  6499 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.219   134   451 I C01800/SAMGR: NF SA:65962,858_244
+06-26 23:24:31.404  6503  6503 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6503 2000 2000] failed
+06-26 23:24:31.404  6503  6503 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.404  6503  6503 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.410  6503  6503 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:31.411  6503  6503 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s WindowManagerService -a -a , calllingUid=2000, calllingPid=6503, ppid:1012.
+06-26 23:24:31.412  2024  2030 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=6503
+06-26 23:24:31.413  2024  2030 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:24:31.414  1599  4944 W C04200/WMS: GetAllSessionDumpInfo: id:3,invalid state:1
+06-26 23:24:31.414  1599  4944 W C04200/WMS: GetAllSessionDumpInfo: id:5,invalid state:1
+06-26 23:24:31.414  1599  4944 W C04200/WMS: GetAllSessionDumpInfo: id:6,invalid state:1
+06-26 23:24:31.414  1599  4944 W C04200/WMS: GetAllSessionDumpInfo: id:72,invalid state:0
+06-26 23:24:31.414  1599  4944 W C04200/WMS: GetAllSessionDumpInfo: id:74,invalid state:0
+06-26 23:24:31.414  2024  2030 I C02d20/DumperService: GetData# SA name:WindowManagerService dump success, cmd:-a , calllingPid=6503!
+06-26 23:24:31.425   134   451 I C01800/SAMGR: NF SA:65962,858_245
+06-26 23:24:31.426   858   902 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:24:31.426   858   902 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:24:31.455   667   772 I C02986/DisplayPowerBrightness: lux=[0/142274, 0/142422, 0/142579, 0/142763, 0/142927, 0/143115, ], bDelta=5.000000, dDelta=1.000000, size=68
+06-26 23:24:31.461  6508  6508 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6508 2000 2000] failed
+06-26 23:24:31.461  6508  6508 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.461  6508  6508 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.468  6508  6508 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6508 2000 2000] failed
+06-26 23:24:31.468  6508  6508 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.468  6508  6508 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.650   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:31.651   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:31.651   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:31.651   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:31.651   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:31.651   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:31.651   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:31.651   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:31.651   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:31.651   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:31.651   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:31.651   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:31.651   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:31.667   431   445 W C01c42/TimeService: t3 146327
+06-26 23:24:31.668   314  1109 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:24:31.668  1599  1791 I C03f01/NAPI: taskpool:: threads: 3, running: 0, idle: 3, timeout: 0
+06-26 23:24:31.669   314  1109 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = brightness
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = ambient
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = ibat
+06-26 23:24:31.681   565   780 W C02943/ThermalHdi: Read node failed, title = vbat
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_min_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_cur_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_max_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_min_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_cur_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_max_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_min_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_cur_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_max_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_min_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_cur_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_max_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = ddr_cur_freq
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = set_IPApower
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: Read node failed, title = cur_IPApower
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:31.682   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:31.717  2455  2455 I C02500/Qemud: Guest heartbeat success.
+06-26 23:24:31.820  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:31.822   782  1430 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:31.822   782  1430 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:31.822   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:31.823   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:31.823   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:31.823   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:31.824  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:31.856   150   150 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:24:31.875  6512  6512 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6512 2000 2000] failed
+06-26 23:24:31.876  6512  6512 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.876  6512  6512 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:31.883  6512  6512 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:31.884  6512  6512 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s WindowManagerService -a -w 13 -default -all --zip , calllingUid=2000, calllingPid=6512, ppid:1012.
+06-26 23:24:31.886  2024  2030 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=6512
+06-26 23:24:31.887  2024  2030 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:24:31.927  1599  1599 I C0420d/WMSUiext: NotifyDumpInfo: persistenId: 1080291340
+06-26 23:24:31.928  2104  2110 I C0420d/WMSUiext: NotifyDumpInfo: persistentId: 1080291340
+06-26 23:24:31.943  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:31.943  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:31.943  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:31.945  2104  2110 W C0420d/WMSUiext: NotifyDumpInfo: is not beta version, persistentId: 1080291340
+06-26 23:24:31.958  6517  6517 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6517 2000 2000] failed
+06-26 23:24:31.959  6517  6517 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:31.959  6517  6517 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.019  6517  6517 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:32.024  6517  6517 I C01303/AATool: [ability_command246]argv_[0]: aa
+06-26 23:24:32.024  6517  6517 I C01303/AATool: [ability_command246]argv_[1]: force-stop
+06-26 23:24:32.024  6517  6517 I C01303/AATool: [ability_command243]argc greater than 2, ignoring the rest
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [ability_command751]enter
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [ability_command757]Bundle name yylx.danmaku.bili
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [ability_command781]pid 0, reason 0
+06-26 23:24:32.026  6517  6517 I C01336/AMS: [AMC770]enter
+06-26 23:24:32.026   782  1429 I C01336/AMS: [ABMS7971]Kill process, bundleName: yylx.danmaku.bili, clearPageStack: 0
+06-26 23:24:32.026   782  1429 W C01300/AAFwk: [permission_verification66]ohos.permission.KILL_APP_PROCESSES: PERMISSION_DENIED
+06-26 23:24:32.026   782  1429 I C01316/BMSHelper: [bundle_mgr_helper1104]GetCloneBundleInfoExt
+06-26 23:24:32.026   782  1429 W C01120/BMS: yylx.danmaku.bili not find
+06-26 23:24:32.026   782  1429 E C01120/BMS: GetCloneBundleInfoExt fail -n yylx.danmaku.bili -u 100 -i 0 -f 1 err:8521220
+06-26 23:24:32.026   782  1429 E C01336/AMS: [ABMS7987]get bundle info when kill process failed
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [ability_command796]error: failed to force stop process. result: 2097183
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [shell_command120]code = 2097183
+06-26 23:24:32.026  6517  6517 I C01303/AATool: [shell_command130]result: Error Code:10104002  Error Message:Failed to retrieve specified package information.
+06-26 23:24:32.026  6517  6517 I C01303/AATool: Error cause: The application corresponding to the specified package name is not installed.
+06-26 23:24:32.026  6517  6517 I C01303/AATool:   Try the following:
+06-26 23:24:32.026  6517  6517 I C01303/AATool:   > Check if the bundleName is correct
+06-26 23:24:32.026  6517  6517 I C01303/AATool:   > Check whether the application corresponding to the specified bundleName is installed
+06-26 23:24:32.129  6523  6523 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6523 2000 2000] failed
+06-26 23:24:32.129  6523  6523 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:32.129  6523  6523 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:32.136  6527  6527 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6527 2000 2000] failed
+o read parameter persist.graphic.profiler.betarecording
+
+iled.
+
+
+r.
+K  

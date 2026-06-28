@@ -1,0 +1,579 @@
+06-26 23:12:41.643  3054  3054 I A01b01/HOME: GridSwiper: onTouch down desktop
+06-26 23:12:41.644  3054  3054 I C0391e/AceGesture: [(100000:100000:scope)] Pan recognizer direction is none, node tag = Stack, id = secure_field.
+06-26 23:12:41.644  3054  3054 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:2099, last id:2097
+06-26 23:12:41.653  3054  3518 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: move: 2100
+06-26 23:12:41.657 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.659  3054  3054 I A0001b/AA: OutSideWindowManager: OutSideWindowManager
+06-26 23:12:41.659  3054  3054 I A0001b/AA: OutSideWindowManager: globalSearchStatus: 0
+06-26 23:12:41.659  3054  3054 I A01b09/RECENT: SCBDesktopCacheManager: setDesktopCacheWithDfx Validate cacheFlag:false reason:onGestureJudgeBegin
+06-26 23:12:41.660  3054  3054 I A0001b/AA: OutSideWindowManager: OutSideWindowManager
+06-26 23:12:41.660  3054  3054 I A01b01/HOME: SCBDesktop: onIsHidingGlobalSearchChange isHidingGlobalSearch: false
+06-26 23:12:41.660  3054  3054 I A01b01/HOME: DropAnimationManager: cancelDropAnimation reason:2 release:true
+06-26 23:12:41.660  3054  3054 I A01b01/HOME: LauncherAnimUtil: tag=GridSwiper isUiBusy=true
+06-26 23:12:41.660  3054  3054 I A01b00/SCB: AnimateToScheduleUtils: raiseAnimateToGCPriority: 0, tid:undefined
+06-26 23:12:41.660  3054  3054 W A01b01/HOME: GridSwiper: GestureJudgeResult.CONTINUE
+06-26 23:12:41.660  3054  3054 I C03951/InputKeyFlow: [(100000:100000:scope)] PAN RACC, T: Swiper, DIS x 38.970490, y 0.000000
+06-26 23:12:41.660  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper drag start. SourceTool: 1, id:1862
+06-26 23:12:41.660  3054  3054 I A01b01/HOME: ThemeWallpaperAnimationManager: ThemeWallpaperAnimationManager
+06-26 23:12:41.660  3054  3054 I A01b01/HOME: ThemeServiceHelper: ThemeServiceHelper handleHomeInteractiveEvent isWallpaperTouchable=false
+06-26 23:12:41.660  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.661  3054  3054 I A01a00/SYS_UI: SCBStatusBarBuilder: onIsExclusiveStatusBarEventChange from false to true
+06-26 23:12:41.661  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 11.134425163269043
+06-26 23:12:41.661  3054  3054 I C03f01/NAPI: ID: 47291, cnt: 1270
+06-26 23:12:41.661  3054  3054 I A01b01/HOME: PhoneLayoutRulesControllers: calculateDock start
+06-26 23:12:41.661  3054  3054 W A01b01/HOME: PhoneLayoutRulesControllers: calculateDock DockHeight: 82, mSysUIBottomHeight: 0
+06-26 23:12:41.661  3054  3054 I A01b01/HOME: PhoneLayoutRulesControllers: phone dock layout: {"mDockGap":18,"mIconSize":58,"mBackgroundColor":"#85FAFAFA","mBackdropBlur":0,"mBackSaturation":1.4,"mListItemWidth":58,"mListItemHeight":58,"mListItemGap":32.228571428571435,"mDockPadding":12,"mMaxNum":5,"mMaxRecentNum":0,"mMaxDockNum":5,"mMinResidentNum":0,"mDockHeight":82,"mMarginBottom":28,"mRecentArrowWidth":0,"mRecentArrowHeight":0,"mRecentArrowPadding":0,"mRecentArrowGap":0} this.mBaseConfig.getDockHeight() 108
+06-26 23:12:41.662  3054  3054 I A01b01/HOME: SmartDockStyleConfig: updateDockStyle, isInPreviewMode:false, iconSizeScale:, mIconSize:58, mIconRadius:15.037037037037038, mDockRadius:27.037037037037038
+06-26 23:12:41.662  3054  3054 I A01b01/HOME: SmartDockStyleConfig: dock init config mIconSize:58, mDockHeight:82, mMarginBottom:28
+06-26 23:12:41.662  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:12:41.662  3054  3054 I A01b01/HOME: SwiperPage: surfaceCacheFlag swiperPageCache:false index:1 pageIndex:1 isDrag:false
+06-26 23:12:41.662  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:12:41.674   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.674   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.675   792   862 I C01406/skia: RSSurfaceRenderNodeDrawable::OnDraw name:com.ohos.sceneboardEngineServiceAbility, the number of total processedNodes: 9
+06-26 23:12:41.683   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 1155921 speed 408k/s API_num 7565
+06-26 23:12:41.684   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.684   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.684  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.684   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.684  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 19.974077224731445
+06-26 23:12:41.685  3054  3054 I C03f01/NAPI: ID: 47292, cnt: 1271
+06-26 23:12:41.689   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.689   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.692  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.694 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.700   792   862 I C01406/RsSubThreadCache: ClearCacheSurfaceInThread id:88300232638466
+06-26 23:12:41.700   792   862 I C01401/Bufferqueue: <consumer_surface.cpp:60-~ConsumerSurface>: ~ConsumerSurface, producer_ sptrCnt: 1, uniqueId: 3401614098537.
+06-26 23:12:41.700   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.700   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.700   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.705   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.705   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.706  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.706  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 49.36096954345703
+06-26 23:12:41.707  3054  3054 I C03f01/NAPI: ID: 47293, cnt: 1272
+06-26 23:12:41.719   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.719   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.720   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.723   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.723   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.733 21772 21772 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21772 2000 2000] failed
+06-26 23:12:41.733 21772 21772 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.733 21772 21772 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.735  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.735  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 61.71443557739258
+06-26 23:12:41.736  3054  3054 I C03f01/NAPI: ID: 47294, cnt: 1273
+06-26 23:12:41.737   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.737   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.737 21772 21772 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21772 2000 2000] failed
+06-26 23:12:41.737 21772 21772 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.737 21772 21772 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.739  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.745   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.745   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.745   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.746  3054  3054 W A01b01/HOME: FormModel: get all forms from layout
+06-26 23:12:41.746  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 1, pageList: 1, is outer: false
+06-26 23:12:41.746  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:12:41.753   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.753   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.754  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.755  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 85.62480163574219
+06-26 23:12:41.755  3054  3054 I C03f01/NAPI: ID: 47295, cnt: 1274
+06-26 23:12:41.759   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.759   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.759   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.770   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.770   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.772  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.773  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 99.18749237060547
+06-26 23:12:41.773  3054  3054 I C03f01/NAPI: ID: 47296, cnt: 1275
+06-26 23:12:41.775   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.775   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.775   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.785   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.785   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.786  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.787  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 118.89642333984375
+06-26 23:12:41.787  3054  3054 I C03f01/NAPI: ID: 47297, cnt: 1276
+06-26 23:12:41.792   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.792   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.793   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.801   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.801   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.802  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.802  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 140.82516479492188
+06-26 23:12:41.803  3054  3054 I C03f01/NAPI: ID: 47298, cnt: 1277
+06-26 23:12:41.809   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.809   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.810   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.813 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.817   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.817   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.818  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.818  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 169.0118865966797
+06-26 23:12:41.819  3054  3054 I C03f01/NAPI: ID: 47299, cnt: 1278
+06-26 23:12:41.826   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.826   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.826   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.834   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.834   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.836  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive true.
+06-26 23:12:41.836  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 203.25222778320313
+06-26 23:12:41.837  3054  3054 I C03f01/NAPI: ID: 47300, cnt: 1279
+06-26 23:12:41.843   267   467 I C02805/InputKeyFlow: [P:U:2116][UpdateTouchScreenTarget:5722] PA:up,Pid:3054,TWI:13,FWI:13,EID:2116,flags:0,DID:0AWI:13,zOrder:2.000000
+06-26 23:12:41.843   267   467 I C02805/InputKeyFlow: [P:U:2116][OnEvent:383] PI:0, IP:0, P:0.00, MF:-1, WI:13, OPI:0, SI:false, A:0
+06-26 23:12:41.843   267   467 W C02802/KeyCommandHandler: [P:U:2116][HandlePointerActionUpEvent:341] Current touch event tool type:0
+06-26 23:12:41.843   267   467 I C02805/InputKeyFlow: [P:U:2116][DispatchPointerEventInner:563] SendMsg:3054
+06-26 23:12:41.843   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.843   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.844   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.845  3054  3518 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: move, first: 2101-(2026-06-26 23:12:41.664ms), 2115, count: 15, last: ac: up: 2116
+06-26 23:12:41.845  3054  3518 I C02805/InputKeyFlow: [P:U:2116][OnPointerEvent:649] recv
+06-26 23:12:41.845  3054  3054 I C04213/InputKeyFlow: OnInputEvent: eid:227,InputId:2116,wid:13,wName:SCBDesktop6,ac:4,sys:1
+06-26 23:12:41.846  3054  3054 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:2116, fId:0, T:1, I=1, M=0
+06-26 23:12:41.848  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper HandleTouchUp id: 1862
+06-26 23:12:41.850   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.850   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.850  3054  3054 I C0391e/AceGesture: [(100000:100000:scope)] Recognizer has already receive touchId: 0 up event, node tag = Stack, id = secure_field.
+06-26 23:12:41.850  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper drag end. Velocity: 7777.264124 px/s, SourceTool: 1 id:1862
+06-26 23:12:41.852  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper FireUnselectedEvent id:1862, index:1
+06-26 23:12:41.852  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper start property animation with offsetX: 608.617188, offsetY: 0.000000, id: 1862
+06-26 23:12:41.853  3054  3054 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:2116, last id:2115
+06-26 23:12:41.853 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.854  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] FireAnimationStartEvent, index: 1, targetIndex: 0, id:1862
+06-26 23:12:41.855  3054  3054 W A01b01/HOME: GridSwiper: onAnimationStart targetIndex: 0, index: 1
+06-26 23:12:41.855  3054  3054 I A01b01/HOME: DesktopUtil: setApsScene SLIDE_DESKTOP to state 1 isMulti false
+06-26 23:12:41.855  3054  3054 I A01b01/HOME: ThemeWallpaperAnimationManager: ThemeWallpaperAnimationManager
+06-26 23:12:41.855   842  2026 I C01409/APS_MANAGER: SetScene pkgName = com.ohos.sceneboard, scene = SLIDE_DESKTOP, state = 1
+06-26 23:12:41.856   842  2026 W C01409/APS_MANAGER: FrameRateControl removeSceneInfo: unknow scene!
+06-26 23:12:41.856  3054  3054 I A01b01/HOME: ThemeServiceHelper: ThemeServiceHelper handleHomeInteractiveEvent isWallpaperTouchable=false
+06-26 23:12:41.856  3054  3054 I A01b01/HOME: PageDesktopDragHandler: dragPageIndex changed to page: 0
+06-26 23:12:41.856  3054  3054 I A01b01/HOME: DropAnimationManager: cancelDropAnimation reason:2 release:true
+06-26 23:12:41.856  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive false.
+06-26 23:12:41.856  3054  3054 I A01a00/SYS_UI: SCBStatusBarBuilder: onIsExclusiveStatusBarEventChange from true to false
+06-26 23:12:41.856  3054  3054 I A01b01/HOME: GridSwiper: swiper change to page index= 1 PageIndex= 1
+06-26 23:12:41.856  3054  3054 I A01b01/HOME: LauncherAnimUtil: tag=GridSwiper isUiBusy=true
+06-26 23:12:41.856  3054  3054 I C03f01/NAPI: ID: 47290, cnt: 1280
+06-26 23:12:41.857  3054  3054 I A01b00/SCB: AnimateToScheduleUtils: raiseAnimateToGCPriority: 1, tid:undefined
+06-26 23:12:41.857  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo starts, dur:250, curve:linear, cnt:479
+06-26 23:12:41.858  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 377.1428527832031
+06-26 23:12:41.858  3054  3054 I C03f01/NAPI: ID: 47306, cnt: 1281
+06-26 23:12:41.858  3054  3054 W A01b01/HOME: OpenCloseViewModel --> closing folder by (swiper close) failed, no opened folder? ...
+06-26 23:12:41.860   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.860   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.860  3054  3542 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Swiper event:67108864 accessibilityId:1859
+06-26 23:12:41.860   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.863 16520 16592 I C03100/UiTestKit_Server: [system_ui_controller.cpp:(OnAccessibilityEvent)] Capture scroll begin
+06-26 23:12:41.866   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.866   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.877  2851 17139 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:504,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:12:41.877  2851 17139 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:12:41.877   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.877   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.877   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.882   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.882   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.892 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.893   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.894   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.894   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.897   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.897   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.910   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.911   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.911   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.913   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.913   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.925   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.925   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.926   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.929   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.929   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.942   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.942   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.942   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.946   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.946   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.960   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.960   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.960   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.962   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:12:41.962   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:41.962   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:12:41.962   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:41.962   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:12:41.962   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:41.962   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:12:41.962   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:12:41.962   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:12:41.962   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:12:41.962   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:12:41.962   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:12:41.962   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:12:41.963   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.963   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.970 21776 21776 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21776 2000 2000] failed
+06-26 23:12:41.970 21776 21776 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.970 21776 21776 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.975 21776 21776 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21776 2000 2000] failed
+06-26 23:12:41.975 21776 21776 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.975 21776 21776 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.976   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.976   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.976   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.978   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.978   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:41.992   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:41.992   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:41.992   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:41.994   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:41.994   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.009   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.009   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.009   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.010   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.010   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.022 21780 21780 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21780 2000 2000] failed
+06-26 23:12:42.022 21780 21780 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:42.022 21780 21780 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:42.027 21780 21780 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21780 2000 2000] failed
+06-26 23:12:42.027 21780 21780 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:42.027 21780 21780 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:42.031   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.031   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.031   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.031   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.032   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.102   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.102   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.102   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.102   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.102   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.113   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.113   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.114   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.114   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.115   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.130   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.130   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.130   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.131   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.132   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.148   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.148   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.148  3054  3054 I C03930/AceAnimation: [(100000:100000:scope)] animateTo finish, cnt:479
+06-26 23:12:42.148   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.149   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.149   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.163   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.163   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.164   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.165   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.165   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.177 21784 21784 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21784 2000 2000] failed
+06-26 23:12:42.177 21784 21784 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:42.177 21784 21784 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:42.180   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.180   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.180   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.180   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.181   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.181 21784 21784 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:12:42.183 21784 21784 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -e --list --since 2026-06-26 16:12:58 , calllingUid=2000, calllingPid=21784, ppid:870.
+06-26 23:12:42.185  7078 11611 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=21784
+06-26 23:12:42.185  7078 11611 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:12:42.185  7078 11611 I C02d20/DumperService: PreExecute# info|EventListDumper PreExecute
+06-26 23:12:42.185  7078 11611 I C02d20/DumperService: Execute# info|EventListDumper Execute
+06-26 23:12:42.186   154  2870 I C02d10/HiView-SysEventQueryBuilder: BaseEventQueryWrapper: uid is 1212, pid is 7078 of querier
+06-26 23:12:42.189  7078 11611 I C02d20/DumperService: Execute# info|EventListDumper Execute end
+06-26 23:12:42.196   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.196   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.196   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.196   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.197   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.214   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.214   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.214   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.215  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper finish property animation with offsetX: 608.617188, offsetY: 0.000000 isVerifiedSuc 1, id: 1862
+06-26 23:12:42.215   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.215   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.216  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive false.
+06-26 23:12:42.216  3054  3054 W A01b01/HOME: ExposureManager --> desktop exposure desktopExposureTimeStart: 25248780, lastTime: 2472
+06-26 23:12:42.217  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 0
+06-26 23:12:42.217  3054  3054 I A01b01/HOME: GridSwiper: current page has been changed to page: 0,isOuterDesktop: false
+06-26 23:12:42.217  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 0
+06-26 23:12:42.217  3054  3054 W A01b01/HOME: PageDesktopViewModel --> update newPageIndex is 0, oldPageIndex is 1
+06-26 23:12:42.217  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 0, pageList: 0, is outer: false
+06-26 23:12:42.217  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:12:42.217  3054  3054 W A01c05/FORM: FormHostService: formVisibleList empty
+06-26 23:12:42.218  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 1, pageList: 1, is outer: false
+06-26 23:12:42.218  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:12:42.218  3054  3054 I A01b01/HOME: PageDesktopViewModel --> index: 1, pageList: 1, is outer: false
+06-26 23:12:42.218  3054  3054 W A01b01/HOME: PageDesktopViewModel --> no cards in layout!
+06-26 23:12:42.218  3054  3054 I A01b01/HOME: PageDesktopViewModel --> pageIndex 1 change to 0, start a invisible forms timer, id: 47317
+06-26 23:12:42.218  3054  3054 I C03f01/NAPI: taskpool:: taskId 3338309664 in seqRunner 140406341389712 immediately.
+06-26 23:12:42.218  3054  3054 W A01b01/HOME: ExposureManager --> handleDesktopExposureTimeStart
+06-26 23:12:42.219  3054 21645 I C03f01/NAPI: taskpool:: Task Perform: g7443, 3338309664, runningLoop: 140406124952368
+06-26 23:12:42.219  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] FireAnimationEndEvent index: 0, currentOffset: has_value 1, value 0.000000vp, isForce: 0, aniStartCalledCount 1, id:1862
+06-26 23:12:42.219  3054  3054 I A01b01/HOME: DesktopUtil: setApsScene SLIDE_DESKTOP to state 0 isMulti false
+06-26 23:12:42.219  3054  3054 I A01b0a/GESTURE: SCBEventExclusiveManager: EventType:DESKTOP_SWIPER setEventExclusive false.
+06-26 23:12:42.219  3054  3054 I A01b01/HOME: LauncherAnimUtil: tag=GridSwiper isUiBusy=false
+06-26 23:12:42.219   842  2026 I C01409/APS_MANAGER: SetScene pkgName = com.ohos.sceneboard, scene = SLIDE_DESKTOP, state = 0
+06-26 23:12:42.219   842  2026 W C01409/APS_MANAGER: FrameRateControl removeSceneInfo: unknow scene!
+06-26 23:12:42.220  3054  3054 W C02d66/Hiview-PerfMonitor: OnAnimatorStop: Animation has not started, sceneId: LAUNCHER_SPRINGBACK_SCROLL
+06-26 23:12:42.220  3054  3054 I A01b01/HOME: SwiperIndicator: offsetX = 0
+06-26 23:12:42.221  3054  3544 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Swiper event:4096 accessibilityId:1859
+06-26 23:12:42.221  3054  3054 I C03f01/NAPI: taskpool:: Task PerformTask End: 3338309664
+06-26 23:12:42.221  3054  3054 I A01b00/SCB: TaskpoolUtil: task sequenceExecute
+06-26 23:12:42.222  3054  3054 I A01b00/SCB: TaskpoolUtil: task sequenceExecute finally
+06-26 23:12:42.222 16520 16592 I C03100/UiTestKit_Server: [system_ui_controller.cpp:(OnAccessibilityEvent)] Capture scroll end
+06-26 23:12:42.222  3054  3054 I C03f01/NAPI: ID: 47310, cnt: 1282
+06-26 23:12:42.222  3054  3054 I A01b01/HOME: PhoneLayoutRulesControllers: calculateDock start
+06-26 23:12:42.222  3054  3054 W A01b01/HOME: PhoneLayoutRulesControllers: calculateDock DockHeight: 82, mSysUIBottomHeight: 0
+06-26 23:12:42.222  3054  3054 I A01b01/HOME: PhoneLayoutRulesControllers: phone dock layout: {"mDockGap":18,"mIconSize":58,"mBackgroundColor":"#85FAFAFA","mBackdropBlur":0,"mBackSaturation":1.4,"mListItemWidth":58,"mListItemHeight":58,"mListItemGap":32.228571428571435,"mDockPadding":12,"mMaxNum":5,"mMaxRecentNum":0,"mMaxDockNum":5,"mMinResidentNum":0,"mDockHeight":82,"mMarginBottom":28,"mRecentArrowWidth":0,"mRecentArrowHeight":0,"mRecentArrowPadding":0,"mRecentArrowGap":0} this.mBaseConfig.getDockHeight() 108
+06-26 23:12:42.222  3054  3054 I A01b01/HOME: SmartDockStyleConfig: updateDockStyle, isInPreviewMode:false, iconSizeScale:, mIconSize:58, mIconRadius:15.037037037037038, mDockRadius:27.037037037037038
+06-26 23:12:42.222  3054  3054 I A01b01/HOME: SmartDockStyleConfig: dock init config mIconSize:58, mDockHeight:82, mMarginBottom:28
+06-26 23:12:42.223  3054  3054 I A01b01/HOME: GridSwiper: cachedCount userId: 100, cacheCount: 1
+06-26 23:12:42.224  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:12:42.224  3054  3054 I A01b00/SCB: SCBTM: getStartExitAnimationCount animationCount:0
+06-26 23:12:42.224  3054  3054 I A01b01/HOME: SwiperPage: surfaceCacheFlag swiperPageCache:false index:0 pageIndex:0 isDrag:false
+06-26 23:12:42.228  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:12:42.229   793   851 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:12:42.229   793   851 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:12:42.229   463  1230 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:12:42.229   463  1230 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:12:42.229   463  1230 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:12:42.229   463  1230 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:12:42.229  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:12:42.230   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.230   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.231   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.231   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.232   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.248   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.248   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.250   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.250   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.250   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.263   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.263   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.264   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.265   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.265   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.280   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.280   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.280   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.282   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.282   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.290 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:42.296   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.296   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.296   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.298   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.298   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.315   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.315   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.316   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.316   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.316   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.331   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.331   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.332   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.332   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.332   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.346   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.346   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.346   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.346   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.346   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.357  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:12:42.357  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:12:42.357  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:12:42.358  3054  3054 I A01b01/HOME: LauncherAnimUtil: GridSwiper reset isUiBusy after 500ms
+06-26 23:12:42.363   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.363   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.363   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.363   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.363   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.379   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.379   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.379   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.397   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.397   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.397   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.410   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:12:42.410   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:12:42.415   556   956 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:12:42.415   556   956 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:12:42.415   556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:12:42.467   295 20280 I C04200/SceneSessionManagerLiteProxy: [a92abf96ea4cfb2] GetWindowModeType: get Window mode type proxy
+06-26 23:12:42.467  3054  5385 I C04200/SceneSessionManagerLiteStub: [a92abf96ea4cfb2] HandleGetWindowModeType: run HandleGetWindowModeType, windowModeType:5!
+06-26 23:12:42.467   295 20280 I C01727/SceneRecognizeExt: [a92abf96ea4cfb2] [HandleFrameRateReport]FRSM pid 3054 processName com.ohos.sceneboard frameRateReportNum 54, windowModeType 5
+06-26 23:12:42.567   295 18890 I C01727/SceneRecognizeExt: [a92abf96ea4cfb2] [ReportExitUserInteractionSceneInner]report exit user interaction scene
+06-26 23:12:42.643   267   467 I C02802/InputActiveSubscriberHandler: [][NotifySubscriber:316] 0|0|625
+from file url
+06-26 23:12:40.818 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:40.834  2326  2326 I C02500/Qemud: Guest heartbeat success.
+06-26 23:12:40.868 21735 21735 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21735 2000 2000] failed
+06-26 23:12:40.868 21735 21735 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.868 21735 21735 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.877 21738 21738 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21738 2000 2000] failed
+06-26 23:12:40.877 21738 21738 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.877 21738 21738 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.878 21739 21739 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21739 2000 2000] failed
+06-26 23:12:40.878 21739 21739 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.878 21739 21739 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.880 21737 21737 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21737 2000 2000] failed
+06-26 23:12:40.880 21737 21737 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.880 21737 21737 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.882   323  1158 W C015b5/NetMgrEnhanced: DnsResultCallback unknow dns result 0 100 0 102
+06-26 23:12:40.882   323  1158 I C015b5/NetMgrEnhanced: OnDnsResultReport, total=0, fail=0
+06-26 23:12:40.887   641   887 E C015b0/NetsysNativeService: proxy SendRequest failed, error: [29189]
+06-26 23:12:40.890 21740 21740 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21740 2000 2000] failed
+06-26 23:12:40.890 21740 21740 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.890 21740 21740 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.891 21741 21741 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21741 2000 2000] failed
+06-26 23:12:40.891 21741 21741 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.891 21741 21741 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.903   257 20202 I C02699/MM: HandleAppDied appName=arkanalyzer.hapray.agent appId=20020059
+06-26 23:12:40.917 21323     1 I A04501/chromium: [page_scale_constraints.cc:88] FitToContentsWidth: compare the minimum_scale(0.25) and (1323/1323)
+06-26 23:12:40.960   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:12:40.960   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:40.960   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:12:40.960   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:40.960   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:12:40.960   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:12:40.960   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:12:40.960   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:12:40.960   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:12:40.960   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:12:40.960   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:12:40.960   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:12:40.960   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:12:40.969 21743 21743 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21743 2000 2000] failed
+06-26 23:12:40.969 21743 21743 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.969 21743 21743 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.973 21745 21745 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21745 2000 2000] failed
+06-26 23:12:40.973 21746 21746 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21746 2000 2000] failed
+06-26 23:12:40.973 21746 21746 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.973 21745 21745 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.973 21746 21746 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.973 21745 21745 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.979   133  1030 I C01800/SAMGR: NF SA:65962,842_19739
+06-26 23:12:40.981 21748 21748 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21748 2000 2000] failed
+06-26 23:12:40.981 21748 21748 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.981 21748 21748 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:40.984 21748 21748 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21748 2000 2000] failed
+06-26 23:12:40.985 21748 21748 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:40.985 21748 21748 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.026 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.030 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [frame_loader.cc:1297] Frame loader StopAllLoaders, url: ***
+06-26 23:12:41.031 21323     1 I A04501/chromium: [document_loader.cc:1906] Document loader DetachFromFrame, url: ***
+06-26 23:12:41.033 20668 20668 I A04500/chromium: [logger.cc:163] Report subprocess log , entry last step, policy = 6
+06-26 23:12:41.033 20668 20668 I A06666/HWBR-arkweb_subprocess: [frame_loader.cc:1299] Frame loader StopAllLoaders, url: 
+06-26 23:12:41.033 20668 20668 I A00000/browser_service: call logFeedback ok
+06-26 23:12:41.033 20668 20668 I A04500/chromium: [logger.cc:163] Report subprocess log , entry last step, policy = 6
+06-26 23:12:41.033 20668 20668 I A06666/HWBR-arkweb_subprocess: Renderer ipc logging is too frequently, some subsequent logs will be dropped. [document_loader.cc:1909] Document loader DetachFromFrame, url: 
+06-26 23:12:41.033 20668 20668 I A00000/browser_service: call logFeedback ok
+06-26 23:12:41.056 21751 21751 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21751 2000 2000] failed
+06-26 23:12:41.056 21751 21751 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.056 21751 21751 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.059 21751 21751 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21751 2000 2000] failed
+06-26 23:12:41.059 21751 21751 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.059 21751 21751 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.069  3054 20395 W C01719/ffrt: 76:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard,Tid:19255,Qos:3,CWorker:7,EWorker:3,SWorker:4,TaskType:0,timeout:1s
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: 77:RecordSymbolAndBacktrace:405 Tid:19255, Name:OS_FFRT_3_34
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:12:41.081  3054 20395 W C01719/ffrt: #04 pc 0000000000087ebf /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:12:41.100 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.179   133  1030 I C01800/SAMGR: NF SA:65962,842_19740
+06-26 23:12:41.179   842   867 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:12:41.180   842   867 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:12:41.223 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.224  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:12:41.226   793   851 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:12:41.226   793   851 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:12:41.227   463  1230 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:12:41.227   463  1230 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:12:41.227   463  1230 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:12:41.227   463  1230 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:12:41.227  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:12:41.274 21755 21755 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21755 2000 2000] failed
+06-26 23:12:41.274 21755 21755 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.274 21755 21755 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.277 21757 21757 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21757 2000 2000] failed
+06-26 23:12:41.277 21757 21757 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.277 21757 21757 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.281 21758 21758 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21758 2000 2000] failed
+06-26 23:12:41.281 21758 21758 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.281 21758 21758 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.298 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.325 21760 21760 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21760 2000 2000] failed
+06-26 23:12:41.325 21760 21760 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.325 21760 21760 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.329 21760 21760 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21760 2000 2000] failed
+06-26 23:12:41.329 21760 21760 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.329 21760 21760 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.356  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:12:41.356  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:12:41.356  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:12:41.408   257   278 W C01719/ffrt: 45:WorkerStatus:489 2|31|16720,17622,17639,18080,18081,18419,18422,18423,18418,18424,18814,18840,18891,19117,19128,19118,19125,19126,19127,19625,19629,19994,20000,20002,20001,19995,19998,20202,20203,20673,21083
+06-26 23:12:41.408   257   278 W C01719/ffrt: 46:WorkerStatus:492 2|27|16720,17639,17622,18080,18081,18424,18422,18418,18419,18423,18840,18891,18814,19117,19118,19126,19125,19127,19128,19625,19629,20000,19998,19995,19994,20002,20001
+06-26 23:12:41.411 21764 21764 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21764 2000 2000] failed
+06-26 23:12:41.411 21764 21764 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.411 21764 21764 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.415 21764 21764 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21764 2000 2000] failed
+06-26 23:12:41.415 21764 21764 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.415 21764 21764 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.424 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.461 21323     1 I A04501/chromium: [SkTypeface_ohos.cpp:68] Current font file is : ;Current family name is : Kohinoor Bangla
+06-26 23:12:41.461 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.462 21323     1 I A04501/chromium: [SkTypeface_ohos.cpp:68] Current font file is : ;Current family name is : Kohinoor Bangla
+06-26 23:12:41.469 21323     1 I A04501/chromium: [page_scale_constraints.cc:88] FitToContentsWidth: compare the minimum_scale(0.25) and (1323/1323)
+06-26 23:12:41.495 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.569   625 18581 I C02986/DisplayPowerBrightness: lux=[0/25249853, 0/25250004, 0/25250157, 0/25250307, 0/25250456, 0/25250604, ], bDelta=5.000000, dDelta=1.000000, size=67
+06-26 23:12:41.574 21769 21769 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21769 2000 2000] failed
+06-26 23:12:41.574 21769 21769 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.574 21769 21769 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.578 21769 21769 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [21769 2000 2000] failed
+06-26 23:12:41.578 21769 21769 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:12:41.578 21769 21769 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:12:41.619 20668 21134 W A04500/chromium: [net_helpers.cc:259] Blocked by sandbox file access from file url
+06-26 23:12:41.641   267   467 I C02805/InputKeyFlow: [P:D:2099][UpdateTouchScreenTarget:5722] PA:down,Pid:3054,TWI:13,FWI:13,EID:2099,flags:0,DID:0AWI:13,zOrder:2.000000
+06-26 23:12:41.641   267   467 I C02805/InputKeyFlow: [P:D:2099][UpdateTouchScreenTarget:5795] PointerId:0, touchWindow:13
+06-26 23:12:41.641   267   467 I C02805/InputKeyFlow: [P:D:2099][OnEvent:383] PI:0, IP:1, P:0.00, MF:-1, WI:13, OPI:0, SI:false, A:0
+06-26 23:12:41.641   267   467 I C02802/InputActiveSubscriberHandler: [P:D:2099][NotifySubscriber:316] 0|0|625
+06-26 23:12:41.641   267   467 I C02805/InputKeyFlow: [P:D:2099][DispatchPointerEventInner:563] SendMsg:3054
+06-26 23:12:41.641  3054  3518 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: down: 2099
+06-26 23:12:41.641  3054  3518 I C02805/InputKeyFlow: [P:D:2099][OnPointerEvent:649] recv
+06-26 23:12:41.642  3054  3054 I C04213/InputKeyFlow: OnInputEvent: eid:226,InputId:2099,wid:13,wName:SCBDesktop6,ac:2,sys:1
+06-26 23:12:41.642  3054  3054 I C04207/WMSFocus: PresentFocusIfPointDown: Id:13,type:2001
+06-26 23:12:41.642  3054  3054 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:2099, fId:0, T:0, I=1, M=0
+06-26 23:12:41.642   295 20365 I C01727/SceneRecognizeExt: [a92aba96e99cecd] [ReportEnterUserInteractionSceneInner]report enter user interaction scene
+06-26 23:12:41.642  3054  3054 W C03934/AceUIEvent: [(100000:100000:scope)] onChildTouchTest return value id is not string, parse failed.
+06-26 23:12:41.643  3054  3054 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:2099, TTHNI:fId: 0{ T: WindowScene, D: 18 };{ T: Flex, D: 23 };{ T: Stack, D: 30 };{ T: Swiper, D: 31 };{ T: Grid, D: 39 };
+06-26 23:12:41.643  3054  3054 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:2099, TTHRTI: T ClickRecognizer info: { T: Stack }; { T: Stack };T LongPressRecognizer info: { T: Flex };T PanRecognizer info: { T: Swiper }; { T: Stack }; { T: Swiper }; { T: Flex };T PinchRecognizer info: { T: Flex };
+06-26 23:12:41.643  3054  3054 I C03915/AceSwiper: [(100000:100000:scope)] Swiper HandleTouchDown id: 1862
+ExitCode:0
+ of max cpu load unit
+Manager: mIsPowerSaveMode: false
+-1
+alled
+
+¤°  

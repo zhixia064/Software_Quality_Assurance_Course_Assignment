@@ -1,0 +1,7 @@
+[
+    {
+        "name": "step1",
+        "description": "尝试分享入口并取消分享，返回应用。",
+        "stepIdx": 1
+    }
+]

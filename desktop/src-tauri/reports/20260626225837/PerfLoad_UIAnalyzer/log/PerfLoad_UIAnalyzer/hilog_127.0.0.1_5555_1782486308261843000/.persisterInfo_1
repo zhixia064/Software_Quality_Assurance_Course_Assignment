@@ -1,0 +1,663 @@
+06-26 23:05:08.916   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:05:08.916   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:05:08.916   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:05:08.916   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:05:08.916   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:05:08.916   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:05:08.916   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:05:08.916   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:05:08.916   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:05:08.940 11169 11169 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11169 2000 2000] failed
+06-26 23:05:08.941 11169 11169 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:08.941 11169 11169 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:08.978 11169 11169 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:08.981 11169 11169 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:05:08.984 11169 11169 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:05:08.985   133  1039 I C01800/SAMGR: SubscribeSA:200,11169_68_1
+06-26 23:05:08.985   133  1039 I C01800/SAMGR: NotifyAddSA:200,11169_1
+06-26 23:05:08.988 11169 11169 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:05:08.988 11169 11169 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:05:08.989   133  1039 I C057c2/IPCObjectProxy: hd:17 ct:1
+06-26 23:05:08.989   133  1039 I C01800/SAMGR: rm SAListener 11169,67
+06-26 23:05:09.048   133  1039 I C01800/SAMGR: NF SA:65962,842_18788
+06-26 23:05:09.048   842   867 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:05:09.048   842   867 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:05:09.055 11175 11175 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11175 2000 2000] failed
+06-26 23:05:09.055 11175 11175 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.055 11175 11175 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.066 11177 11177 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11177 2000 2000] failed
+06-26 23:05:09.066 11177 11177 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.066 11177 11177 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.074 11178 11178 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11178 2000 2000] failed
+06-26 23:05:09.077 11157 11157 I C02b61/ImageCode: DoEncode:(1320, 2856) cost 429370 us
+06-26 23:05:09.078 11179 11179 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11179 2000 2000] failed
+06-26 23:05:09.078 11179 11179 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.078 11179 11179 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.078 11178 11178 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.078 11178 11178 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.098 11182 11182 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11182 2000 2000] failed
+06-26 23:05:09.098 11182 11182 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.098 11182 11182 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.098 11181 11181 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11181 2000 2000] failed
+06-26 23:05:09.099 11181 11181 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.099 11181 11181 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.130 11184 11184 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11184 2000 2000] failed
+06-26 23:05:09.130 11184 11184 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.130 11184 11184 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.141 11184 11184 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11184 2000 2000] failed
+06-26 23:05:09.141 11184 11184 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.141 11184 11184 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.409  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:05:09.411   793  1627 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:05:09.411   793  1627 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:05:09.411   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:05:09.411   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:05:09.411   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:05:09.411   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:05:09.412  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:05:09.481 11190 11190 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11190 2000 2000] failed
+06-26 23:05:09.481 11190 11190 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.481 11190 11190 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.492 11192 11192 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11192 2000 2000] failed
+06-26 23:05:09.492 11192 11192 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.492 11192 11192 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.502 11193 11193 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11193 2000 2000] failed
+06-26 23:05:09.502 11193 11193 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.502 11193 11193 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.515 11195 11195 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11195 2000 2000] failed
+06-26 23:05:09.515 11195 11195 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.515 11195 11195 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.531 11197 11197 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:09.532 11197 11197 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s 1201 -a -p Faultlogger -LogSuffixWithMs , calllingUid=2000, calllingPid=11197, ppid:11195.
+06-26 23:05:09.534  7078  7190 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=11197
+06-26 23:05:09.535  7078  7190 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:05:09.536   154   167 I C02d11/Faultlogger: DumpByCommands: DumpRequest: detail:0, list:0, file:, name:, time:-1
+06-26 23:05:09.537  7078  7190 I C02d20/DumperService: GetData# SA name:1201 dump success, cmd:-p Faultlogger -LogSuffixWithMs , calllingPid=11197!
+06-26 23:05:09.558 11201 11201 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11201 2000 2000] failed
+06-26 23:05:09.558 11201 11201 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.558 11201 11201 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.567 11201 11201 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:09.568 11201 11201 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s WindowManagerService -a -a , calllingUid=2000, calllingPid=11201, ppid:870.
+06-26 23:05:09.570  7078  7190 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=11201
+06-26 23:05:09.571  7078  7190 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:05:09.573  3054  3549 W C04200/WMS: GetAllSessionDumpInfo: id:5,invalid state:1
+06-26 23:05:09.573  3054  3549 W C04200/WMS: GetAllSessionDumpInfo: id:6,invalid state:1
+06-26 23:05:09.573  3054  3549 W C04200/WMS: GetAllSessionDumpInfo: id:65,invalid state:0
+06-26 23:05:09.574  7078  7190 I C02d20/DumperService: GetData# SA name:WindowManagerService dump success, cmd:-a , calllingPid=11201!
+06-26 23:05:09.798 14336 14446 I C03f01/NAPI: taskpool:: threads: 3, running: 0, idle: 3, timeout: 0
+06-26 23:05:09.862  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:05:09.862  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:05:09.862  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:05:09.912   126   130 I C04300/StorageManager: [GetSizeOfPath:111] StorageStatusService::GetSizeOfPath path is /data, type is free space, size is 4739461120.
+06-26 23:05:09.914   126   130 E C04300/StorageManager: [GetFreeSize:88] StorageTotalStatusService::GetFreeSize success, (/data)freeSize=4739461120
+06-26 23:05:09.916 12572 11208 I C02d07/Config: refresh free size=4739461120
+06-26 23:05:09.934   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:05:09.934   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:05:09.934   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:05:09.934   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:05:09.934   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:05:09.934   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:05:09.934   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:05:09.934   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:05:09.934   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:05:09.934   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:05:09.934   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:05:09.934   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:05:09.934   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:05:09.973 11212 11212 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11212 2000 2000] failed
+06-26 23:05:09.973 11212 11212 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:09.973 11212 11212 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:09.987 11212 11212 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:09.988 11212 11212 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -e --list --since 2026-06-26 16:12:58 , calllingUid=2000, calllingPid=11212, ppid:870.
+06-26 23:05:09.991  7078  7190 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=11212
+06-26 23:05:09.991  7078  7190 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:05:09.992  7078  7190 I C02d20/DumperService: PreExecute# info|EventListDumper PreExecute
+06-26 23:05:09.992  7078  7190 I C02d20/DumperService: Execute# info|EventListDumper Execute
+06-26 23:05:09.993   154   167 I C02d10/HiView-SysEventQueryBuilder: BaseEventQueryWrapper: uid is 1212, pid is 7078 of querier
+06-26 23:05:10.000  7078  7190 I C02d20/DumperService: Execute# info|EventListDumper Execute end
+06-26 23:05:10.004 11217 11217 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11217 2000 2000] failed
+06-26 23:05:10.004 11217 11217 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:10.004 11217 11217 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:10.019 11217 11217 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:10.020 11217 11217 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s WindowManagerService -a -w 13 -default -all --zip , calllingUid=2000, calllingPid=11217, ppid:870.
+06-26 23:05:10.023  7078  7190 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=11217
+06-26 23:05:10.024  7078  7190 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:05:10.050  3054  3054 I C0420d/WMSUiext: NotifyDumpInfo: persistenId: 1086251020
+06-26 23:05:10.051  3269  3421 I C0420d/WMSUiext: NotifyDumpInfo: persistentId: 1086251020
+06-26 23:05:10.070  3269  3421 W C0420d/WMSUiext: NotifyDumpInfo: is not beta version, persistentId: 1086251020
+06-26 23:05:10.078   436   452 W C01c42/TimeService: t3 24802110
+06-26 23:05:10.078   323   327 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:05:10.078   323   327 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:05:10.253  2851 11143 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:05:10.254  2851 11143 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:05:10.474  3054  3054 I C02d06/XCollie: StartProfileMainThread durationTime: 444 ms, sampleInterval: 150.
+06-26 23:05:10.475  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:05:10.478   793  1099 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:05:10.478   793  1099 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:05:10.478   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:05:10.478   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:05:10.478   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:05:10.478   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:05:10.479  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:05:10.482  3054  3276 I C02d06/XCollie: Create ThreadSampler.
+06-26 23:05:10.483  3054  3276 I C02d06/XCollie: ThreadSampler has been successfully loaded.
+06-26 23:05:10.496  7078  7190 I C02d20/DumperService: GetData# SA name:WindowManagerService dump success, cmd:-w 13 -default -all , calllingPid=11217!
+06-26 23:05:10.496  7078  7190 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute
+06-26 23:05:10.496  7078  7190 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute end
+  556   956 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:05:07.981  7078  7087 I C02699/graphic_memory: pid=143, gl=0
+06-26 23:05:07.981  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:07.981  7078  7087 I C02699/graphic_memory: pid=143, graph=0
+06-26 23:05:07.986  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:07.987  7078  7087 I C02699/graphic_memory: pid=154, gl=0
+06-26 23:05:07.988  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:07.988  7078  7087 I C02699/graphic_memory: pid=154, graph=0
+06-26 23:05:07.993  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:07.994  7078  7087 I C02699/graphic_memory: pid=155, gl=0
+06-26 23:05:07.995  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:07.995  7078  7087 I C02699/graphic_memory: pid=155, graph=0
+06-26 23:05:07.995   133  1039 I C01800/SAMGR: NF SA:65962,842_18783
+06-26 23:05:07.995  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:07.997  7078  7087 I C02699/graphic_memory: pid=184, gl=0
+06-26 23:05:07.997  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:07.997  7078  7087 I C02699/graphic_memory: pid=184, graph=0
+06-26 23:05:07.999  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.001  7078  7087 I C02699/graphic_memory: pid=189, gl=0
+06-26 23:05:08.001  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.001  7078  7087 I C02699/graphic_memory: pid=189, graph=0
+06-26 23:05:08.004  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.005  7078  7087 I C02699/graphic_memory: pid=209, gl=0
+06-26 23:05:08.005  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.005  7078  7087 I C02699/graphic_memory: pid=209, graph=0
+06-26 23:05:08.007  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.008  7078  7087 I C02699/graphic_memory: pid=217, gl=0
+06-26 23:05:08.009  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.009  7078  7087 I C02699/graphic_memory: pid=217, graph=0
+06-26 23:05:08.010  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.015  7078  7087 I C02699/graphic_memory: pid=218, gl=0
+06-26 23:05:08.015  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.015  7078  7087 I C02699/graphic_memory: pid=218, graph=0
+06-26 23:05:08.017  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.019  7078  7087 I C02699/graphic_memory: pid=228, gl=0
+06-26 23:05:08.019  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.019  7078  7087 I C02699/graphic_memory: pid=228, graph=0
+06-26 23:05:08.021  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.024  7078  7087 I C02699/graphic_memory: pid=250, gl=0
+06-26 23:05:08.024  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.024  7078  7087 I C02699/graphic_memory: pid=250, graph=0
+06-26 23:05:08.027  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.029  7078  7087 I C02699/graphic_memory: pid=257, gl=0
+06-26 23:05:08.029  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.030  7078  7087 I C02699/graphic_memory: pid=257, graph=0
+06-26 23:05:08.032  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.034  7078  7087 I C02699/graphic_memory: pid=259, gl=0
+06-26 23:05:08.036  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.037  7078  7087 I C02699/graphic_memory: pid=259, graph=0
+06-26 23:05:08.042  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.043  7078  7087 I C02699/graphic_memory: pid=267, gl=0
+06-26 23:05:08.044  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.044  7078  7087 I C02699/graphic_memory: pid=267, graph=0
+06-26 23:05:08.046  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.047  7078  7087 I C02699/graphic_memory: pid=286, gl=0
+06-26 23:05:08.047  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.047  7078  7087 I C02699/graphic_memory: pid=286, graph=0
+06-26 23:05:08.052  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.053  7078  7087 I C02699/graphic_memory: pid=295, gl=0
+06-26 23:05:08.053  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.053  7078  7087 I C02699/graphic_memory: pid=295, graph=0
+06-26 23:05:08.054  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.056  7078  7087 I C02699/graphic_memory: pid=316, gl=0
+06-26 23:05:08.056  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.056  7078  7087 I C02699/graphic_memory: pid=316, graph=0
+06-26 23:05:08.058  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.058  7078  7087 I C02699/graphic_memory: pid=323, gl=0
+06-26 23:05:08.059  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.059  7078  7087 I C02699/graphic_memory: pid=323, graph=0
+06-26 23:05:08.062  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.064  7078  7087 I C02699/graphic_memory: pid=332, gl=0
+06-26 23:05:08.064  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.064  7078  7087 I C02699/graphic_memory: pid=332, graph=0
+06-26 23:05:08.067  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.068  7078  7087 I C02699/graphic_memory: pid=333, gl=0
+06-26 23:05:08.068  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.068  7078  7087 I C02699/graphic_memory: pid=333, graph=0
+06-26 23:05:08.070  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.071  7078  7087 I C02699/graphic_memory: pid=397, gl=0
+06-26 23:05:08.072  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.072  7078  7087 I C02699/graphic_memory: pid=397, graph=0
+06-26 23:05:08.075  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.076  7078  7087 I C02699/graphic_memory: pid=405, gl=0
+06-26 23:05:08.077  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.077  7078  7087 I C02699/graphic_memory: pid=405, graph=0
+06-26 23:05:08.082  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.085  7078  7087 I C02699/graphic_memory: pid=417, gl=0
+06-26 23:05:08.085  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.085  7078  7087 I C02699/graphic_memory: pid=417, graph=0
+06-26 23:05:08.089  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.090  7078  7087 I C02699/graphic_memory: pid=426, gl=0
+06-26 23:05:08.090  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.090  7078  7087 I C02699/graphic_memory: pid=426, graph=0
+06-26 23:05:08.091  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.092  7078  7087 I C02699/graphic_memory: pid=436, gl=0
+06-26 23:05:08.092  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.093  7078  7087 I C02699/graphic_memory: pid=436, graph=0
+06-26 23:05:08.096  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.097  7078  7087 I C02699/graphic_memory: pid=463, gl=0
+06-26 23:05:08.097  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.097  7078  7087 I C02699/graphic_memory: pid=463, graph=0
+06-26 23:05:08.099  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.100  7078  7087 I C02699/graphic_memory: pid=477, gl=0
+06-26 23:05:08.100  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.100  7078  7087 I C02699/graphic_memory: pid=477, graph=0
+06-26 23:05:08.101  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.103  7078  7087 I C02699/graphic_memory: pid=478, gl=0
+06-26 23:05:08.103  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.103  7078  7087 I C02699/graphic_memory: pid=478, graph=0
+06-26 23:05:08.105  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.106  7078  7087 I C02699/graphic_memory: pid=479, gl=0
+06-26 23:05:08.106  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.106  7078  7087 I C02699/graphic_memory: pid=479, graph=0
+06-26 23:05:08.108  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.109  7078  7087 I C02699/graphic_memory: pid=480, gl=0
+06-26 23:05:08.109  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.109  7078  7087 I C02699/graphic_memory: pid=480, graph=0
+06-26 23:05:08.111  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.112  7078  7087 I C02699/graphic_memory: pid=484, gl=0
+06-26 23:05:08.112  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.112  7078  7087 I C02699/graphic_memory: pid=484, graph=0
+06-26 23:05:08.113  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.114  7078  7087 I C02699/graphic_memory: pid=486, gl=0
+06-26 23:05:08.114  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.114  7078  7087 I C02699/graphic_memory: pid=486, graph=0
+06-26 23:05:08.115  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.116  7078  7087 I C02699/graphic_memory: pid=487, gl=0
+06-26 23:05:08.116  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.116  7078  7087 I C02699/graphic_memory: pid=487, graph=0
+06-26 23:05:08.116  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.117  7078  7087 I C02699/graphic_memory: pid=488, gl=0
+06-26 23:05:08.117  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.118  7078  7087 I C02699/graphic_memory: pid=488, graph=0
+06-26 23:05:08.118  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.119  7078  7087 I C02699/graphic_memory: pid=489, gl=0
+06-26 23:05:08.119  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.119  7078  7087 I C02699/graphic_memory: pid=489, graph=0
+06-26 23:05:08.120  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.121  7078  7087 I C02699/graphic_memory: pid=490, gl=0
+06-26 23:05:08.121  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.121  7078  7087 I C02699/graphic_memory: pid=490, graph=0
+06-26 23:05:08.123  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.125  7078  7087 I C02699/graphic_memory: pid=491, gl=0
+06-26 23:05:08.125  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.125  7078  7087 I C02699/graphic_memory: pid=491, graph=0
+06-26 23:05:08.127  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.128  7078  7087 I C02699/graphic_memory: pid=492, gl=0
+06-26 23:05:08.128  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.128  7078  7087 I C02699/graphic_memory: pid=492, graph=0
+06-26 23:05:08.129  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.130  7078  7087 I C02699/graphic_memory: pid=493, gl=0
+06-26 23:05:08.130  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.130  7078  7087 I C02699/graphic_memory: pid=493, graph=0
+06-26 23:05:08.132  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.132  7078  7087 I C02699/graphic_memory: pid=535, gl=0
+06-26 23:05:08.132  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.132  7078  7087 I C02699/graphic_memory: pid=535, graph=0
+06-26 23:05:08.133  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.133  7078  7087 I C02699/graphic_memory: pid=554, gl=0
+06-26 23:05:08.133  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.133  7078  7087 I C02699/graphic_memory: pid=554, graph=0
+06-26 23:05:08.134  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.136  7078  7087 I C02699/graphic_memory: pid=556, gl=0
+06-26 23:05:08.136  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.136  7078  7087 I C02699/graphic_memory: pid=556, graph=0
+06-26 23:05:08.138  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.139  7078  7087 I C02699/graphic_memory: pid=557, gl=0
+06-26 23:05:08.139  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.139  7078  7087 I C02699/graphic_memory: pid=557, graph=0
+06-26 23:05:08.141  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.142  7078  7087 I C02699/graphic_memory: pid=558, gl=0
+06-26 23:05:08.142  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.142  7078  7087 I C02699/graphic_memory: pid=558, graph=0
+06-26 23:05:08.144  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.145  7078  7087 I C02699/graphic_memory: pid=563, gl=0
+06-26 23:05:08.146  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.146  7078  7087 I C02699/graphic_memory: pid=563, graph=0
+06-26 23:05:08.149  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.151  7078  7087 I C02699/graphic_memory: pid=564, gl=0
+06-26 23:05:08.151  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.151  7078  7087 I C02699/graphic_memory: pid=564, graph=0
+06-26 23:05:08.152  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.153  7078  7087 I C02699/graphic_memory: pid=565, gl=0
+06-26 23:05:08.153  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.153  7078  7087 I C02699/graphic_memory: pid=565, graph=0
+06-26 23:05:08.155  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.156  7078  7087 I C02699/graphic_memory: pid=600, gl=0
+06-26 23:05:08.157  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.157  7078  7087 I C02699/graphic_memory: pid=600, graph=0
+06-26 23:05:08.159  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.160  7078  7087 I C02699/graphic_memory: pid=604, gl=0
+06-26 23:05:08.161  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.161  7078  7087 I C02699/graphic_memory: pid=604, graph=0
+06-26 23:05:08.161 11154 11154 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11154 2000 2000] failed
+06-26 23:05:08.161 11154 11154 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:08.161 11154 11154 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:08.162  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.164  7078  7087 I C02699/graphic_memory: pid=608, gl=0
+06-26 23:05:08.164  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.164  7078  7087 I C02699/graphic_memory: pid=608, graph=0
+06-26 23:05:08.165  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.166  7078  7087 I C02699/graphic_memory: pid=609, gl=0
+06-26 23:05:08.166  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.166  7078  7087 I C02699/graphic_memory: pid=609, graph=0
+06-26 23:05:08.169  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.172  7078  7087 I C02699/graphic_memory: pid=625, gl=0
+06-26 23:05:08.172  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.172  7078  7087 I C02699/graphic_memory: pid=625, graph=0
+06-26 23:05:08.175  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.175 11154 11154 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11154 2000 2000] failed
+06-26 23:05:08.175 11154 11154 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:08.175 11154 11154 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:08.176  7078  7087 I C02699/graphic_memory: pid=641, gl=0
+06-26 23:05:08.176  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.176  7078  7087 I C02699/graphic_memory: pid=641, graph=0
+06-26 23:05:08.180  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.182  7078  7087 I C02699/graphic_memory: pid=693, gl=0
+06-26 23:05:08.182  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.182  7078  7087 I C02699/graphic_memory: pid=693, graph=0
+06-26 23:05:08.183  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.184  7078  7087 I C02699/graphic_memory: pid=695, gl=0
+06-26 23:05:08.184  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.184  7078  7087 I C02699/graphic_memory: pid=695, graph=0
+06-26 23:05:08.187  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.189  7078  7087 I C02699/graphic_memory: pid=724, gl=0
+06-26 23:05:08.189  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.189  7078  7087 I C02699/graphic_memory: pid=724, graph=0
+06-26 23:05:08.190  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.191  7078  7087 I C02699/graphic_memory: pid=740, gl=0
+06-26 23:05:08.192  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.192  7078  7087 I C02699/graphic_memory: pid=740, graph=0
+06-26 23:05:08.193  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.195  7078  7087 I C02699/graphic_memory: pid=766, gl=0
+06-26 23:05:08.195  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.195  7078  7087 I C02699/graphic_memory: pid=766, graph=0
+06-26 23:05:08.197  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.198  7078  7087 I C02699/graphic_memory: pid=781, gl=0
+06-26 23:05:08.198  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.198  7078  7087 I C02699/graphic_memory: pid=781, graph=0
+06-26 23:05:08.200   133  1039 I C01800/SAMGR: NF SA:65962,842_18784
+06-26 23:05:08.202  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.203  7078  7087 I C02699/graphic_memory: pid=784, gl=0
+06-26 23:05:08.203  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.203  7078  7087 I C02699/graphic_memory: pid=784, graph=0
+06-26 23:05:08.206  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.207  7078  7087 I C02699/graphic_memory: pid=792, gl=0
+06-26 23:05:08.207  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.207  7078  7087 I C02699/graphic_memory: pid=792, graph=0
+06-26 23:05:08.211  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.213  7078  7087 I C02699/graphic_memory: pid=793, gl=0
+06-26 23:05:08.213  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.213  7078  7087 I C02699/graphic_memory: pid=793, graph=0
+06-26 23:05:08.215  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.216  7078  7087 I C02699/graphic_memory: pid=799, gl=0
+06-26 23:05:08.216  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.216  7078  7087 I C02699/graphic_memory: pid=799, graph=0
+06-26 23:05:08.217  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.219  7078  7087 I C02699/graphic_memory: pid=814, gl=0
+06-26 23:05:08.220  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.220  7078  7087 I C02699/graphic_memory: pid=814, graph=0
+06-26 23:05:08.221  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.222  7078  7087 I C02699/graphic_memory: pid=817, gl=0
+06-26 23:05:08.222  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.222  7078  7087 I C02699/graphic_memory: pid=817, graph=0
+06-26 23:05:08.224  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.225  7078  7087 I C02699/graphic_memory: pid=827, gl=0
+06-26 23:05:08.225  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.225  7078  7087 I C02699/graphic_memory: pid=827, graph=0
+06-26 23:05:08.226  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.227  7078  7087 I C02699/graphic_memory: pid=829, gl=0
+06-26 23:05:08.228  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.228  7078  7087 I C02699/graphic_memory: pid=829, graph=0
+06-26 23:05:08.229  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.232  7078  7087 I C02699/graphic_memory: pid=842, gl=0
+06-26 23:05:08.232  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.232  7078  7087 I C02699/graphic_memory: pid=842, graph=0
+06-26 23:05:08.233  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.234  7078  7087 I C02699/graphic_memory: pid=843, gl=0
+06-26 23:05:08.234  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.234  7078  7087 I C02699/graphic_memory: pid=843, graph=0
+06-26 23:05:08.237  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.238  7078  7087 I C02699/graphic_memory: pid=844, gl=0
+06-26 23:05:08.239  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.239  7078  7087 I C02699/graphic_memory: pid=844, graph=0
+06-26 23:05:08.240  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.241  7078  7087 I C02699/graphic_memory: pid=868, gl=0
+06-26 23:05:08.241  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.241  7078  7087 I C02699/graphic_memory: pid=868, graph=0
+06-26 23:05:08.242  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.244  7078  7087 I C02699/graphic_memory: pid=870, gl=0
+06-26 23:05:08.244  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.244  7078  7087 I C02699/graphic_memory: pid=870, graph=0
+06-26 23:05:08.247  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.249  7078  7087 I C02699/graphic_memory: pid=1165, gl=0
+06-26 23:05:08.249  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.249  7078  7087 I C02699/graphic_memory: pid=1165, graph=0
+06-26 23:05:08.251  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.253  7078  7087 I C02699/graphic_memory: pid=1197, gl=0
+06-26 23:05:08.253  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.253  7078  7087 I C02699/graphic_memory: pid=1197, graph=0
+06-26 23:05:08.253  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.254  7078  7087 I C02699/graphic_memory: pid=1335, gl=0
+06-26 23:05:08.254  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.254  7078  7087 I C02699/graphic_memory: pid=1335, graph=0
+06-26 23:05:08.258  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.259  7078  7087 I C02699/graphic_memory: pid=1407, gl=0
+06-26 23:05:08.260  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.260  7078  7087 I C02699/graphic_memory: pid=1407, graph=0
+06-26 23:05:08.267  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.274  7078  7087 I C02699/graphic_memory: pid=1435, gl=0
+06-26 23:05:08.275  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.275  7078  7087 I C02699/graphic_memory: pid=1435, graph=0
+06-26 23:05:08.277  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.282 11157 11157 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11157 2000 2000] failed
+06-26 23:05:08.282 11157 11157 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:08.282 11157 11157 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:08.288  7078  7087 I C02699/graphic_memory: pid=1465, gl=0
+06-26 23:05:08.288  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.288  7078  7087 I C02699/graphic_memory: pid=1465, graph=0
+06-26 23:05:08.294  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.312  7078  7087 I C02699/graphic_memory: pid=1466, gl=0
+06-26 23:05:08.313  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.313  7078  7087 I C02699/graphic_memory: pid=1466, graph=0
+06-26 23:05:08.316  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.318  7078  7087 I C02699/graphic_memory: pid=1514, gl=0
+06-26 23:05:08.318  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.318  7078  7087 I C02699/graphic_memory: pid=1514, graph=0
+06-26 23:05:08.321  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.322  7078  7087 I C02699/graphic_memory: pid=1519, gl=0
+06-26 23:05:08.322  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.322  7078  7087 I C02699/graphic_memory: pid=1519, graph=0
+06-26 23:05:08.328  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.329  7078  7087 I C02699/graphic_memory: pid=1646, gl=0
+06-26 23:05:08.329  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.329  7078  7087 I C02699/graphic_memory: pid=1646, graph=0
+06-26 23:05:08.329  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.330  7078  7087 I C02699/graphic_memory: pid=1673, gl=0
+06-26 23:05:08.330  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.330  7078  7087 I C02699/graphic_memory: pid=1673, graph=0
+06-26 23:05:08.331  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.332  7078  7087 I C02699/graphic_memory: pid=1980, gl=0
+06-26 23:05:08.332  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.332  7078  7087 I C02699/graphic_memory: pid=1980, graph=0
+06-26 23:05:08.335  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.335  7078  7087 I C02699/graphic_memory: pid=2074, gl=0
+06-26 23:05:08.335  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.335  7078  7087 I C02699/graphic_memory: pid=2074, graph=0
+06-26 23:05:08.336  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.337  7078  7087 I C02699/graphic_memory: pid=2326, gl=0
+06-26 23:05:08.337  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.337  7078  7087 I C02699/graphic_memory: pid=2326, graph=0
+06-26 23:05:08.338  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.339  7078  7087 I C02699/graphic_memory: pid=2365, gl=0
+06-26 23:05:08.339  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.339  7078  7087 I C02699/graphic_memory: pid=2365, graph=0
+06-26 23:05:08.342  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.343  7078  7087 I C02699/graphic_memory: pid=2379, gl=0
+06-26 23:05:08.343  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.343  7078  7087 I C02699/graphic_memory: pid=2379, graph=0
+06-26 23:05:08.345  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.345  7078  7087 I C02699/graphic_memory: pid=2464, gl=0
+06-26 23:05:08.345  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.345  7078  7087 I C02699/graphic_memory: pid=2464, graph=0
+06-26 23:05:08.347  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.348  7078  7087 I C02699/graphic_memory: pid=2851, gl=0
+06-26 23:05:08.348  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.348  7078  7087 I C02699/graphic_memory: pid=2851, graph=0
+06-26 23:05:08.371  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.372  7078  7087 I C02699/graphic_memory: pid=3054, gl=0
+06-26 23:05:08.372  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.372  7078  7087 I C02699/graphic_memory: pid=3054, graph=0
+06-26 23:05:08.378  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.380  7078  7087 I C02699/graphic_memory: pid=3269, gl=0
+06-26 23:05:08.382  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.382  7078  7087 I C02699/graphic_memory: pid=3269, graph=0
+06-26 23:05:08.384  7078  7190 I C02d20/DumperService: GetData# SA name:WindowManagerService dump success, cmd:-w 13 -default -all , calllingPid=11149!
+06-26 23:05:08.384  7078  7190 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute
+06-26 23:05:08.384  7078  7190 I C02d20/DumperService: Execute# info|ZipFolderOutput Execute end
+06-26 23:05:08.395  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.396  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:05:08.397  7078  7087 I C02699/graphic_memory: pid=3418, gl=0
+06-26 23:05:08.397  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.397  7078  7087 I C02699/graphic_memory: pid=3418, graph=0
+06-26 23:05:08.398   793  1099 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:05:08.398   793  1099 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:05:08.399   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:05:08.399   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:05:08.399   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:05:08.399   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:05:08.399  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:05:08.401  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.402  7078  7087 I C02699/graphic_memory: pid=4016, gl=0
+06-26 23:05:08.403  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.403  7078  7087 I C02699/graphic_memory: pid=4016, graph=0
+06-26 23:05:08.407  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.408   133  1039 I C01800/SAMGR: NF SA:65962,842_18785
+06-26 23:05:08.408  7078  7087 I C02699/graphic_memory: pid=6301, gl=0
+06-26 23:05:08.408  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.409  7078  7087 I C02699/graphic_memory: pid=6301, graph=0
+06-26 23:05:08.422  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.423  7078  7087 I C02699/graphic_memory: pid=6356, gl=0
+06-26 23:05:08.423  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.424  7078  7087 I C02699/graphic_memory: pid=6356, graph=0
+06-26 23:05:08.434  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.436  7078  7087 I C02699/graphic_memory: pid=6527, gl=0
+06-26 23:05:08.436  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.437  7078  7087 I C02699/graphic_memory: pid=6527, graph=0
+06-26 23:05:08.444  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.445  7078  7087 I C02699/graphic_memory: pid=7078, gl=0
+06-26 23:05:08.446  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.447  7078  7087 I C02699/graphic_memory: pid=7078, graph=0
+06-26 23:05:08.450  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.451  7078  7087 I C02699/graphic_memory: pid=11139, gl=0
+06-26 23:05:08.452  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.452  7078  7087 I C02699/graphic_memory: pid=11139, graph=0
+06-26 23:05:08.461  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.463  7078  7087 I C02699/graphic_memory: pid=12162, gl=0
+06-26 23:05:08.463  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.464  7078  7087 I C02699/graphic_memory: pid=12162, graph=0
+06-26 23:05:08.476  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.476  7078  7087 I C02699/graphic_memory: pid=12572, gl=0
+06-26 23:05:08.477  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.477  7078  7087 I C02699/graphic_memory: pid=12572, graph=0
+06-26 23:05:08.481  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.484  7078  7087 I C02699/graphic_memory: pid=14082, gl=0
+06-26 23:05:08.484  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.484  7078  7087 I C02699/graphic_memory: pid=14082, graph=0
+06-26 23:05:08.489  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.490  7078  7087 I C02699/graphic_memory: pid=14198, gl=0
+06-26 23:05:08.491  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.491  7078  7087 I C02699/graphic_memory: pid=14198, graph=0
+06-26 23:05:08.499  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.500  7078  7087 I C02699/graphic_memory: pid=14336, gl=0
+06-26 23:05:08.500  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.501  7078  7087 I C02699/graphic_memory: pid=14336, graph=0
+06-26 23:05:08.504  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.505  7078  7087 I C02699/graphic_memory: pid=14415, gl=0
+06-26 23:05:08.506  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.506  7078  7087 I C02699/graphic_memory: pid=14415, graph=0
+06-26 23:05:08.507 11157 11157 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:08.507  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.508  7078  7087 I C02699/graphic_memory: pid=14468, gl=0
+06-26 23:05:08.509  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.509  7078  7087 I C02699/graphic_memory: pid=14468, graph=0
+06-26 23:05:08.516  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.517 11157 11157 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [11157 2000 2000] failed
+06-26 23:05:08.517 11157 11157 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:05:08.517 11157 11157 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:05:08.517  7078  7087 I C02699/graphic_memory: pid=14489, gl=0
+06-26 23:05:08.517  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.518  7078  7087 I C02699/graphic_memory: pid=14489, graph=0
+06-26 23:05:08.519 11157 11157 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:05:08.519 11157 11157 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:05:08.519 11157 11157 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:05:08.519  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.521  7078  7087 I C02699/graphic_memory: pid=16520, gl=0
+06-26 23:05:08.521  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.521  7078  7087 I C02699/graphic_memory: pid=16520, graph=0
+06-26 23:05:08.527  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.528 11157 11157 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [11157 2000 2000] failed
+06-26 23:05:08.529  2326  2326 I C02500/Qemud: Guest heartbeat success.
+06-26 23:05:08.529 11157 11157 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:05:08.529 11157 11157 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:05:08.529 11157 11157 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [11157 2000 2000] failed
+06-26 23:05:08.530 11157 11157 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:05:08.530 11157 11157 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:05:08.530  7078  7087 I C02699/graphic_memory: pid=18254, gl=0
+06-26 23:05:08.530  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.530  7078  7087 I C02699/graphic_memory: pid=18254, graph=0
+06-26 23:05:08.533  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.534   793  1099 E C05a01/ATM: [VerifyAccessToken:371]PermissionName(ohos.permission.CUSTOM_SCREEN_RECORDING) is not exist.
+06-26 23:05:08.534   793  1099 W C04201/DMS: screen_session_manager.cpp GetScreenSnapshot: dma=0, displayId:0
+06-26 23:05:08.534   793  1099 W C04201/DMS: screen_session.cpp GetApiVersion: call BMS
+06-26 23:05:08.534  7078  7087 I C02699/graphic_memory: pid=19989, gl=0
+06-26 23:05:08.534  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.534  7078  7087 I C02699/graphic_memory: pid=19989, graph=0
+06-26 23:05:08.535   793  1099 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:05:08.535   793  1099 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:05:08.535   793  1099 I C04201/DMS: screen_session.cpp GetApiVersion: pid:0, bundle:, api:0
+06-26 23:05:08.536   792   792 I C01406/skia: RSSurfaceCaptureTaskParallel::CreatePixelMapByDisplayNode NodeId[3405909065730],pixelmap[1320, 2856], scale[1.000000, 1.000000], rect[0.000000, 0.000000, 0.000000, 0.000000], dma[0], rotation[0], correction[0], blackList[0], isHDRCapture[0]
+06-26 23:05:08.537   792   862 I C01406/skia: RSScreenRenderNodeDrawable::DrawHardwareEnabledNodes:         process RSScreenRenderNode(id:[3405909065730])         using UniRender buffer with hwcNodes(0, 0)
+06-26 23:05:08.537   792   862 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:05:08.537   792   862 E C02515/DGLES: [d_eglCreateImage_special@egl_gpu.cpp:280] createimage with ctx null opengl_context 7f8db89b3b40
+06-26 23:05:08.538   792   862 E C02515/DGLES: [d_glBindTexture_special@glv3_status.cpp:615] bind external with nullptr gbuffer 0
+06-26 23:05:08.538   792   862 W C01406/skia: RSUniRenderUtil::AdjustZOrderAndDrawSurfaceNode:             HardwareComposer is not enabled.
+06-26 23:05:08.539  7078  7087 E C02517/hdf_memorytracker_impl: GetDevMem, dlopen libmemorytracker failed!
+06-26 23:05:08.622   133  1039 I C01800/SAMGR: NF SA:65962,842_18786
+06-26 23:05:08.622   842   867 E C057c2/IPCObjectProxy: PrintErrorDetailedInfo 163: failed, handle:0 error:7 desc:*.accessToken proxy:7700016 time:24797657915998
+06-26 23:05:08.634   793  1627 E C02b61/PixelMap: set ashmem name failed
+06-26 23:05:08.634   793  1099 W C01121/BMSQuery: sandbox GetBundleInfoForSelf failed uid:2000
+06-26 23:05:08.634  7078  7087 I C02699/graphic_memory: pid=22604, gl=0
+06-26 23:05:08.634  7078  7087 E C02699/file_helper: file[/proc/process_dmabuf_info] open failed.
+06-26 23:05:08.634  7078  7087 I C02699/graphic_memory: pid=22604, graph=0
+06-26 23:05:08.805 11164 11164 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [11164 2000 2000] failed
+06-26 23:05:08.805 11164 11164 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:05:08.805 11164 11164 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:05:08.819 11164 11164 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:05:08.820 11164 11164 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s 10 -a RSTree , calllingUid=2000, calllingPid=11164, ppid:870.
+06-26 23:05:08.822  7078  7190 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=11164
+06-26 23:05:08.824  7078  7190 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:05:08.825   792 24387 I C01406/OHOS::RS: RSDumpManager::cmdExec, cmd is 'RSTree'.
+06-26 23:05:08.826   792 24387 I C01406/OHOS::RS: RSDumpManager::DoDump, rsDumpId is '6'.
+06-26 23:05:08.838   133  1039 I C01800/SAMGR: NF SA:65962,842_18787
+06-26 23:05:08.843   625  6990 I C02986/DisplayPowerBrightness: lux=[0/24796978, 0/24797160, 0/24797348, 0/24797534, 0/24797700, 0/24797878, ], bDelta=5.000000, dDelta=1.000000, size=57
+06-26 23:05:08.843  7078  7190 I C02d20/DumperService: GetData# SA name:10 dump success, cmd:RSTree , calllingPid=11164!
+06-26 23:05:08.856  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:05:08.856  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:05:08.856  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:05:08.915   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:05:08.915   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:05:08.915   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:05:08.916   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+6-26 23:05:07.303   793 11116 I C01202/Subscriber: Unsubscribe 11109_2000_-1_865_-1
+ault.00000 file enable del monitor sysno = 25
+02
+q
+¿F  

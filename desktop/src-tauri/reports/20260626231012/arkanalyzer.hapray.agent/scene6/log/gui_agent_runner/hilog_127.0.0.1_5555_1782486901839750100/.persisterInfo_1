@@ -1,0 +1,462 @@
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.588  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange sendMessageRequest success
+06-26 23:15:03.588  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange done
+06-26 23:15:03.588  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange sendMessageRequest finally
+06-26 23:15:03.589  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: notifyAccountChange, desc: notifyAccountChange, costTime: 10
+06-26 23:15:03.614  3054 26940 I C01653/NativePreferences: operator(): notify inte***once
+06-26 23:15:03.614   250   250 I C02f06/HUKS: [a92ab297766fd2f] OnRemoteRequest: code:18, callingUid = 20020008, userId = 100, sessionId = 913
+06-26 23:15:03.614  3054  3054 E A0001b/AA: [a92ab297766fd2f] IntelligentCloudConfigDao --> get4HCloudConfigByKey, localConfigOfJsonStr is null
+06-26 23:15:03.615  3054  3054 I A0001b/AA: [a92ab297766fd2f] DynamicLayoutIndexFrameService --> getRequestModuleParams isUseDynamicLayout:falseisUseNewestDynamicLayout:false hasLayoutDataCache:falsecurrentModuleList: 7 dynamicLayoutSwitch:false
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] RecordKeyOperation: use, userid: 100, uid: 20020008, level: 1, key: intell***********e_key
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] FileRead: File ctime: 2026-03-09 20:49:13, mtime: 2026-03-09 20:49:13
+06-26 23:15:03.615  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> AddConnectCount add before: 2
+06-26 23:15:03.615  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> resetTimeDisConnect clearTimeout 48310
+06-26 23:15:03.615  3054  3054 I C03f01/NAPI: [a92ab297766fd2f] ID: 48310, cnt: 1510
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] AddKeyNode: add keynode count:1
+06-26 23:15:03.615   250   250 E C02f06/HUKS: [a92ab297766fd2f] GetPurposeAndAlgorithm: found purpose : 1, algorithm : 20
+06-26 23:15:03.615   250   250 E C02f06/HUKS: [a92ab297766fd2f] [HksLog] append call chain fail! offset: [-1]
+06-26 23:15:03.615   250   250 E C02f06/HUKS: [a92ab297766fd2f] HksCoreInitProcess: Core HksCoreInit pur = 1
+06-26 23:15:03.615   250   250 E C02f06/HUKS: [a92ab297766fd2f] [HksLog] append call chain fail! offset: [-1]
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] OptionalParamCheck: tag is 0x20000006
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] OptionalParamCheck: tag is 0x20000005
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] HksCoreCryptoThreeStageInit: Init cache or cipher init.
+06-26 23:15:03.615   250   250 W C02f06/HUKS: [a92ab297766fd2f] HksFillAeadParam: HksFillAeadParam no input aad, do not use aad
+06-26 23:15:03.615   250   250 I C02f06/HUKS: [a92ab297766fd2f] OnRemoteRequest: code:18, cost 1 ms, sessionId = 913, ret:0
+06-26 23:15:03.615  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> this.requestArray.push
+06-26 23:15:03.616 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 0, upperBound = 4
+06-26 23:15:03.616 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 4, upperBound = 8
+06-26 23:15:03.616 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 8, upperBound = 12
+06-26 23:15:03.616 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 104
+06-26 23:15:03.616  3054  3054 I A0001b/AA: [a92ab297766fd2f] DynamicLayoutIndexFrameService --> getRequestModuleParams isUseDynamicLayout:falseisUseNewestDynamicLayout:false hasLayoutDataCache:falsecurrentModuleList: 7 dynamicLayoutSwitch:false
+06-26 23:15:03.616 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 104
+06-26 23:15:03.616  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> AddConnectCount add before: 3
+06-26 23:15:03.616  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> resetTimeDisConnect clearTimeout 48311
+06-26 23:15:03.616  3054  3054 I C03f01/NAPI: [a92ab297766fd2f] ID: 48311, cnt: 1511
+06-26 23:15:03.616  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> this.requestArray.push
+06-26 23:15:03.616 25680 26747 E C03d00/utils_base: Non-object Read object data, readPos = 0, upperBound = 4
+06-26 23:15:03.616 25680 26747 E C03d00/utils_base: Non-object Read object data, readPos = 4, upperBound = 8
+06-26 23:15:03.616 25680 26747 E C03d00/utils_base: Non-object Read object data, readPos = 8, upperBound = 12
+06-26 23:15:03.617 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 104
+06-26 23:15:03.617 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 104
+06-26 23:15:03.617   250   250 I C02f06/HUKS: [a92ab297766fd2f] OnRemoteRequest: code:20, callingUid = 20020008, userId = 100, sessionId = 914
+06-26 23:15:03.617   250   250 E C02f06/HUKS: [a92ab297766fd2f] GetPurposeAndAlgorithm: found purpose : 1, algorithm : 20
+06-26 23:15:03.617   250   250 E C02f06/HUKS: [a92ab297766fd2f] [HksLog] append call chain fail! offset: [-1]
+06-26 23:15:03.617   250   250 E C02f06/HUKS: [a92ab297766fd2f] FreeRuntimeParamSet: get ctx from keyNode failed!
+06-26 23:15:03.617   250   250 E C02f06/HUKS: [a92ab297766fd2f] [HksLog] append call chain fail! offset: [-1]
+06-26 23:15:03.617   250   250 I C02f06/HUKS: [a92ab297766fd2f] DeleteKeyNodeFree: delete keynode count:0
+06-26 23:15:03.617   250   250 I C02f06/HUKS: [a92ab297766fd2f] OnRemoteRequest: code:20, cost 1 ms, sessionId = 914, ret:0
+06-26 23:15:03.618 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.618 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.618 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.618 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.618  3054  3054 I A0001b/AA: [a92ab297766fd2f] PreferenceStore: put: intelligentPermissionSignListGcm
+06-26 23:15:03.618 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.618 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.618 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.618 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.618  3054  3054 I A0001b/AA: [a92ab297766fd2f] PreferenceStore: put: intelligentPermissionSignListNonce
+06-26 23:15:03.618   323 26512 I C015b0/NetPolicyService: [a92ab297766fd2f] GetNetworkAccessPolicy callingUid/callingPid: 1099/323
+06-26 23:15:03.619   323 26512 W C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsConfigInvalidChanged]: no bundleName
+06-26 23:15:03.619   323 26512 E C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsSupportSilentFromService]: GetRdbService failed, err is 27394049.
+06-26 23:15:03.620   323 26512 I C01650/Rdb: [a92ab297766fd2f] ConnectionPool[Create]: code:0 app[:] area[el1] cfg[0,0,0,0,5,0,0]net***.db:<DB,0xc81b4,12288,100660><DWR,0xc81b5,12288,100660><SHM,0xc81b7,32768,100660><WAL,0xc81b6,0,100660>, pathSize:60
+06-26 23:15:03.620   323 26512 I C015b0/NetPolicyService: [a92ab297766fd2f] query setting name:20020012, num is 0
+06-26 23:15:03.619 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 104, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.621 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 104, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.621 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.621 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.621 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.621 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.622 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 104, isEmulator true, isNetAvailable true, proxy true, requestId notifyRefresh_1782486903615
+06-26 23:15:03.622 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 104, isEmulator true, isNetAvailable true, proxy true, requestId notifyRefresh_1782486903615
+06-26 23:15:03.622 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction start paramsVal {"code":104,"data":[{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}},{"module":"myCard","params":{"isSupportMyCard":true,"onlyRefreshCardData":true,"isLogOut":false,"isSimpleLauncherMode":false}},{"module":"dynamicLayout","params":{"currentModuleList":["grid.sceneboard.header","grid.sceneboard.statemachine","grid.sceneboard.toolservice","grid.sceneboard.service","grid.sceneboard.mycard","grid.sceneboard.feed","grid.sceneboard.loadmore"],"isDynamicLayout":true,"dynamicLayoutSwitch":false,"hasLayoutDataCache":false}}]}
+06-26 23:15:03.622 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction start paramsVal {"code":104,"data":[{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}},{"module":"myCard","params":{"isSupportMyCard":true,"onlyRefreshCardData":true,"isLogOut":false,"isSimpleLauncherMode":false}},{"module":"dynamicLayout","params":{"currentModuleList":["grid.sceneboard.header","grid.sceneboard.statemachine","grid.sceneboard.toolservice","grid.sceneboard.service","grid.sceneboard.mycard","grid.sceneboard.feed","grid.sceneboard.loadmore"],"isDynamicLayout":true,"dynamicLayoutSwitch":false,"hasLayoutDataCache":false}}]}
+06-26 23:15:03.622 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SharedPrefsUtil --> putSync key: is_support_flag
+06-26 23:15:03.622 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SharedPrefsUtil --> putSync key: is_support_flag
+06-26 23:15:03.622 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud: reportStatus: true isLoginOut: false
+06-26 23:15:03.622 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud: reportStatus: true isLoginOut: false
+06-26 23:15:03.623 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud, not need re-report
+06-26 23:15:03.623 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud, not need re-report
+06-26 23:15:03.623 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction doOnlyRefreshCard end
+06-26 23:15:03.623 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction doOnlyRefreshCard end
+06-26 23:15:03.623 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.623 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.623 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLogin form cache, loginState: 2
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLogin form cache, loginState: 2
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.624 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.624 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRealUserIdFromRecord virtualUid:false realUid:false
+06-26 23:15:03.624  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh sendMessageRequest success
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRealUserIdFromRecord virtualUid:false realUid:false
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRecordByUid cardRecordMap.size:0, myCardRecord: 0
+06-26 23:15:03.624  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh done
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRecordByUid cardRecordMap.size:0, myCardRecord: 0
+06-26 23:15:03.624  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh sendMessageRequest finally
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard isRequest:undefined, updateTime: undefined
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300:       , user:false, isLogin:true storeLength: 0 recordLength: undefined
+06-26 23:15:03.624  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: notifyRefresh, desc: notifyRefresh, costTime: 9
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard isRequest:undefined, updateTime: undefined
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300:       , user:false, isLogin:true storeLength: 0 recordLength: undefined
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SettingSwitchService --> getCardSwitchStatus value: defaultValue
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SettingSwitchService --> getCardSwitchStatus value: defaultValue
+06-26 23:15:03.624 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> isRequestRecCard user is not login
+06-26 23:15:03.624 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> isRequestRecCard user is not login
+06-26 23:15:03.624 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard cardList before requestCloud: 0 isNeedRequestCloud: true code: 104
+06-26 23:15:03.624 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard cardList before requestCloud: 0 isNeedRequestCloud: true code: 104
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> queryMyCard cardList: 0 recCardLenght: 0 layoutType:1 updateTime:0 urls.length：0
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> queryMyCard cardList: 0 recCardLenght: 0 layoutType:1 updateTime:0 urls.length：0
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> getImageArrayBuffers success, imageBufferArray length: 0
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> getImageArrayBuffers success, imageBufferArray length: 0
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage 104
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage 104
+06-26 23:15:03.625 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage requestId notifyRefresh_1782486903615
+06-26 23:15:03.625 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage requestId notifyRefresh_1782486903615
+06-26 23:15:03.626 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.626 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.626 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.626 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.626 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.626  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: checkToken: true
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.627  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: onRemoteRequest code 104, module myCard, command cardList, isSync false
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.627   323 26888 I C015b0/NetPolicyService: [a92ab297766fd2f] GetNetworkAccessPolicy callingUid/callingPid: 1099/323
+06-26 23:15:03.627 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 104, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.627 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 104, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 104, isEmulator true, isNetAvailable true, proxy true, requestId notifyRefresh_1782486903616
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 104, isEmulator true, isNetAvailable true, proxy true, requestId notifyRefresh_1782486903616
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction start paramsVal {"code":104,"data":[{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}},{"module":"myCard","params":{"isSupportMyCard":true,"onlyRefreshCardData":true,"isLogOut":false,"isSimpleLauncherMode":false}},{"module":"dynamicLayout","params":{"currentModuleList":["grid.sceneboard.header","grid.sceneboard.statemachine","grid.sceneboard.toolservice","grid.sceneboard.service","grid.sceneboard.mycard","grid.sceneboard.feed","grid.sceneboard.loadmore"],"isDynamicLayout":true,"dynamicLayoutSwitch":false,"hasLayoutDataCache":false}}]}
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction start paramsVal {"code":104,"data":[{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}},{"module":"myCard","params":{"isSupportMyCard":true,"onlyRefreshCardData":true,"isLogOut":false,"isSimpleLauncherMode":false}},{"module":"dynamicLayout","params":{"currentModuleList":["grid.sceneboard.header","grid.sceneboard.statemachine","grid.sceneboard.toolservice","grid.sceneboard.service","grid.sceneboard.mycard","grid.sceneboard.feed","grid.sceneboard.loadmore"],"isDynamicLayout":true,"dynamicLayoutSwitch":false,"hasLayoutDataCache":false}}]}
+06-26 23:15:03.627  3054  3054 I A0001b/AA: [a92ab297766fd2f] CardsController --> onRemoteMessage layoutCardList: 0,recCardList: 0 updateTime: 0 this.updateTime: -1
+06-26 23:15:03.627  3054  3054 E A0001b/AA: [a92ab297766fd2f] CardsController --> checkNeedInitCardsList cloudLayoutList is empty
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SharedPrefsUtil --> putSync key: is_support_flag
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SharedPrefsUtil --> putSync key: is_support_flag
+06-26 23:15:03.627 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud: reportStatus: true isLoginOut: false
+06-26 23:15:03.627 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud: reportStatus: true isLoginOut: false
+06-26 23:15:03.627 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud, not need re-report
+06-26 23:15:03.627 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardDataManager --> reReportDataToCloud, not need re-report
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction doOnlyRefreshCard end
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doRefreshAction doOnlyRefreshCard end
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.628   323 26888 W C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsConfigInvalidChanged]: no bundleName
+06-26 23:15:03.628   323 26888 E C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsSupportSilentFromService]: GetRdbService failed, err is 27394049.
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: checkToken: true
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLogin form cache, loginState: 2
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLogin form cache, loginState: 2
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: onRemoteRequest code 104, module unknow, command notifyRefresh_1782486903615, isSync false
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> doRpcCallback command: notifyRefresh_1782486903615, requestArray: [object Object],[object Object],[object Object],[object Object]
+06-26 23:15:03.628 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.628 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: onRemoteRequestCallback, desc: notifyRefresh_1782486903615, costTime: 13
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> descConnectCount desc before: 4
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRealUserIdFromRecord virtualUid:false realUid:false
+06-26 23:15:03.628  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> disConnectByCount connectCount: 3
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRealUserIdFromRecord virtualUid:false realUid:false
+06-26 23:15:03.628 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRecordByUid cardRecordMap.size:0, myCardRecord: 0
+06-26 23:15:03.628 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> getRecordByUid cardRecordMap.size:0, myCardRecord: 0
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard isRequest:undefined, updateTime: undefined
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300:       , user:false, isLogin:true storeLength: 0 recordLength: undefined
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard isRequest:undefined, updateTime: undefined
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300:       , user:false, isLogin:true storeLength: 0 recordLength: undefined
+06-26 23:15:03.629   323 26888 I C01650/Rdb: [a92ab297766fd2f] ConnectionPool[Create]: code:0 app[:] area[el1] cfg[0,0,0,0,5,0,0]net***.db:<DB,0xc81b4,12288,100660><DWR,0xc81b5,12288,100660><SHM,0xc81b7,32768,100660><WAL,0xc81b6,0,100660>, pathSize:60
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SettingSwitchService --> getCardSwitchStatus value: defaultValue
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SettingSwitchService --> getCardSwitchStatus value: defaultValue
+06-26 23:15:03.629 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> isRequestRecCard user is not login
+06-26 23:15:03.629 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> isRequestRecCard user is not login
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard cardList before requestCloud: 0 isNeedRequestCloud: true code: 104
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] MyCardService --> queryMyCard cardList before requestCloud: 0 isNeedRequestCloud: true code: 104
+06-26 23:15:03.629   323 26888 I C015b0/NetPolicyService: [a92ab297766fd2f] query setting name:20020012, num is 0
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.629  3054  3397 I C01653/NativePreferences: [a92ab297766fd2f] SaveXmlFile: file:/***/el1/***/defa***tore, m:0.
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.629 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> queryMyCard cardList: 0 recCardLenght: 0 layoutType:1 updateTime:0 urls.length：0
+06-26 23:15:03.629 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> queryMyCard cardList: 0 recCardLenght: 0 layoutType:1 updateTime:0 urls.length：0
+06-26 23:15:03.630 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> getImageArrayBuffers success, imageBufferArray length: 0
+06-26 23:15:03.630 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> getImageArrayBuffers success, imageBufferArray length: 0
+06-26 23:15:03.630 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage 104
+06-26 23:15:03.630 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage 104
+06-26 23:15:03.630 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage requestId notifyRefresh_1782486903616
+06-26 23:15:03.630 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> sendDisconnectMessage requestId notifyRefresh_1782486903616
+06-26 23:15:03.630 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.631 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken isCheckRpcToken: true token: true
+06-26 23:15:03.631 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.631 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> writeToken success
+06-26 23:15:03.631 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.631 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.631  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: checkToken: true
+06-26 23:15:03.631 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 13ms
+06-26 23:15:03.631 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 13ms
+06-26 23:15:03.631  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: onRemoteRequest code 104, module myCard, command cardList, isSync false
+06-26 23:15:03.631 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.631 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.631  3054  3054 I A0001b/AA: [a92ab297766fd2f] CardsController --> onRemoteMessage layoutCardList: 0,recCardList: 0 updateTime: 0 this.updateTime: -1
+06-26 23:15:03.631  3054  3054 E A0001b/AA: [a92ab297766fd2f] CardsController --> checkNeedInitCardsList cloudLayoutList is empty
+06-26 23:15:03.632  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: checkToken: true
+06-26 23:15:03.632 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.633 25680 25680 I C03f01/NAPI: [a92ab297766fd2f] ID: 23, cnt: 18
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] RemoteCallbackManager: onRemoteRequest code 104, module unknow, command notifyRefresh_1782486903616, isSync false
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> doRpcCallback command: notifyRefresh_1782486903616, requestArray: [object Object],[object Object],[object Object]
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> sendMessage2Launcher, code 104 finish
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: onRemoteRequestCallback, desc: notifyRefresh_1782486903616, costTime: 17
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> sendMessage2Launcher, code 104 finish
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> descConnectCount desc before: 3
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> disConnectByCount connectCount: 2
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 6ms
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 6ms
+06-26 23:15:03.633 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.633 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh sendMessageRequest success
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh done
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh sendMessageRequest finally
+06-26 23:15:03.633  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: notifyRefresh, desc: notifyRefresh, costTime: 17
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.634 25680 25680 I C03f01/NAPI: [a92ab297766fd2f] ID: 24, cnt: 19
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.634 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> sendMessage2Launcher, code 104 finish
+06-26 23:15:03.634 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcServiceHelper --> sendMessage2Launcher, code 104 finish
+06-26 23:15:03.648  3054  3054 W C03937/AceResource: [(100000:100000:scope)] Get color by name error, name=sys.color.comp_background_primary_tran, errorCode=9001003
+06-26 23:15:03.651  3054 26940 I C01653/NativePreferences: operator(): notify inte***tGcm
+06-26 23:15:03.663  3054  3054 I A0001b/AA: HomeScrollController --> setScrollItemHeight itemName:ContentArea, scrollItemHeight: 647.1428571428571
+06-26 23:15:03.663  3054  3054 I A0001b/AA: HomeScrollController --> updateLoadMoreTranslateY scrollHeight: 713.1428571428571, allHeight: 647.1428571428571, newTranslateY: 66 isDynamicLayout: false
+06-26 23:15:03.667  3054  3054 I A0001b/AA: [a92ab297766fd2f] IntelligentPrivacyController --> saveToPreferenceStore end
+06-26 23:15:03.667  3054  3054 I A0001b/AA: [a92ab297766fd2f] IntelligentPrivacyController --> updatePrivacyRecord end
+06-26 23:15:03.674   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.674   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.674  3054  3397 I C01653/NativePreferences: [a92ab297766fd2f] SaveXmlFile: file:/***/el1/***/defa***tore, m:0.
+06-26 23:15:03.679   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.679   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.679   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.689   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.689   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.696   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.696   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.697   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.706   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.706   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.713   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.713   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.713   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.717  3054 26940 I C01653/NativePreferences: operator(): notify inte***once
+06-26 23:15:03.721   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.721   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.729   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.729   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.730   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.737   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.737   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.746   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.746   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.747   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.754   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.754   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.764   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.764   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.765   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.771   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.771   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.779   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.779   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.780   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.782 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.782 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.782 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.784 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.784 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] TokenManager --> getToken, account is null
+06-26 23:15:03.784 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] TokenManager --> getToken, account is null
+06-26 23:15:03.784 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLoginWithUID form cache, loginState: 2
+06-26 23:15:03.784 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLoginWithUID form cache, loginState: 2
+06-26 23:15:03.784 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.784 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.784 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.784 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> emulator not support account!
+06-26 23:15:03.784 25680 25680 E A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] TokenManager --> getToken, account is null
+06-26 23:15:03.784 25680 25680 E A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] TokenManager --> getToken, account is null
+06-26 23:15:03.784 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLoginWithUID form cache, loginState: 2
+06-26 23:15:03.784 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IntelligentAccountManager --> getLoginStatus tag: isLoginWithUID form cache, loginState: 2
+06-26 23:15:03.786   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.787   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.790   154 26455 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/ithermal/lpm/lpm_freq failed.
+06-26 23:15:03.790   154 26455 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/power_supply/Battery/status failed.
+06-26 23:15:03.796   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.796   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.797   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.802   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.802   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.813   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.813   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.814   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.818   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.818   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.821   155   155 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:15:03.831   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.831   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.831   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.835   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.835   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.840  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:15:03.841  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:15:03.841  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:15:03.848   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.848   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.848   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.851   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.852   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.864   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.864   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.864   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.866   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.866   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.881   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.881   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.881   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.881   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.881   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.898   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.898   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.898   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.898   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.899   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.913   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.913   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.913   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.913   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.913   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.930   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.930   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.931   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:03.946   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:03.946   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:03.952   556  3999 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:03.952   556  3999 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:03.953   556  3999 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+2f] IntelligentAHome --> handleMinorsAccountDialog openDialogTime: -1, minorsMode:false,isOnRestrict: false, isTeenagerUser:false
+06-26 23:15:03.577  3054  3054 I A0001b/AA: [a92ab297766fd2f] IntelligentAHome --> isMinors type: 1
+06-26 23:15:03.577  3054  3054 I A0001b/AA: [a92ab297766fd2f] IntelligentAHome --> handleMinorsDialog minorsAccountType: false,minorsDialogIsOpen: false
+06-26 23:15:03.577  3054  3054 I A0001b/AA: [a92ab297766fd2f] IntelligentAHome --> isMinors type: 1
+06-26 23:15:03.577  3054  3054 I A0001b/AA: [a92ab297766fd2f] CardsController --> refreshCardData isSupportMyCardModule: true
+06-26 23:15:03.577  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyRefresh start
+06-26 23:15:03.578  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange start
+06-26 23:15:03.578  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> AddConnectCount add before: 1
+06-26 23:15:03.578  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> resetTimeDisConnect clearTimeout 48309
+06-26 23:15:03.578  3054  3054 I C03f01/NAPI: [a92ab297766fd2f] ID: 48309, cnt: 1509
+06-26 23:15:03.578  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> this.requestArray.push
+06-26 23:15:03.578  3054  3054 E A0001b/AA: [a92ab297766fd2f] IntelligentCloudConfigDao --> get4HCloudConfigByKey, localConfigOfJsonStr is null
+06-26 23:15:03.580   323 26891 I C015b0/NetPolicyService: [a92ab297766fd2f] GetNetworkAccessPolicy callingUid/callingPid: 1099/323
+06-26 23:15:03.581   323 26891 W C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsConfigInvalidChanged]: no bundleName
+06-26 23:15:03.581   323 26891 E C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsSupportSilentFromService]: GetRdbService failed, err is 27394049.
+06-26 23:15:03.581 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 0, upperBound = 4
+06-26 23:15:03.581 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 4, upperBound = 8
+06-26 23:15:03.581 25680 26819 E C03d00/utils_base: Non-object Read object data, readPos = 8, upperBound = 12
+06-26 23:15:03.581 25680 25680 W A0001b/LOGLIMIT: ==LOGS OVER PROC QUOTA, 515 DROPPED==
+06-26 23:15:03.581 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 106
+06-26 23:15:03.581 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> onRemoteMessageRequest, requestCode: 106
+06-26 23:15:03.582   323 26891 I C01650/Rdb: [a92ab297766fd2f] ConnectionPool[Create]: code:0 app[:] area[el1] cfg[0,0,0,0,5,0,0]net***.db:<DB,0xc81b4,12288,100660><DWR,0xc81b5,12288,100660><SHM,0xc81b7,32768,100660><WAL,0xc81b6,0,100660>, pathSize:60
+06-26 23:15:03.583   323 26891 I C015b0/NetPolicyService: [a92ab297766fd2f] query setting name:20020012, num is 0
+06-26 23:15:03.583 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.583 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> isTrustListExists, isTrust:true
+06-26 23:15:03.583 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.583 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IpcAvailableChecker --> handleMinorsRestrict, isOnRestrict: false
+06-26 23:15:03.583 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.583  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange sendMessageRequest success
+06-26 23:15:03.583 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermissionAndRefresh start
+06-26 23:15:03.583  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange done
+06-26 23:15:03.584  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> notifyAccountChange sendMessageRequest finally
+06-26 23:15:03.584 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.584 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] IdlHiboardServiceStub --> isNeedNetwork end res: false
+06-26 23:15:03.584  3054  3054 I A0001b/AA: [a92ab297766fd2f] HiboardRemoteService --> reportEvent method: notifyAccountChange, desc: notifyAccountChange, costTime: 34
+06-26 23:15:03.584   323 26889 I C015b0/NetPolicyService: [a92ab297766fd2f] GetNetworkAccessPolicy callingUid/callingPid: 1099/323
+06-26 23:15:03.584   323 26889 W C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsConfigInvalidChanged]: no bundleName
+06-26 23:15:03.584   323 26889 E C01650/Rdb: [a92ab297766fd2f] RdbStoreManager[IsSupportSilentFromService]: GetRdbService failed, err is 27394049.
+06-26 23:15:03.584 25680 25680 W A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 106, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.584 25680 25680 W A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskManager --> handleLauncherTask code: 106, mSlideOutTask: false, isSlideOutRunning: undefined
+06-26 23:15:03.584 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.584 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] SystemParams --> getDeviceInfo
+06-26 23:15:03.584 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> isAvailable, networkException: -1
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 106, isEmulator true, isNetAvailable true, proxy true, requestId notifyAccountChange_1782486903578
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> onRemoteMessageRequest code 106, isEmulator true, isNetAvailable true, proxy true, requestId notifyAccountChange_1782486903578
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doAccountChangeAction start paramsVal {"code":106,"data":[{"module":"account","params":{"isLogin":true}},{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}}]}
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] LauncherTaskProcessor --> doAccountChangeAction start paramsVal {"code":106,"data":[{"module":"account","params":{"isLogin":true}},{"module":"stateMachine","params":{"isSupportDevices":"[9,10,11]","showCards":"[{\"eventId\":\"healthEventId\",\"appId\":\"\",\"sceneId\":\"healthSceneId\",\"subSceneId\":\"100090001\",\"status\":0,\"remindType\":1},{\"eventId\":\"device_battery_event\",\"sceneId\":\"battery\",\"subSceneId\":\"100130001\",\"remindType\":1}]","isCardsInit":"false"}}]}
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] HaReporterManager --> onCustomMaintenanceEvent eventId: intelligent_90004
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 5ms
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 5ms
+06-26 23:15:03.585 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.585 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.586 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.586 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.586   323 26889 I C01650/Rdb: [a92ab297766fd2f] ConnectionPool[Create]: code:0 app[:] area[el1] cfg[0,0,0,0,5,0,0]net***.db:<DB,0xc81b4,12288,100660><DWR,0xc81b5,12288,100660><SHM,0xc81b7,32768,100660><WAL,0xc81b6,0,100660>, pathSize:60
+06-26 23:15:03.586  3054  3399 I C01653/NativePreferences: [a92ab297766fd2f] SaveXmlFile: file:/***/el1/***/defa***tore, m:0.
+06-26 23:15:03.586 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.586   323 26889 I C015b0/NetPolicyService: [a92ab297766fd2f] query setting name:20020012, num is 0
+06-26 23:15:03.586 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.586 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.586 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.586 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.586 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> dispatchNetworkStatus networkStatus: 3, statusChange: -1, networkException -1
+06-26 23:15:03.586 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.586 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> refreshNetwork success
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission {"allowWiFi":true,"allowCellular":true}
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 4ms
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getPermission res:true, cost: 4ms
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getNetwork
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] PersonalInfoPreferences --> setPersonalInfo key is NETWORK_INFO
+06-26 23:15:03.587 25680 25680 I C03f01/NAPI: [a92ab297766fd2f] ID: 22, cnt: 17
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network info is {"linkUpBandwidthKbps":0,"linkDownBandwidthKbps":0,"networkCap":[12,15,16],"bearerTypes":[3]}
+06-26 23:15:03.587 25680 25680 I A0001b/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+06-26 23:15:03.587 25680 25680 I A06666/Intelligent_15.0.18.300: [a92ab297766fd2f] NetworkStatusManager --> getStatus network is available
+6-26 23:15:03.201 26936 26936 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+pid:25680, emplace:success.
+
+0
+upported
+FromCp
+
+��  

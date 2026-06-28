@@ -1,0 +1,560 @@
+06-26 23:24:27.794   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:27.795  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:27.830  6347  6347 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6347 2000 2000] failed
+06-26 23:24:27.830  6347  6347 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:27.830  6347  6347 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+ check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6207 2000 2000] failed
+06-26 23:24:24.516  6206  6206 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6206 2000 2000] failed
+06-26 23:24:24.516  6206  6206 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.516  6207  6207 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.516  6206  6206 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.516  6207  6207 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.574   134   451 I C01800/SAMGR: NF SA:65962,858_229
+06-26 23:24:24.580  6209  6209 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6209 2000 2000] failed
+06-26 23:24:24.580  6209  6209 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.580  6209  6209 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.585  6209  6209 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:24.586  6209  6209 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper --mem-smaps 3308 , calllingUid=2000, calllingPid=6209, ppid:1012.
+06-26 23:24:24.587  2024  2030 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=6209
+06-26 23:24:24.588  2024  2030 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:24:24.588  2024  2030 I C02d20/DumperService: Execute# info|MemoryDumper Execute enter
+06-26 23:24:24.589  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data begin, pid:3308
+06-26 23:24:24.589  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory begin, pid:3308
+06-26 23:24:24.594  6214  6214 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6214 2000 2000] failed
+06-26 23:24:24.594  6214  6214 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.594  6214  6214 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.625   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:24.625   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:24.625   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:24.625   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:24.625   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:24.625   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:24.625   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:24.625   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:24.626   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:24.626   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:24.626   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:24.626   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:24.626   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:24.634  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory end, pid:3308
+06-26 23:24:24.640  1599  4949 W C01719/ffrt: 8:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard,Tid:2522,Qos:3,CWorker:5,EWorker:3,SWorker:2,TaskType:0,timeout:5s
+06-26 23:24:24.641  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data end, pid:3308
+06-26 23:24:24.641  2024  2030 I C02d20/DumperService: Execute# get mem smaps end,pid:3308
+06-26 23:24:24.643  6217  6217 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6217 2000 2000] failed
+06-26 23:24:24.643  6217  6217 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.643  6217  6217 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.654  1599  4949 W C01719/ffrt: 9:RecordSymbolAndBacktrace:405 Tid:2522, Name:OS_FFRT_3_3
+06-26 23:24:24.654  1599  4949 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:24.654  1599  4949 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:24.654  1599  4949 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:24.654  1599  4949 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:24.662  6220  6220 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6220 2000 2000] failed
+06-26 23:24:24.662  6220  6220 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.662  6220  6220 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.666  2642  2805 I C01352/ExtMgr: [extension_manager_client134]name:com.huawei.hmos.ouc ServiceExtAbility, userId:-1.
+06-26 23:24:24.666   782  1429 I C01342/ServiceExt: [ABMS5240]element: com.huawei.hmos.ouc/ServiceExtAbility
+06-26 23:24:24.666   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 0
+06-26 23:24:24.666   782  1429 W C01336/AMS: [start_ability_utils74]failed: com.huawei.hmos.ouc
+06-26 23:24:24.666   782  1429 E C01336/AMS: [crowd_test_interceptor54]GetAppInfo failed
+06-26 23:24:24.666   782  1429 W C01120/BMS: app_control_manager.cpp:GetAppRunningControlRule:393 getAppId failed,-n:com.huawei.hmos.ouc
+06-26 23:24:24.666   782  1429 W C01123/BMSCommon: uid(6666) invalid
+06-26 23:24:24.667   782  1429 I C01336/AMS: [start_ability_utils52]appIndex:-1
+06-26 23:24:24.667   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:24.667   782  1429 I C01121/BMSQuery: ExplicitQueryAbility no match -n com.huawei.hmos.ouc -a ServiceExtAbility -u 100 -i 0
+06-26 23:24:24.667   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:24.667   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:ExplicitQueryExtensionInfo:6493 ExplicitQueryExtensionInfo failed
+06-26 23:24:24.667   782  1429 I C01121/BMSQuery: ExplicitQueryExtension size:0 -n com.huawei.hmos.ouc -e ServiceExtAbility -u 100 -i 0
+06-26 23:24:24.667   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:GetCloneAppIndexes:2291 no bundleName com.huawei.hmos.ouc found
+06-26 23:24:24.667   782  1429 W C01121/BMSQuery: bundle_mgr_host_impl.cpp:QueryExtensionAbilityInfos:3144 no valid extension info can be inquired
+06-26 23:24:24.667   782  1429 E C01336/AMS: [start_ability_utils275]extensionInfo empty
+06-26 23:24:24.667   782  1429 E C01342/ServiceExt: [ABMS5541]generate request error
+06-26 23:24:24.667  2642  2805 E C02e00/UPDATE_SA: [hap_connection.cpp(82)]HapConnection call interface failed, ret 2097152
+06-26 23:24:24.667  2642  2805 E C02e00/UPDATE_SA: [ouc_hap_connection.cpp(72)]SendRemoteRequest, can not connect to ouc
+06-26 23:24:24.668  6223  6223 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6223 2000 2000] failed
+06-26 23:24:24.668  6223  6223 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.668  6223  6223 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.668  6222  6222 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6222 2000 2000] failed
+06-26 23:24:24.668  6222  6222 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.668  6222  6222 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.676  6225  6225 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6225 2000 2000] failed
+06-26 23:24:24.677  6225  6225 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.677  6225  6225 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.683  6225  6225 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:24.683  6225  6225 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper --mem-smaps 3308 , calllingUid=2000, calllingPid=6225, ppid:1012.
+06-26 23:24:24.685  2024  2030 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=6225
+06-26 23:24:24.686  2024  2030 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:24:24.686  2024  2030 I C02d20/DumperService: Execute# info|MemoryDumper Execute enter
+06-26 23:24:24.686  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data begin, pid:3308
+06-26 23:24:24.686  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory begin, pid:3308
+06-26 23:24:24.741  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory end, pid:3308
+06-26 23:24:24.750  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data end, pid:3308
+06-26 23:24:24.751  2024  2030 I C02d20/DumperService: Execute# get mem smaps end,pid:3308
+06-26 23:24:24.774   134   451 I C01800/SAMGR: NF SA:65962,858_230
+06-26 23:24:24.780  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:24.782   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:24.782   782  1429 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:24.782   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:24.782   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:24.782   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:24.782   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:24.783  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:24.837   955  4310 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:24:24.837   955  4310 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:24:24.914  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:24.914  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:24.914  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:24.952  6232  6232 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6232 2000 2000] failed
+06-26 23:24:24.952  6232  6232 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.952  6232  6232 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:24.976   134   451 I C01800/SAMGR: NF SA:65962,858_231
+06-26 23:24:24.976   858   902 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:24:24.976   858   902 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:24:24.977  6235  6235 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6235 2000 2000] failed
+06-26 23:24:24.977  6235  6235 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:24.977  6235  6235 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.062   667   767 I C02986/DisplayPowerBrightness: lux=[0/135973, 0/136122, 0/136275, 0/136423, 0/136573, 0/136722, ], bDelta=5.000000, dDelta=1.000000, size=68
+06-26 23:24:25.237  6238  6238 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6238 2000 2000] failed
+06-26 23:24:25.237  6238  6238 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.237  6238  6238 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.241  6238  6238 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6238 2000 2000] failed
+06-26 23:24:25.241  6238  6238 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.241  6238  6238 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.335  6241  6241 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6241 2000 2000] failed
+06-26 23:24:25.335  6241  6241 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.335  6241  6241 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.409  6241  6241 W C01719/ffrt: 1:ffrt_init:188 FFRT_PATH_HARDWARE: 0, process enableHardware: 0
+06-26 23:24:25.413  6241  6241 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [6241 2000 2000] failed
+06-26 23:24:25.413  6241  6241 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:24:25.413  6241  6241 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:24:25.414  6241  6241 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:25.414  6241  6241 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:25.414  6241  6241 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:24:25.418  6241  6241 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [6241 2000 2000] failed
+06-26 23:24:25.418  6241  6241 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:24:25.418  6241  6241 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:24:25.418  6241  6241 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [6241 2000 2000] failed
+06-26 23:24:25.418  6241  6241 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:24:25.418  6241  6241 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:24:25.458   431   445 W C01c42/TimeService: uid:5523 id:1751197658 wk:0
+06-26 23:24:25.458   431   445 W C01c42/TimeService: t3 137327
+06-26 23:24:25.459   314  1631 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:24:25.459   955  1106 E C01560/WifiNetStats: GetWifiNetStatsDetail, get network stats failed, ret: 2103011
+06-26 23:24:25.459   955  1106 E C01560/WifiNetStats: PerformPollAndLog, get network stats failed
+06-26 23:24:25.461   431   481 I C01c42/TimeService: start:1751197658 typ:1 int:0 trig:1782487495459 pid:782
+06-26 23:24:25.461   431   481 W C01c42/TimeService: id:1751197658 we:167119
+06-26 23:24:25.465   782  6244 I C01202/Unordered: Pid 782 publish notification.event.PUSH_AGENT to -1 end(1,1,0,0)
+06-26 23:24:25.486   565   781 I C02511/HDF_LOG_TAG: [a92ab299a97620f] BL active,T=65
+06-26 23:24:25.487   667   680 E C02510/power_interface_proxy: [a92ab299a97620f] HoldRunningLockExt_ failed, error code is -1
+06-26 23:24:25.487   667   680 E C02908/PowerRunningLock: [a92ab299a97620f] try lock increase fail,N:push_manager_service_pushAgentEventThread_46984,T:65,C:0
+06-26 23:24:25.487   667   680 I C02908/PowerRunningLock: [a92ab299a97620f] Timerid=82,Ms=5000
+06-26 23:24:25.487   412  6247 I C05300/push50100072: [a92ab299a97620f] This is PushAgentProcessor, code: 6
+06-26 23:24:25.487   412  6247 I C05300/push50100072: [a92ab299a97620f] Report notification event to ha begin
+06-26 23:24:25.487   412  6247 W C05300/push: [a92ab299a97620f] EncryptWithSha256: Parame is Illeage
+06-26 23:24:25.488   412  6247 I C05300/push: [a92ab299a97620f] GetBundleInfoV9 start, bundleName:com.ohos.sceneboard
+06-26 23:24:25.492   667   680 I C02908/PowerRunningLock: [a92ab299a97620f] timer exist,unregistId=82
+06-26 23:24:25.492   667   680 I C02908/PowerRunningLock: [a92ab299a97620f] UnLocked N=push_manager_service_pushAgentEventThread_46984
+06-26 23:24:25.493   412  6248 I C04707/HaClientLite: [a92ab299a97620f] SetConfigOptions(push_service1)
+06-26 23:24:25.493   412  6248 I C04707/HaClientLite: [a92ab299a97620f] OnEvents(push_service1, 2)
+06-26 23:24:25.493   412  6248 I C05300/push50100072: [a92ab299a97620f] ReportHaEvent: batch report to ha succeed, size: 2
+06-26 23:24:25.567  6250  6250 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6250 2000 2000] failed
+06-26 23:24:25.567  6250  6250 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.567  6250  6250 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.571  6250  6250 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6250 2000 2000] failed
+06-26 23:24:25.571  6250  6250 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.571  6250  6250 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.599   322   370 I C01f0b/Common: ProcessEvent, id:0, serial:45, reqLockSerialNum_:50, ackLockSerialNum_:0
+06-26 23:24:25.608   322   370 I C01f0b/Common: ProcessEvent, id:0, serial:46, reqLockSerialNum_:50, ackLockSerialNum_:0
+06-26 23:24:25.610   289  4520 W C02948/ThermalAware: [thermal_aware_event_handler.cpp] there is no food for dog, rebind thermal service
+06-26 23:24:25.611   289  4520 W C02948/ThermalAware: [temperature_collector.cpp] subscribe temperature list is empty
+06-26 23:24:25.611   289  4520 W C02948/ThermalAware: [thermal_action_receiver.cpp] subscribe temperature list is empty
+06-26 23:24:25.611   289  4520 E C02948/ThermalAware: [thermal_aware_event_handler.cpp] thermal service subscribe failed
+06-26 23:24:25.628   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:25.628   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:25.628   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:25.628   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:25.628   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:25.628   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:25.628   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:25.628   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:25.628   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:25.628   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:25.628   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:25.628   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:25.628   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:25.648  6254  6254 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6254 2000 2000] failed
+06-26 23:24:25.648  6254  6254 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.648  6254  6254 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.656  6257  6257 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6257 2000 2000] failed
+06-26 23:24:25.656  6257  6257 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.656  6257  6257 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.667   431   445 W C01c42/TimeService: t3 140327
+06-26 23:24:25.667   314  1631 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:24:25.668  2642  2805 I C01352/ExtMgr: [extension_manager_client134]name:com.huawei.hmos.ouc ServiceExtAbility, userId:-1.
+06-26 23:24:25.668   314  1109 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:24:25.669   782  1429 I C01342/ServiceExt: [ABMS5240]element: com.huawei.hmos.ouc/ServiceExtAbility
+06-26 23:24:25.669   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 0
+06-26 23:24:25.669   782  1429 W C01336/AMS: [start_ability_utils74]failed: com.huawei.hmos.ouc
+06-26 23:24:25.669   782  1429 E C01336/AMS: [crowd_test_interceptor54]GetAppInfo failed
+06-26 23:24:25.669   782  1429 W C01120/BMS: app_control_manager.cpp:GetAppRunningControlRule:393 getAppId failed,-n:com.huawei.hmos.ouc
+06-26 23:24:25.669   782  1429 W C01123/BMSCommon: uid(6666) invalid
+06-26 23:24:25.669   782  1429 I C01336/AMS: [start_ability_utils52]appIndex:-1
+06-26 23:24:25.669   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:25.669   782  1429 I C01121/BMSQuery: ExplicitQueryAbility no match -n com.huawei.hmos.ouc -a ServiceExtAbility -u 100 -i 0
+06-26 23:24:25.670   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:25.670   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:ExplicitQueryExtensionInfo:6493 ExplicitQueryExtensionInfo failed
+06-26 23:24:25.670   782  1429 I C01121/BMSQuery: ExplicitQueryExtension size:0 -n com.huawei.hmos.ouc -e ServiceExtAbility -u 100 -i 0
+06-26 23:24:25.670   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:GetCloneAppIndexes:2291 no bundleName com.huawei.hmos.ouc found
+06-26 23:24:25.670   782  1429 W C01121/BMSQuery: bundle_mgr_host_impl.cpp:QueryExtensionAbilityInfos:3144 no valid extension info can be inquired
+06-26 23:24:25.670   782  1429 E C01336/AMS: [start_ability_utils275]extensionInfo empty
+06-26 23:24:25.670   782  1429 E C01342/ServiceExt: [ABMS5541]generate request error
+06-26 23:24:25.670  2642  2805 E C02e00/UPDATE_SA: [hap_connection.cpp(82)]HapConnection call interface failed, ret 2097152
+06-26 23:24:25.670  2642  2805 E C02e00/UPDATE_SA: [ouc_hap_connection.cpp(72)]SendRemoteRequest, can not connect to ouc
+06-26 23:24:25.708  6260  6260 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6260 2000 2000] failed
+06-26 23:24:25.708  6260  6260 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.708  6260  6260 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.710  2455  2455 I C02500/Qemud: Guest heartbeat success.
+06-26 23:24:25.713  6262  6262 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6262 2000 2000] failed
+06-26 23:24:25.713  6262  6262 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.713  6262  6262 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.715  6263  6263 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6263 2000 2000] failed
+06-26 23:24:25.715  6263  6263 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.715  6263  6263 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.785  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:25.786   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:25.786   782  1429 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:25.786   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:25.786   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:25.786   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:25.786   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:25.787  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:25.790  6266  6266 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6266 2000 2000] failed
+06-26 23:24:25.790  6266  6266 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.790  6266  6266 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.795  6269  6269 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6269 2000 2000] failed
+06-26 23:24:25.795  6269  6269 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.795  6269  6269 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.796  6268  6268 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6268 2000 2000] failed
+06-26 23:24:25.796  6268  6268 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.796  6268  6268 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.859  6271  6271 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6271 2000 2000] failed
+06-26 23:24:25.859  6271  6271 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.859  6271  6271 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.915  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:25.915  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:25.915  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:25.937   126   132 E C02510/devsvc_manager_stub: StubGetService service ril_ext not found
+06-26 23:24:25.938   143   657 E C02510/hdi_servmgr_client: get hdi service ril_ext failed, -1
+06-26 23:24:25.938   143   657 I C02d19/CHR_SERVICE: RilRadioRadarTunnel, ConnectRilAdapterService chrRadio_ is nullptr!
+06-26 23:24:25.938   126   132 E C02510/devsvc_manager_stub: StubGetService service hmi_service not found
+06-26 23:24:25.938   143   657 E C02510/hdi_servmgr_client: get hdi service hmi_service failed, -1
+06-26 23:24:25.938   143   657 E C02510/hmi_interface_proxy: Get:get remote object failed!
+06-26 23:24:25.938   143   657 I C02d19/CHR_SERVICE: [HmiClient][chr_client]GetService: hmiInterface is nullptr.
+06-26 23:24:25.938   143   657 I C02d19/CHR_SERVICE: [HmiClient][chr_client]TryGetServiceDelayed: retryCount=30, delayed=4000.
+06-26 23:24:25.961  6274  6274 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6274 2000 2000] failed
+06-26 23:24:25.961  6274  6274 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.961  6274  6274 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:25.968  6274  6274 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6274 2000 2000] failed
+06-26 23:24:25.968  6274  6274 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:25.968  6274  6274 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.134  6277  6277 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6277 2000 2000] failed
+06-26 23:24:26.134  6277  6277 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.134  6277  6277 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.139  6277  6277 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6277 2000 2000] failed
+06-26 23:24:26.139  6277  6277 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.139  6277  6277 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.207  6280  6280 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6280 2000 2000] failed
+06-26 23:24:26.207  6280  6280 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.207  6280  6280 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.213  6280  6280 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6280 2000 2000] failed
+06-26 23:24:26.213  6280  6280 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.213  6280  6280 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.225  6283  6283 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6283 2000 2000] failed
+06-26 23:24:26.225  6283  6283 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.225  6283  6283 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.233  6285  6285 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6285 2000 2000] failed
+06-26 23:24:26.233  6285  6285 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.233  6285  6285 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.233  6286  6286 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6286 2000 2000] failed
+06-26 23:24:26.233  6286  6286 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.233  6286  6286 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.233  6287  6287 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6287 2000 2000] failed
+06-26 23:24:26.233  6287  6287 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.233  6287  6287 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.241  6289  6289 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6289 2000 2000] failed
+06-26 23:24:26.241  6289  6289 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.241  6289  6289 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.243  6288  6288 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6288 2000 2000] failed
+06-26 23:24:26.243  6288  6288 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.243  6288  6288 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.349  6291  6291 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6291 2000 2000] failed
+06-26 23:24:26.349  6291  6291 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.349  6291  6291 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.356  6291  6291 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6291 2000 2000] failed
+06-26 23:24:26.356  6291  6291 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.356  6291  6291 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.382  6294  6294 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6294 2000 2000] failed
+06-26 23:24:26.382  6294  6294 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.382  6294  6294 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.382   955  4310 I C01560/StaStateMachine: SignalPoll,bssid:82:b7:**:**:**:b2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:155,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:24:26.382   955  4310 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:24:26.403  6294  6294 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:26.405  6294  6294 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:24:26.406  6294  6294 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:24:26.407   134   451 I C01800/SAMGR: SubscribeSA:200,6294_67_1
+06-26 23:24:26.407   134   451 I C01800/SAMGR: NotifyAddSA:200,6294_1
+06-26 23:24:26.409   782  1429 I C01120/BMS: [bundle_mgr_host.cpp(HandleDumpInfos:2096)]dump info com.ss.hm.ugc.aweme
+06-26 23:24:26.411   782  1429 W C01120/BMS: [bundle_data_mgr.cpp(GetInnerBundleUserInfoByUserId:6193)]bundleName:com.ss.hm.ugc.aweme not exist
+06-26 23:24:26.411   782  1429 W C01120/BMS: [bundle_data_mgr.cpp(GetInnerBundleUserInfoByUserId:6193)]bundleName:com.ss.hm.ugc.aweme not exist
+06-26 23:24:26.411   782  1429 E C01120/BMS: [bundle_mgr_host_impl.cpp(DumpBundleInfo:2429)]get all userInfos in bundle(com.ss.hm.ugc.aweme) failed
+06-26 23:24:26.411  6294  6294 E C01120/BMS: [bundle_mgr_proxy.cpp(DumpInfos:2112)]readParcelableInfo failed
+06-26 23:24:26.411  6294  6294 E C01123/BMSTool: [bundle_command.cpp(DumpBundleInfo:2242)]failed to dump bundle info.
+06-26 23:24:26.411  6294  6294 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:24:26.412  6294  6294 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:24:26.413   134   451 I C057c2/IPCObjectProxy: hd:475 ct:1
+06-26 23:24:26.413   134   451 I C01800/SAMGR: rm SAListener 6294,66
+06-26 23:24:26.413   134  6298 E C01800/SAMGR: SendRequestInner SendRequest failed, return value : 32
+06-26 23:24:26.413   134  6298 E C01800/SAMGR: OnAddSystemAbility SendRequest failed!
+06-26 23:24:26.459  6300  6300 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6300 2000 2000] failed
+06-26 23:24:26.459  6300  6300 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.459  6300  6300 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.466  6303  6303 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6303 2000 2000] failed
+06-26 23:24:26.466  6303  6303 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.466  6303  6303 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.467  6302  6302 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6302 2000 2000] failed
+06-26 23:24:26.467  6302  6302 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.467  6302  6302 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.528  6305  6305 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6305 2000 2000] failed
+06-26 23:24:26.528  6305  6305 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.528  6305  6305 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.530   126   132 E C02510/devsvc_manager_stub: StubGetService service hmi_service not found
+06-26 23:24:26.530   143   658 E C02510/hdi_servmgr_client: get hdi service hmi_service failed, -1
+06-26 23:24:26.530   143   658 E C02510/hmi_interface_proxy: Get:get remote object failed!
+06-26 23:24:26.530   143   658 I C02d19/CHR_SERVICE: [HmiClient][modem_log_client]GetService: hmiInterface is nullptr.
+06-26 23:24:26.530   143   658 I C02d19/CHR_SERVICE: [HmiClient][modem_log_client]TryGetServiceDelayed: retryCount=31, delayed=4000.
+06-26 23:24:26.582  6305  6305 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:26.586  6305  6305 I C01303/AATool: [ability_command246]argv_[0]: aa
+06-26 23:24:26.586  6305  6305 I C01303/AATool: [ability_command246]argv_[1]: dump
+06-26 23:24:26.586  6305  6305 I C01303/AATool: [ability_command243]argc greater than 2, ignoring the rest
+06-26 23:24:26.587  6305  6305 I C01303/AATool: [ability_command565]option: 99, optopt: 0, optind: 2
+06-26 23:24:26.587  6305  6305 I C01303/AATool: [ability_command565]option: 108, optopt: 0, optind: 3
+06-26 23:24:26.587  6305  6305 I C01303/AATool: [ability_command565]option: -1, optopt: 0, optind: 3
+06-26 23:24:26.587   782  1429 I C01336/AMS: [UALM3195]call
+06-26 23:24:26.588   782  1429 I C01336/AMS: [ABR3524]dump begin wait
+06-26 23:24:26.590  3308  3308 I C01332/UIAbility: [JUA1854]JsUIAbility call js, name: dump
+06-26 23:24:26.590  3308  3308 I C01332/UIAbility: [JUA1854]JsUIAbility call js, name: onDump
+06-26 23:24:26.591  3308  3308 E C01332/UIAbility: [ui_ability_thread596]null localCallContainer
+06-26 23:24:26.591  3308  3308 I C01336/AMS: [AMC1641]call
+06-26 23:24:26.591   782  1094 I C01336/AMS: [ABR3550]call
+06-26 23:24:26.592   782  1429 I C01336/AMS: [ABR3530]dump done and begin parse
+06-26 23:24:26.592   782  1429 I C01336/AMS: [ABR3524]dump begin wait
+06-26 23:24:26.593  4669  4669 I C01332/UIAbility: [JUA1854]JsUIAbility call js, name: dump
+06-26 23:24:26.593  4669  4669 I C01332/UIAbility: [JUA1854]JsUIAbility call js, name: onDump
+06-26 23:24:26.593  4669  4669 E C01332/UIAbility: [ui_ability_thread596]null localCallContainer
+06-26 23:24:26.593  4669  4669 I C01336/AMS: [AMC1641]call
+06-26 23:24:26.593   782  1094 I C01336/AMS: [ABR3550]call
+06-26 23:24:26.593   782  1429 I C01336/AMS: [ABR3530]dump done and begin parse
+06-26 23:24:26.630   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:26.630   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:26.630   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:26.630   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:26.630   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:26.630   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:26.630   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:26.630   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:26.630   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:26.630   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:26.630   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:26.630   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:26.630   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:26.671  2642  2805 I C01352/ExtMgr: [extension_manager_client134]name:com.huawei.hmos.ouc ServiceExtAbility, userId:-1.
+06-26 23:24:26.671   782  1429 I C01342/ServiceExt: [ABMS5240]element: com.huawei.hmos.ouc/ServiceExtAbility
+06-26 23:24:26.672   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 0
+06-26 23:24:26.672   782  1429 W C01336/AMS: [start_ability_utils74]failed: com.huawei.hmos.ouc
+06-26 23:24:26.672   782  1429 E C01336/AMS: [crowd_test_interceptor54]GetAppInfo failed
+06-26 23:24:26.672   782  1429 W C01120/BMS: app_control_manager.cpp:GetAppRunningControlRule:393 getAppId failed,-n:com.huawei.hmos.ouc
+06-26 23:24:26.672   782  1429 W C01123/BMSCommon: uid(6666) invalid
+06-26 23:24:26.673   782  1429 I C01336/AMS: [start_ability_utils52]appIndex:-1
+06-26 23:24:26.673   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:26.673   782  1429 I C01121/BMSQuery: ExplicitQueryAbility no match -n com.huawei.hmos.ouc -a ServiceExtAbility -u 100 -i 0
+06-26 23:24:26.673   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmos.ouc -u 100 -i 0 -f 1062
+06-26 23:24:26.673   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:ExplicitQueryExtensionInfo:6493 ExplicitQueryExtensionInfo failed
+06-26 23:24:26.673   782  1429 I C01121/BMSQuery: ExplicitQueryExtension size:0 -n com.huawei.hmos.ouc -e ServiceExtAbility -u 100 -i 0
+06-26 23:24:26.673   782  1429 W C01121/BMSQuery: bundle_data_mgr.cpp:GetCloneAppIndexes:2291 no bundleName com.huawei.hmos.ouc found
+06-26 23:24:26.673   782  1429 W C01121/BMSQuery: bundle_mgr_host_impl.cpp:QueryExtensionAbilityInfos:3144 no valid extension info can be inquired
+06-26 23:24:26.673   782  1429 E C01336/AMS: [start_ability_utils275]extensionInfo empty
+06-26 23:24:26.673   782  1429 E C01342/ServiceExt: [ABMS5541]generate request error
+06-26 23:24:26.674  2642  2805 E C02e00/UPDATE_SA: [hap_connection.cpp(82)]HapConnection call interface failed, ret 2097152
+06-26 23:24:26.674  2642  2805 E C02e00/UPDATE_SA: [ouc_hap_connection.cpp(72)]SendRemoteRequest, can not connect to ouc
+06-26 23:24:26.674  2642  2805 E C02e00/UPDATE_SA: [ouc_hap_connection.cpp(262)]SendMessage request failed, code: 5
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = brightness
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = 
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = ambient
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = ibat
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = vbat
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_min_freq
+06-26 23:24:26.674   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_cur_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu0_max_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_min_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_cur_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu4_max_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_min_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_cur_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cpu7_max_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_min_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_cur_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = gpu_max_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = ddr_cur_freq
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = set_IPApower
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: Read node failed, title = cur_IPApower
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:26.675   565   780 W C02943/ThermalHdi: get node failed
+06-26 23:24:26.702  6312  6312 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6312 2000 2000] failed
+06-26 23:24:26.702  6312  6312 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.702  6312  6312 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.708  6312  6312 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6312 2000 2000] failed
+06-26 23:24:26.709  6312  6312 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.709  6312  6312 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.720  6315  6315 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6315 2000 2000] failed
+06-26 23:24:26.721  6315  6315 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.721  6315  6315 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.757  6317  6317 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6317 2000 2000] failed
+06-26 23:24:26.757  6317  6317 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.757  6317  6317 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.764  6318  6318 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6318 2000 2000] failed
+06-26 23:24:26.764  6318  6318 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.764  6318  6318 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.774  6320  6320 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6320 2000 2000] failed
+06-26 23:24:26.774  6320  6320 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.774  6320  6320 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.780  6320  6320 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:24:26.781  6320  6320 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper --mem-smaps 3308 , calllingUid=2000, calllingPid=6320, ppid:1012.
+06-26 23:24:26.782  2024  2030 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=6320
+06-26 23:24:26.783  2024  2030 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:24:26.783  2024  2030 I C02d20/DumperService: Execute# info|MemoryDumper Execute enter
+06-26 23:24:26.783  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data begin, pid:3308
+06-26 23:24:26.783  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory begin, pid:3308
+06-26 23:24:26.788  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:26.790   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:26.790   782  1429 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:26.791   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:26.791  6326  6326 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6326 2000 2000] failed
+06-26 23:24:26.791  6326  6326 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.791  6326  6326 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.791   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:26.791   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:24:26.791   454  1409 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:24:26.791  1599  1599 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:24:26.816  6329  6329 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6329 2000 2000] failed
+06-26 23:24:26.816  6329  6329 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:26.816  6329  6329 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:26.841  2024  2030 I C02d20/DumperService: GetSmapsData# collect memory end, pid:3308
+06-26 23:24:26.849  2024  2030 I C02d20/DumperService: ShowMemorySmapsByPid# get smaps data end, pid:3308
+06-26 23:24:26.849  2024  2030 I C02d20/DumperService: Execute# get mem smaps end,pid:3308
+06-26 23:24:26.917  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:24:26.917  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:24:26.917  1683  1760 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:24:26.979   134   451 I C01800/SAMGR: NF SA:65962,858_232
+06-26 23:24:27.056   206  1315 I C02b8b/DfxMsgManager: [CheckReportDfxMsg]entering CheckReportDfxMsg, reported msg size=0
+06-26 23:24:27.151   667   767 I C02986/DisplayPowerBrightness: lux=[0/138063, 0/138212, 0/138363, 0/138515, 0/138664, 0/138812, ], bDelta=5.000000, dDelta=1.000000, size=68
+06-26 23:24:27.180   134   451 I C01800/SAMGR: NF SA:65962,858_233
+06-26 23:24:27.202   141   141 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:24:27.382   134   451 I C01800/SAMGR: NF SA:65962,858_234
+06-26 23:24:27.434   186  6337 I C02300/RtkAbility: unloadTask.
+06-26 23:24:27.436   186  6337 I C02300/HifenceAbility: CheckIfDoingFenceBussiness: empty callback: 1
+06-26 23:24:27.436   186  6337 I C02300/Locator: UnloadLocationSa enter, systemAbilityId = [4353] unloading
+06-26 23:24:27.438   134   451 I C01800/SAMGR: Scheduler SA:4353 unload start 186,0_1_2
+06-26 23:24:27.438   134   451 I C01800/SAMGR: Scheduler SA:4353 proc delay unload event
+06-26 23:24:27.439   134   451 I C01800/SAMGR: IdleSA:4353
+06-26 23:24:27.441   186  6337 I C01810/SAFWK: Idle-SA:4353
+06-26 23:24:27.441   186  6337 I C01810/SAFWK: OnIdle-SA:4353 end,spend:0ms
+06-26 23:24:27.441   186  6337 I C01810/SAFWK: IdleSaInner suc to Idle SA:4353,delayTime:0,spend:1ms
+06-26 23:24:27.441   134   451 I C01800/SAMGR: Scheduler SA:4353 agree unload
+06-26 23:24:27.441   134   451 I C01800/SAMGR: Scheduler SA:4353 unloadable
+06-26 23:24:27.441   134  6298 I C01800/SAMGR: Scheduler proc:locationhub SA num:6,notloaded:1,unloadable:1
+06-26 23:24:27.462   322   370 I C01f0b/Common: ProcessEvent, id:0, serial:47, reqLockSerialNum_:50, ackLockSerialNum_:0
+06-26 23:24:27.466   322   370 I C01f0b/Common: ProcessEvent, id:0, serial:48, reqLockSerialNum_:50, ackLockSerialNum_:0
+06-26 23:24:27.583   134   451 I C01800/SAMGR: NF SA:65962,858_235
+06-26 23:24:27.632   259   461 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:24:27.632   259   461 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:24:27.632   259   461 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:24:27.632   259   461 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:24:27.632   259   461 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:24:27.632   259   461 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:24:27.632   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:27.632   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:24:27.632   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:27.632   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:24:27.632   259   461 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:24:27.632   259   461 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:24:27.632   259   461 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:24:27.646  1599  4601 W C01719/ffrt: 30:RecordSymbolAndBacktrace:397 Process:com.ohos.sceneboard,Tid:1799,Qos:3,CWorker:5,EWorker:3,SWorker:2,TaskType:0,timeout:10s
+06-26 23:24:27.663  1599  4601 W C01719/ffrt: 31:RecordSymbolAndBacktrace:405 Tid:1799, Name:OS_FFRT_3_1
+06-26 23:24:27.663  1599  4601 W C01719/ffrt: #00 pc 0000000000040b51 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:27.663  1599  4601 W C01719/ffrt: #01 pc 000000000003bc07 /system/lib64/module/libtaskpool.z.so(cc3a7fea599a638cb02478c70d8a9fd6)
+06-26 23:24:27.663  1599  4601 W C01719/ffrt: #02 pc 00000000000d2a1b /system/lib64/ndk/libffrt.so(ffrt::CPUEUTask::Execute()+123)(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:27.663  1599  4601 W C01719/ffrt: #03 pc 0000000000087ed3 /system/lib64/ndk/libffrt.so(6b7e86eb17e752d5098dda413d15def5)
+06-26 23:24:27.676  2642  2805 I C02e00/UPDATE_SA: [data_transfer_result_handler_fake.cpp(16)]HandleHmosToNextUpgradeResult fake
+06-26 23:24:27.677  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_event_manager.cpp(78)]handleEvent event 4
+06-26 23:24:27.677  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_auto_upgrade_alarm_manager.cpp(80)]Firmware RefreshAutoUpgradeAlarmEvent,event: 4
+06-26 23:24:27.680  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_auto_upgrade_alarm_manager.cpp(161)]Firmware HandleNetChange,autoUpgradeTime: 2026-06-27 04:46:42,lastRegisterTime: 2026-06-26 22:46:42
+06-26 23:24:27.680  2642  2805 I C02e00/UPDATE_SA: [cust_config_parse.h(74)]GetValue not contain ignore_net_check key
+06-26 23:24:27.681  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_auto_upgrade_alarm_manager.cpp(176)]Firmware HandleNetAvailable,isNeedRandomDelay: false,isNeedRetry: false
+06-26 23:24:27.681  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_auto_upgrade_alarm_manager.cpp(120)]current AutoUpgradeTime 2026-06-27 04:46:42 is active
+06-26 23:24:27.684   908  1450 W C01b00/AccountMgrService: [GetDomainAccountInfo@inner_domain_account_manager.cpp:2158] Domain Account not bind
+06-26 23:24:27.685  2642  2805 I C02e00/UPDATE_SA: [account_util.cpp(187)]current account type: 0, id: 100
+06-26 23:24:27.686  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_event_manager.cpp(335)]HandleBootComplete
+06-26 23:24:27.686  2642  2805 E C02e00/UPDATE_FIRMWARE: [firmware_task_operator_proxy.cpp(506)]QueryTask cache and db are empty
+06-26 23:24:27.686  2642  2805 I C02e00/UPDATE_FIRMWARE: [firmware_event_manager.cpp(358)]HandleBootUpdateResult has no task
+06-26 23:24:27.687  2642  2805 I C02e00/UPDATE_FIRMWARE: [rollback_switch_manager.cpp(75)]device is first launch, will init rollback switch
+06-26 23:24:27.687  2642  2805 I C02e00/UPDATE_SA: [rollback_preferences_utils.cpp(16)]RollbackPreferencesUtils
+06-26 23:24:27.688  2642  6339 I C01653/NativePreferences: XmlReadFile: file:/***/el1/***/roll***.xml, m:0.
+06-26 23:24:27.690  2642  2805 I C02e00/UPDATE_FIRMWARE: [rollback_switch_manager.cpp(104)]check data DowngradeSwitch is empty
+06-26 23:24:27.690  2642  2805 I C02e00/UPDATE_FIRMWARE: [rollback_switch_manager.cpp(95)]push and trc not control rollback switch
+06-26 23:24:27.690   143  4380 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/ithermal/lpm/lpm_freq failed.
+06-26 23:24:27.691   143  4380 E C02d66/XPerf: [InquiryOhImpl::ExtractStringValue] Canonical FilePath: /sys/class/power_supply/Battery/status failed.
+06-26 23:24:27.698  2642  2805 I C02e00/UPDATE_FIRMWARE: [rollback_switch_manager.cpp(262)]GetRollbackSwitch is true
+06-26 23:24:27.698  2642  2805 I C02e00/UPDATE_SA: [firmware_quick_check.cpp(28)]not supported quick check
+06-26 23:24:27.749  6343  6343 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6343 2000 2000] failed
+06-26 23:24:27.749  6343  6343 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:27.749  6343  6343 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:27.756  6343  6343 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [6343 2000 2000] failed
+06-26 23:24:27.756  6343  6343 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:24:27.756  6343  6343 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:24:27.784   134   451 I C01800/SAMGR: NF SA:65962,858_236
+06-26 23:24:27.793  1599  1599 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:24:27.794   782  1429 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:24:27.794   782  1429 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:24:27.794   454  1409 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:24:27.794   454  1409 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:24:27.794   454  1409 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+
+iled.
+
+
+r.
+Á  

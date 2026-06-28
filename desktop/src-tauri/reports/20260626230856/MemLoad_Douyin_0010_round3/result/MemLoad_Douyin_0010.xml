@@ -1,0 +1,5 @@
+<testsuites name="MemLoad_Douyin_0010" tests="1" failures="1" disabled="" errors="" starttime="2026-06-26 23:24:08" endtime="2026-06-26 23:24:28" report_version="1.0" repeat="1" round="1" test_type="DeviceTest" devices="[{'sn': '127.0.0.1:5555', 'model': 'emulator', 'type': 'phone', 'platform': 'HarmonyOS NEXT', 'version': 'emulator 6.0.0.130(SP7DEVC00E130R4P11)', 'others': {}}]">
+  <testsuite modulename="MemLoad_Douyin_0010" name="MemLoad_Douyin_0010" tests="1" failures="1" disabled="0" time="15.37" result="false" result_kind="Failed" report="details\MemLoad_Douyin_0010.html">
+    <testcase name="MemLoad_Douyin_0010" status="run" classname="MemLoad_Douyin_0010" level="" result="false" result_kind="Failed" message="[Script-0203002] Expecting value: line 1 column 1 (char 0)" report="details\MemLoad_Douyin_0010.html" />
+  </testsuite>
+</testsuites>

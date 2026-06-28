@@ -1,0 +1,772 @@
+06-26 23:13:26.067  4,143760,25295073386,-;express_gpu device id 10, func id 11
+06-26 23:13:26.067  4,143761,25295090306,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.083  4,143762,25295092418,-;express_gpu device id 10, func id 11
+06-26 23:13:26.083  4,143763,25295105541,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.083  12,143764,25295106052,-;APPSPAWN: [appspawn_kickdog.c:83]Nweb enable -1
+06-26 23:13:26.099  4,143765,25295108171,-;express_gpu device id 10, func id 11
+06-26 23:13:26.099  4,143766,25295122044,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.121  4,143767,25295124206,-;express_gpu device id 10, func id 11
+06-26 23:13:26.121  14,143768,25295136173,-;[pid=1][Init][INFO][kickdog_init.c:130]Kickdog: KickInitdog start
+06-26 23:13:26.121  4,143769,25295141173,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.121  4,143770,25295142848,-;express_gpu device id 10, func id 11
+06-26 23:13:26.121  14,143771,25295143531,-;[pid=1][Init][INFO][kickdog_init.c:79]Kickdog: OpenInitWatchdogFile
+06-26 23:13:26.121  6,143772,25295149819,-;binder: undelivered transaction 722598, process died.
+06-26 23:13:26.128  11,143773,25295151972,-;[pid=1][Init][ERROR][kickdog_init.c:52]Kickdog:open /proc/sys/hguard/user_list fail,errno:2
+06-26 23:13:26.129  4,143774,25295155584,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.132  4,143775,25295157519,-;express_gpu device id 10, func id 11
+06-26 23:13:26.132  14,143776,25295158222,-;[pid=1][Init][INFO][kickdog_init.c:93]Kickdog: open end,result:-1
+06-26 23:13:26.136  7,143777,25295164172,-;ieee80211 phy0: get_station
+06-26 23:13:26.136   SUBSYSTEM=ieee80211
+06-26 23:13:26.136   DEVICE=+ieee80211:phy0
+06-26 23:13:26.147  4,143778,25295173185,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.165  4,143779,25295173187,-;express_gpu device id 10, func id 11
+06-26 23:13:26.166  4,143780,25295190981,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.180  4,143781,25295192204,-;express_gpu device id 10, func id 11
+06-26 23:13:26.180  4,143782,25295205646,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.188  4,143783,25295206914,-;express_gpu device id 10, func id 11
+06-26 23:13:26.188  3,143784,25295212806,-;[AUTH_CTRL] no auth data for this pid = 21485\x0a, tgid
+06-26 23:13:26.188  3,143785,25295213953,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:26.195  4,143786,25295221894,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.213  4,143787,25295221896,-;express_gpu device id 10, func id 11
+06-26 23:13:26.214  4,143788,25295239388,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.230  4,143789,25295240615,-;express_gpu device id 10, func id 11
+06-26 23:13:26.230  4,143790,25295255342,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.247  4,143791,25295256713,-;express_gpu device id 10, func id 11
+06-26 23:13:26.247  4,143792,25295273092,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.263  4,143793,25295274293,-;express_gpu device id 10, func id 11
+06-26 23:13:26.263  4,143794,25295289353,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.279  4,143795,25295290472,-;express_gpu device id 10, func id 11
+06-26 23:13:26.279  4,143796,25295304494,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.297  4,143797,25295305855,-;express_gpu device id 10, func id 11
+06-26 23:13:26.297  4,143798,25295322393,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.312  4,143799,25295323706,-;express_gpu device id 10, func id 11
+06-26 23:13:26.312  4,143800,25295338373,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.330  4,143801,25295339416,-;express_gpu device id 10, func id 11
+06-26 23:13:26.330  4,143802,25295355779,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.932  4,143803,25295356846,-;express_gpu device id 10, func id 11
+06-26 23:13:26.932  4,143804,25295954832,-;express_hotplug open
+06-26 23:13:27.088  4,143805,25295958015,-;express_hotplug read
+06-26 23:13:27.088  3,143806,25296115825,-;[AUTH_CTRL] no auth data for this pid = 1197\x0a, tgid
+06-26 23:13:27.088  3,143807,25296115831,-;[AUTH_CTRL] no auth data for this pid = 1407\x0a, tgid
+06-26 23:13:27.088  3,143808,25296115958,-;[AUTH_CTRL] no auth data for this pid = 2074\x0a, tgid
+06-26 23:13:27.088  3,143809,25296115959,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:27.090  3,143810,25296116911,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:27.090  3,143811,25296118935,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:27.125  3,143812,25296151751,-;[AUTH_CTRL] no auth data for this pid = 641\x0a, tgid
+06-26 23:13:27.125  3,143813,25296151752,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:27.140  7,143814,25296165951,-;ieee80211 phy0: get_station
+06-26 23:13:27.140   SUBSYSTEM=ieee80211
+06-26 23:13:27.140   DEVICE=+ieee80211:phy0
+06-26 23:13:27.253  3,143815,25296278105,-;[AUTH_CTRL] no auth data for this pid = 6527\x0a, tgid
+06-26 23:13:27.253  3,143816,25296278107,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:27.264  4,143817,25296291216,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.285  4,143818,25296291217,-;express_gpu device id 10, func id 11
+06-26 23:13:27.285  4,143819,25296309323,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.300  4,143820,25296310873,-;express_gpu device id 10, func id 11
+06-26 23:13:27.300  4,143821,25296324678,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.318  4,143822,25296326677,-;express_gpu device id 10, func id 11
+06-26 23:13:27.318  4,143823,25296343604,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.336  4,143824,25296345229,-;express_gpu device id 10, func id 11
+06-26 23:13:27.336  4,143825,25296361400,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.354  4,143826,25296362607,-;express_gpu device id 10, func id 11
+06-26 23:13:27.354  4,143827,25296377784,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.370  4,143828,25296379829,-;express_gpu device id 10, func id 11
+06-26 23:13:27.370  4,143829,25296394465,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.386  4,143830,25296395857,-;express_gpu device id 10, func id 11
+06-26 23:13:27.386  4,143831,25296410693,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.402  4,143832,25296411913,-;express_gpu device id 10, func id 11
+06-26 23:13:27.402  4,143833,25296428036,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.420  4,143834,25296429420,-;express_gpu device id 10, func id 11
+06-26 23:13:27.420  4,143835,25296445409,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.438  4,143836,25296447329,-;express_gpu device id 10, func id 11
+06-26 23:13:27.438  4,143837,25296463768,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.452  4,143838,25296464941,-;express_gpu device id 10, func id 11
+06-26 23:13:27.452  4,143839,25296477230,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.469  4,143840,25296478658,-;express_gpu device id 10, func id 11
+06-26 23:13:27.469  4,143841,25296494478,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.485  4,143842,25296495986,-;express_gpu device id 10, func id 11
+06-26 23:13:27.485  4,143843,25296511198,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.502  4,143844,25296512579,-;express_gpu device id 10, func id 11
+06-26 23:13:27.502  4,143845,25296528153,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.511  4,143846,25296529297,-;express_gpu device id 10, func id 11
+06-26 23:13:27.512  4,143847,25296534235,-;kauditd_printk_skb: 1671 callbacks suppressed
+06-26 23:13:27.512  5,143848,25296534236,-;audit: type=1400 audit(1782486807.505:1413678): avc:  denied  { read } for  pid=23435 comm="sh" name="u:object_r:musl_param:s0" dev="tmpfs" ino=57 scontext=u:r:sh:s0 tcontext=u:object_r:musl_param:s0 tclass=file permissive=0
+06-26 23:13:27.512  4,143849,25296539553,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:13:27.513  4,143850,25296540603,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:13:27.513  4,143851,25296540604,-;audit: audit_lost=18995 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:13:27.514  3,143852,25296540604,-;audit: backlog limit exceeded
+06-26 23:13:27.521  5,143853,25296545840,-;audit: type=1400 audit(1782486807.505:1413679): avc:  denied  { read } for  pid=23435 comm="sh" name="u:object_r:hitrace_param:s0" dev="tmpfs" ino=55 scontext=u:r:sh:s0 tcontext=u:object_r:hitrace_param:s0 tclass=file permissive=0
+06-26 23:13:27.521  4,143854,25296546937,-;audit: audit_lost=18996 audit_rate_limit=0 audit_backlog_limit=64
+06-26 23:13:27.521  3,143855,25296546938,-;audit: backlog limit exceeded
+06-26 23:13:27.521  4,143856,25296547752,-;audit: audit_backlog=65 > audit_backlog_limit=64
+06-26 23:13:27.521  5,143857,25296548917,-;audit: type=1400 audit(1782486807.505:1413680): avc:  denied  { read } for  pid=23435 comm="sh" name="libdfx_signalhandler.z.so" dev="vda" ino=5993 scontext=u:r:sh:s0 tcontext=u:object_r:system_lib_file:s0 tclass=lnk_file permissive=0
+06-26 23:13:27.542  4,143858,25296551263,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.551  4,143859,25296566779,-;express_gpu device id 10, func id 11
+06-26 23:13:27.551  4,143860,25296576336,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.562  4,143861,25296577879,-;express_gpu device id 10, func id 11
+06-26 23:13:27.562  4,143862,25296586533,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.577  4,143863,25296587864,-;express_gpu device id 10, func id 11
+06-26 23:13:27.577  4,143864,25296602057,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.593  4,143865,25296603532,-;express_gpu device id 10, func id 11
+06-26 23:13:27.593  4,143866,25296618676,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.615  4,143867,25296619905,-;express_gpu device id 10, func id 11
+06-26 23:13:27.615  4,143868,25296639751,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.628  4,143869,25296641170,-;express_gpu device id 10, func id 11
+06-26 23:13:27.628  4,143870,25296653607,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.644  4,143871,25296655007,-;express_gpu device id 10, func id 11
+06-26 23:13:27.644  4,143872,25296669054,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.660  4,143873,25296670630,-;express_gpu device id 10, func id 11
+06-26 23:13:27.660  4,143874,25296685733,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.676  4,143875,25296687130,-;express_gpu device id 10, func id 11
+06-26 23:13:27.676  4,143876,25296702187,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.695  4,143877,25296703424,-;express_gpu device id 10, func id 11
+06-26 23:13:27.695  4,143878,25296720321,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.711  4,143879,25296721575,-;express_gpu device id 10, func id 11
+06-26 23:13:27.711  4,143880,25296736452,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.727  4,143881,25296738120,-;express_gpu device id 10, func id 11
+06-26 23:13:27.727  4,143882,25296753193,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.745  4,143883,25296754432,-;express_gpu device id 10, func id 11
+06-26 23:13:27.745  4,143884,25296770128,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.760  4,143885,25296771574,-;express_gpu device id 10, func id 11
+06-26 23:13:27.760  4,143886,25296786159,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.779  4,143887,25296787633,-;express_gpu device id 10, func id 11
+06-26 23:13:27.779  4,143888,25296803849,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.793  4,143889,25296805075,-;express_gpu device id 10, func id 11
+06-26 23:13:27.793  4,143890,25296818871,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.811  4,143891,25296820389,-;express_gpu device id 10, func id 11
+06-26 23:13:27.811  4,143892,25296836658,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.829  4,143893,25296838053,-;express_gpu device id 10, func id 11
+06-26 23:13:27.829  4,143894,25296854187,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.844  4,143895,25296855871,-;express_gpu device id 10, func id 11
+06-26 23:13:27.845  4,143896,25296870316,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.861  4,143897,25296871611,-;express_gpu device id 10, func id 11
+06-26 23:13:27.861  4,143898,25296886038,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.878  4,143899,25296887934,-;express_gpu device id 10, func id 11
+06-26 23:13:27.879  4,143900,25296903838,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.893  4,143901,25296905340,-;express_gpu device id 10, func id 11
+06-26 23:13:27.893  4,143902,25296918971,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.911  4,143903,25296920471,-;express_gpu device id 10, func id 11
+06-26 23:13:27.911  4,143904,25296936679,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.928  4,143905,25296938294,-;express_gpu device id 10, func id 11
+06-26 23:13:27.929  4,143906,25296953981,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.937  4,143907,25296955585,-;express_gpu device id 10, func id 11
+06-26 23:13:27.937  4,143908,25296960520,-;express_hotplug open
+06-26 23:13:27.945  4,143909,25296962949,-;express_hotplug read
+06-26 23:13:27.945  4,143910,25296971060,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.963  4,143911,25296971964,-;express_gpu device id 10, func id 11
+06-26 23:13:27.963  4,143912,25296987100,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.977  4,143913,25296988717,-;express_gpu device id 10, func id 11
+06-26 23:13:27.977  4,143914,25297002423,-;express_gpu invoke_id a0000000b 
+06-26 23:13:27.994  4,143915,25297003742,-;express_gpu device id 10, func id 11
+06-26 23:13:27.995  4,143916,25297020030,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.011  4,143917,25297021481,-;express_gpu device id 10, func id 11
+06-26 23:13:28.011  4,143918,25297036246,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.030  4,143919,25297037538,-;express_gpu device id 10, func id 11
+06-26 23:13:28.030  4,143920,25297053788,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.046  4,143921,25297056142,-;express_gpu device id 10, func id 11
+06-26 23:13:28.046  4,143922,25297071570,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.062  4,143923,25297073066,-;express_gpu device id 10, func id 11
+06-26 23:13:28.062  4,143924,25297087616,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.080  4,143925,25297088916,-;express_gpu device id 10, func id 11
+06-26 23:13:28.080  4,143926,25297105028,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.094  4,143927,25297106186,-;express_gpu device id 10, func id 11
+06-26 23:13:28.094  4,143928,25297119680,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.112  4,143929,25297121031,-;express_gpu device id 10, func id 11
+06-26 23:13:28.113  4,143930,25297138189,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.127  4,143931,25297139513,-;express_gpu device id 10, func id 11
+06-26 23:13:28.127  4,143932,25297153079,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.143  4,143933,25297154541,-;express_gpu device id 10, func id 11
+06-26 23:13:28.143  7,143934,25297168733,-;ieee80211 phy0: get_station
+06-26 23:13:28.143   SUBSYSTEM=ieee80211
+06-26 23:13:28.143   DEVICE=+ieee80211:phy0
+06-26 23:13:28.143  4,143935,25297170569,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.158  4,143936,25297170570,-;express_gpu device id 10, func id 11
+06-26 23:13:28.158  3,143937,25297180897,-;[AUTH_CTRL] no auth data for this pid = 21892\x0a, tgid
+06-26 23:13:28.158  3,143938,25297182305,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.161  4,143939,25297187853,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.178  4,143940,25297187855,-;express_gpu device id 10, func id 11
+06-26 23:13:28.178  4,143941,25297204192,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.197  4,143942,25297205617,-;express_gpu device id 10, func id 11
+06-26 23:13:28.197  4,143943,25297222588,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.212  4,143944,25297224006,-;express_gpu device id 10, func id 11
+06-26 23:13:28.212  4,143945,25297238221,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.228  4,143946,25297239584,-;express_gpu device id 10, func id 11
+06-26 23:13:28.228  4,143947,25297253198,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.245  4,143948,25297254623,-;express_gpu device id 10, func id 11
+06-26 23:13:28.245  4,143949,25297271042,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.593  4,143950,25297272373,-;express_gpu device id 10, func id 11
+06-26 23:13:28.593  6,143951,25297606617,-;sharefs: mounted on top of /mnt/sandbox/100/com.ohos.sceneboard/mnt/storage/Users type tmpfs
+06-26 23:13:28.593  6,143952,25297611115,-;sharefs: mounted on top of /mnt/sandbox/100/com.ohos.sceneboard/mnt/storage/external type tmpfs
+06-26 23:13:28.593  6,143953,25297613840,-;sharefs: mounted on top of /mnt/sandbox/100/com.ohos.sceneboard/mnt/storage/userExternal type tmpfs
+06-26 23:13:28.593  6,143954,25297616471,-;sharefs: mounted on top of /mnt/sandbox/100/com.ohos.sceneboard/mnt/storage/hmdfs type tmpfs
+06-26 23:13:28.593  6,143955,25297619993,-;sharefs: mounted on top of /mnt/sandbox/100/com.ohos.sceneboard/mnt/storage/ANCO_APP_DATA type tmpfs
+06-26 23:13:28.607  6,143956,25297632089,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:13:28.607  3,143957,25297634623,-;[AUTH_CTRL] no auth data for this pid = 793\x0a, tgid
+06-26 23:13:28.607  3,143958,25297634624,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.625  3,143959,25297651732,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.625  3,143960,25297651733,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.632  3,143961,25297658493,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.632  3,143962,25297658495,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.643  3,143963,25297668621,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.643  3,143964,25297668623,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.646  4,143965,25297673546,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.662  4,143966,25297673564,-;express_gpu device id 10, func id 11
+06-26 23:13:28.662  4,143967,25297686919,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.679  4,143968,25297688397,-;express_gpu device id 10, func id 11
+06-26 23:13:28.679  3,143969,25297700435,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.679  3,143970,25297702054,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.681  4,143971,25297707381,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.700  4,143972,25297707382,-;express_gpu device id 10, func id 11
+06-26 23:13:28.700  4,143973,25297724592,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.706  4,143974,25297726153,-;express_gpu device id 10, func id 11
+06-26 23:13:28.706  3,143975,25297730157,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.706  3,143976,25297731819,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.709  3,143977,25297735871,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.709  3,143978,25297735871,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.713  3,143979,25297739434,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.713  3,143980,25297739435,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.719  4,143981,25297745219,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.728  4,143982,25297745221,-;express_gpu device id 10, func id 11
+06-26 23:13:28.728  3,143983,25297753241,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.728  3,143984,25297754574,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.737  3,143985,25297758412,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.737  3,143986,25297758413,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.737  4,143987,25297761322,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.737  4,143988,25297762365,-;express_gpu device id 10, func id 11
+06-26 23:13:28.737  3,143989,25297763471,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.737  3,143990,25297764902,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.751  4,143991,25297778288,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.769  4,143992,25297778289,-;express_gpu device id 10, func id 11
+06-26 23:13:28.769  4,143993,25297793720,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.787  4,143994,25297795040,-;express_gpu device id 10, func id 11
+06-26 23:13:28.787  4,143995,25297811413,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.800  4,143996,25297812716,-;express_gpu device id 10, func id 11
+06-26 23:13:28.800  3,143997,25297823700,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.800  3,143998,25297824018,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.800  3,143999,25297826566,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.800  4,144000,25297827639,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.802  4,144001,25297827641,-;express_gpu device id 10, func id 11
+06-26 23:13:28.802  3,144002,25297829082,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.817  4,144003,25297844094,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.828  4,144004,25297844097,-;express_gpu device id 10, func id 11
+06-26 23:13:28.828  3,144005,25297852073,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.828  3,144006,25297853891,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.832  3,144007,25297857827,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.832  3,144008,25297857828,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.835  4,144009,25297860682,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.835  3,144010,25297860986,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.835  4,144011,25297862518,-;express_gpu device id 10, func id 11
+06-26 23:13:28.835  3,144012,25297863618,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.842  3,144013,25297868915,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.843  3,144014,25297868916,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.846  3,144015,25297873051,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.846  3,144016,25297873052,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.853  3,144017,25297876528,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.853  3,144018,25297876529,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.853  4,144019,25297877910,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.870  4,144020,25297880057,-;express_gpu device id 10, func id 11
+06-26 23:13:28.870  4,144021,25297895373,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.884  4,144022,25297897008,-;express_gpu device id 10, func id 11
+06-26 23:13:28.884  3,144023,25297908699,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.884  3,144024,25297910335,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.888  3,144025,25297914750,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.888  3,144026,25297914751,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.892  3,144027,25297918583,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.892  3,144028,25297918584,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.897  4,144029,25297919303,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.897  3,144030,25297920626,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.897  4,144031,25297921990,-;express_gpu device id 10, func id 11
+06-26 23:13:28.897  3,144032,25297923002,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.903  3,144033,25297928045,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.904  3,144034,25297928046,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.904  3,144035,25297931788,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.904  3,144036,25297931789,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.908  4,144037,25297935740,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.919  4,144038,25297935741,-;express_gpu device id 10, func id 11
+06-26 23:13:28.919  4,144039,25297944323,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.935  4,144040,25297945698,-;express_gpu device id 10, func id 11
+06-26 23:13:28.935  4,144041,25297960643,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.940  4,144042,25297961732,-;express_gpu device id 10, func id 11
+06-26 23:13:28.940  4,144043,25297965152,-;express_hotplug open
+06-26 23:13:28.946  4,144044,25297966538,-;express_hotplug read
+06-26 23:13:28.946  3,144045,25297971311,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.946  3,144046,25297972473,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.950  3,144047,25297976449,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.950  3,144048,25297976450,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.952  4,144049,25297977800,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.952  3,144050,25297978524,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.952  4,144051,25297979779,-;express_gpu device id 10, func id 11
+06-26 23:13:28.952  3,144052,25297980865,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.958  3,144053,25297980933,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.958  3,144054,25297985722,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.963  3,144055,25297989600,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.963  3,144056,25297989601,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.968  3,144057,25297993597,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.968  3,144058,25297993598,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.975  4,144059,25297994543,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.975  4,144060,25297997936,-;express_gpu device id 10, func id 11
+06-26 23:13:28.975  3,144061,25298000202,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.975  6,144062,25298001731,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:13:28.980  3,144063,25298006356,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.984  3,144064,25298008094,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.984  3,144065,25298008094,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.984  4,144066,25298010775,-;express_gpu invoke_id a0000000b 
+06-26 23:13:28.984  4,144067,25298011957,-;express_gpu device id 10, func id 11
+06-26 23:13:28.989  3,144068,25298012125,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:28.989  3,144069,25298014712,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:28.997  6,144070,25298021301,-;[HYPERHOLD]hyperhold memory overhead = 0.
+06-26 23:13:29.002  4,144071,25298028627,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.023  4,144072,25298028628,-;express_gpu device id 10, func id 11
+06-26 23:13:29.023  4,144073,25298047802,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.036  4,144074,25298049316,-;express_gpu device id 10, func id 11
+06-26 23:13:29.036  4,144075,25298061923,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.053  4,144076,25298063362,-;express_gpu device id 10, func id 11
+06-26 23:13:29.053  4,144077,25298078815,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.067  4,144078,25298080073,-;express_gpu device id 10, func id 11
+06-26 23:13:29.067  3,144079,25298091698,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.067  3,144080,25298093016,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.072  4,144081,25298095143,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.072  3,144082,25298096037,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.072  4,144083,25298097370,-;express_gpu device id 10, func id 11
+06-26 23:13:29.072  3,144084,25298098330,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.078  3,144085,25298103924,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.078  3,144086,25298103925,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.084  3,144087,25298107973,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.084  3,144088,25298107974,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.084  4,144089,25298111798,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.089  4,144090,25298111947,-;express_gpu device id 10, func id 11
+06-26 23:13:29.089  3,144091,25298112221,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.089  3,144092,25298114576,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.094  3,144093,25298119510,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.094  3,144094,25298119515,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.101  4,144095,25298127910,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.121  4,144096,25298127911,-;express_gpu device id 10, func id 11
+06-26 23:13:29.121  4,144097,25298145950,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.135  4,144098,25298147597,-;express_gpu device id 10, func id 11
+06-26 23:13:29.135  4,144099,25298161217,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.149  4,144100,25298162478,-;express_gpu device id 10, func id 11
+06-26 23:13:29.150  7,144101,25298172815,-;ieee80211 phy0: get_station
+06-26 23:13:29.150   SUBSYSTEM=ieee80211
+06-26 23:13:29.150   DEVICE=+ieee80211:phy0
+06-26 23:13:29.150  4,144102,25298176973,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.169  4,144103,25298176974,-;express_gpu device id 10, func id 11
+06-26 23:13:29.169  3,144104,25298194535,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.169  3,144105,25298195656,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.172  4,144106,25298199255,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.172  3,144107,25298199256,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.172  3,144108,25298199291,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.179  4,144109,25298200548,-;express_gpu device id 10, func id 11
+06-26 23:13:29.179  3,144110,25298204423,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.179  3,144111,25298205610,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.182  3,144112,25298209473,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.182  3,144113,25298209474,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.187  4,144114,25298210947,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.187  4,144115,25298213121,-;express_gpu device id 10, func id 11
+06-26 23:13:29.191  3,144116,25298213437,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.191  3,144117,25298215833,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.196  3,144118,25298221012,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.196  3,144119,25298221013,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.203  3,144120,25298228334,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.204  3,144121,25298228336,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.204  4,144122,25298228984,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.207  4,144123,25298231933,-;express_gpu device id 10, func id 11
+06-26 23:13:29.210  3,144124,25298232626,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.210  3,144125,25298235678,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.214  3,144126,25298240459,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.214  3,144127,25298240459,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.218  3,144128,25298244239,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.218  3,144129,25298244240,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.222  4,144130,25298245551,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.222  4,144131,25298247704,-;express_gpu device id 10, func id 11
+06-26 23:13:29.222  3,144132,25298248613,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.222  3,144133,25298249997,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.227  3,144134,25298253426,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.227  3,144135,25298253427,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.233  4,144136,25298260657,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.252  4,144137,25298260659,-;express_gpu device id 10, func id 11
+06-26 23:13:29.252  3,144138,25298276985,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.252  3,144139,25298278542,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.256  3,144140,25298282089,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.256  3,144141,25298282089,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.259  3,144142,25298285471,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.259  3,144143,25298285471,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.263  4,144144,25298285493,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.264  3,144145,25298287771,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.264  4,144146,25298288884,-;express_gpu device id 10, func id 11
+06-26 23:13:29.264  3,144147,25298289808,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.268  3,144148,25298294641,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.268  3,144149,25298294642,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.275  3,144150,25298300785,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.276  3,144151,25298300786,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.279  4,144152,25298306241,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.285  4,144153,25298306242,-;express_gpu device id 10, func id 11
+06-26 23:13:29.285  3,144154,25298308924,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.285  3,144155,25298310478,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.288  3,144156,25298314570,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.288  3,144157,25298314571,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.293  3,144158,25298318247,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.293  3,144159,25298318269,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.295  3,144160,25298321653,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.295  3,144161,25298321654,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.298  3,144162,25298324890,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.298  3,144163,25298324890,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.302  3,144164,25298328006,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.302  3,144165,25298328007,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.318  3,144166,25298342287,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.318  3,144167,25298342288,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.329  4,144168,25298356148,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.329  4,144169,25298356150,-;express_gpu device id 10, func id 11
+06-26 23:13:29.333  3,144170,25298356913,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:29.333  3,144171,25298359124,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.363  4,144172,25298389650,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.382  4,144173,25298389652,-;express_gpu device id 10, func id 11
+06-26 23:13:29.382  4,144174,25298405738,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.397  4,144175,25298408286,-;express_gpu device id 10, func id 11
+06-26 23:13:29.397  4,144176,25298423121,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.414  4,144177,25298424315,-;express_gpu device id 10, func id 11
+06-26 23:13:29.414  4,144178,25298440134,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.430  4,144179,25298441543,-;express_gpu device id 10, func id 11
+06-26 23:13:29.430  4,144180,25298455357,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.448  4,144181,25298456862,-;express_gpu device id 10, func id 11
+06-26 23:13:29.448  4,144182,25298473260,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.462  4,144183,25298474885,-;express_gpu device id 10, func id 11
+06-26 23:13:29.462  4,144184,25298488222,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.480  4,144185,25298489297,-;express_gpu device id 10, func id 11
+06-26 23:13:29.480  4,144186,25298505463,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.497  4,144187,25298506824,-;express_gpu device id 10, func id 11
+06-26 23:13:29.497  4,144188,25298522469,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.513  4,144189,25298523778,-;express_gpu device id 10, func id 11
+06-26 23:13:29.514  4,144190,25298539407,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.556  4,144191,25298540514,-;express_gpu device id 10, func id 11
+06-26 23:13:29.557  4,144192,25298581520,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.573  4,144193,25298582936,-;express_gpu device id 10, func id 11
+06-26 23:13:29.574  4,144194,25298598659,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.589  4,144195,25298599987,-;express_gpu device id 10, func id 11
+06-26 23:13:29.589  4,144196,25298615170,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.607  4,144197,25298616332,-;express_gpu device id 10, func id 11
+06-26 23:13:29.609  3,144198,25298631234,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:13:29.609  4,144199,25298631463,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.610  3,144200,25298632475,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.610  3,144201,25298632995,-;[AUTH_CTRL] no auth data for this pid = 189\x0a, tgid
+06-26 23:13:29.612  4,144202,25298634509,-;express_gpu device id 10, func id 11
+06-26 23:13:29.612  3,144203,25298638953,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.620  4,144204,25298646798,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.639  4,144205,25298646800,-;express_gpu device id 10, func id 11
+06-26 23:13:29.639  4,144206,25298664806,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.656  4,144207,25298665929,-;express_gpu device id 10, func id 11
+06-26 23:13:29.656  4,144208,25298680830,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.672  4,144209,25298682276,-;express_gpu device id 10, func id 11
+06-26 23:13:29.672  4,144210,25298698360,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.688  4,144211,25298699662,-;express_gpu device id 10, func id 11
+06-26 23:13:29.688  4,144212,25298713734,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.705  4,144213,25298714989,-;express_gpu device id 10, func id 11
+06-26 23:13:29.705  4,144214,25298730305,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.722  4,144215,25298731731,-;express_gpu device id 10, func id 11
+06-26 23:13:29.722  4,144216,25298747569,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.738  4,144217,25298749001,-;express_gpu device id 10, func id 11
+06-26 23:13:29.738  4,144218,25298764296,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.755  4,144219,25298765526,-;express_gpu device id 10, func id 11
+06-26 23:13:29.755  4,144220,25298780992,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.765  4,144221,25298782164,-;express_gpu device id 10, func id 11
+06-26 23:13:29.766  3,144222,25298790788,-;[AUTH_CTRL] no auth data for this pid = 267\x0a, tgid
+06-26 23:13:29.766  3,144223,25298791930,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:29.771  4,144224,25298797742,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.788  4,144225,25298797743,-;express_gpu device id 10, func id 11
+06-26 23:13:29.788  4,144226,25298814095,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.806  4,144227,25298815274,-;express_gpu device id 10, func id 11
+06-26 23:13:29.809  4,144228,25298832213,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.823  4,144229,25298833465,-;express_gpu device id 10, func id 11
+06-26 23:13:29.824  4,144230,25298848842,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.839  4,144231,25298849911,-;express_gpu device id 10, func id 11
+06-26 23:13:29.839  4,144232,25298865360,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.855  4,144233,25298866571,-;express_gpu device id 10, func id 11
+06-26 23:13:29.855  4,144234,25298881258,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.873  4,144235,25298882321,-;express_gpu device id 10, func id 11
+06-26 23:13:29.873  4,144236,25298898046,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.888  4,144237,25298899522,-;express_gpu device id 10, func id 11
+06-26 23:13:29.888  4,144238,25298913687,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.907  4,144239,25298914966,-;express_gpu device id 10, func id 11
+06-26 23:13:29.907  4,144240,25298932612,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.923  4,144241,25298934057,-;express_gpu device id 10, func id 11
+06-26 23:13:29.923  4,144242,25298948724,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.939  4,144243,25298949920,-;express_gpu device id 10, func id 11
+06-26 23:13:29.939  4,144244,25298964802,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.943  4,144245,25298965983,-;express_gpu device id 10, func id 11
+06-26 23:13:29.943  4,144246,25298968862,-;express_hotplug open
+06-26 23:13:29.956  4,144247,25298970018,-;express_hotplug read
+06-26 23:13:29.956  4,144248,25298981893,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.973  4,144249,25298982818,-;express_gpu device id 10, func id 11
+06-26 23:13:29.973  4,144250,25298998089,-;express_gpu invoke_id a0000000b 
+06-26 23:13:29.990  4,144251,25298999353,-;express_gpu device id 10, func id 11
+06-26 23:13:29.990  4,144252,25299016329,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.005  4,144253,25299017394,-;express_gpu device id 10, func id 11
+06-26 23:13:30.005  4,144254,25299030955,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.150  4,144255,25299032367,-;express_gpu device id 10, func id 11
+06-26 23:13:30.150  7,144256,25299176467,-;ieee80211 phy0: get_station
+06-26 23:13:30.150   SUBSYSTEM=ieee80211
+06-26 23:13:30.150   DEVICE=+ieee80211:phy0
+06-26 23:13:30.262  3,144257,25299286561,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:13:30.268  3,144258,25299291111,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:13:30.268  3,144259,25299291283,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:30.268  3,144260,25299293561,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:30.268  3,144261,25299293588,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:13:30.277  3,144262,25299296953,-;[AUTH_CTRL] no auth data for this pid = 397\x0a, tgid
+06-26 23:13:30.277  3,144263,25299297224,-;access_token_id: access_tokenid_ioctl: access tokenid magic fail, TYPE=84
+06-26 23:13:30.277  3,144264,25299299367,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:30.280  3,144265,25299306175,-;[AUTH_CTRL] no auth data for this pid = 397\x0a, tgid
+06-26 23:13:30.280  3,144266,25299306176,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:30.707  3,144267,25299733197,-;[AUTH_CTRL] no auth data for this pid = 23297\x0a, tgid
+06-26 23:13:30.707  3,144268,25299733215,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:30.851  4,144269,25299877942,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.866  4,144270,25299877943,-;express_gpu device id 10, func id 11
+06-26 23:13:30.866  4,144271,25299890981,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.886  4,144272,25299892193,-;express_gpu device id 10, func id 11
+06-26 23:13:30.886  4,144273,25299909700,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.908  4,144274,25299912417,-;express_gpu device id 10, func id 11
+06-26 23:13:30.908  4,144275,25299932007,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.940  4,144276,25299933605,-;express_gpu device id 10, func id 11
+06-26 23:13:30.941  4,144277,25299960796,-;express_gpu invoke_id a0000000b 
+06-26 23:13:30.950  4,144278,25299964364,-;express_gpu device id 10, func id 11
+06-26 23:13:30.950  4,144279,25299972279,-;express_hotplug open
+06-26 23:13:30.965  4,144280,25299977023,-;express_hotplug read
+06-26 23:13:30.965  4,144281,25299986499,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.017  4,144282,25299988780,-;express_gpu device id 10, func id 11
+06-26 23:13:31.017  3,144283,25300040964,-;[AUTH_CTRL] no auth data for this pid = 792\x0a, tgid
+06-26 23:13:31.017  3,144284,25300042790,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:31.021  4,144285,25300047978,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.039  4,144286,25300047979,-;express_gpu device id 10, func id 11
+06-26 23:13:31.039  4,144287,25300064413,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.081  4,144288,25300065863,-;express_gpu device id 10, func id 11
+06-26 23:13:31.081  4,144289,25300106719,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.125  4,144290,25300107967,-;express_gpu device id 10, func id 11
+06-26 23:13:31.125  4,144291,25300151079,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.139  4,144292,25300152942,-;express_gpu device id 10, func id 11
+06-26 23:13:31.139  4,144293,25300164459,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.153  4,144294,25300165724,-;express_gpu device id 10, func id 11
+06-26 23:13:31.153  4,144295,25300178864,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.153  7,144296,25300179256,-;ieee80211 phy0: get_station
+06-26 23:13:31.153   SUBSYSTEM=ieee80211
+06-26 23:13:31.153   DEVICE=+ieee80211:phy0
+06-26 23:13:31.169  4,144297,25300179964,-;express_gpu device id 10, func id 11
+06-26 23:13:31.170  4,144298,25300194370,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.184  4,144299,25300195939,-;express_gpu device id 10, func id 11
+06-26 23:13:31.184  4,144300,25300210095,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.200  4,144301,25300211570,-;express_gpu device id 10, func id 11
+06-26 23:13:31.200  4,144302,25300226465,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.218  4,144303,25300227642,-;express_gpu device id 10, func id 11
+06-26 23:13:31.218  4,144304,25300243603,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.234  4,144305,25300244794,-;express_gpu device id 10, func id 11
+06-26 23:13:31.234  4,144306,25300259879,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.253  4,144307,25300261222,-;express_gpu device id 10, func id 11
+06-26 23:13:31.253  4,144308,25300277714,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.268  4,144309,25300279405,-;express_gpu device id 10, func id 11
+06-26 23:13:31.268  4,144310,25300293771,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.287  4,144311,25300295028,-;express_gpu device id 10, func id 11
+06-26 23:13:31.287  4,144312,25300311664,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.305  4,144313,25300313915,-;express_gpu device id 10, func id 11
+06-26 23:13:31.305  4,144314,25300329508,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.321  4,144315,25300331664,-;express_gpu device id 10, func id 11
+06-26 23:13:31.321  4,144316,25300345609,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.337  4,144317,25300347233,-;express_gpu device id 10, func id 11
+06-26 23:13:31.337  4,144318,25300361800,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.353  4,144319,25300363991,-;express_gpu device id 10, func id 11
+06-26 23:13:31.353  4,144320,25300378545,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.370  4,144321,25300379832,-;express_gpu device id 10, func id 11
+06-26 23:13:31.370  4,144322,25300394402,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.387  4,144323,25300395928,-;express_gpu device id 10, func id 11
+06-26 23:13:31.387  4,144324,25300412206,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.407  4,144325,25300414002,-;express_gpu device id 10, func id 11
+06-26 23:13:31.407  4,144326,25300431956,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.420  4,144327,25300433409,-;express_gpu device id 10, func id 11
+06-26 23:13:31.421  4,144328,25300445014,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.437  4,144329,25300446486,-;express_gpu device id 10, func id 11
+06-26 23:13:31.437  4,144330,25300460928,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.456  4,144331,25300462746,-;express_gpu device id 10, func id 11
+06-26 23:13:31.456  4,144332,25300481268,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.472  4,144333,25300482824,-;express_gpu device id 10, func id 11
+06-26 23:13:31.472  4,144334,25300497534,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.488  4,144335,25300498960,-;express_gpu device id 10, func id 11
+06-26 23:13:31.488  4,144336,25300513849,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.505  4,144337,25300515132,-;express_gpu device id 10, func id 11
+06-26 23:13:31.505  4,144338,25300530481,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.523  4,144339,25300531946,-;express_gpu device id 10, func id 11
+06-26 23:13:31.523  4,144340,25300547627,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.539  4,144341,25300549529,-;express_gpu device id 10, func id 11
+06-26 23:13:31.539  4,144342,25300562713,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.554  4,144343,25300565478,-;express_gpu device id 10, func id 11
+06-26 23:13:31.554  4,144344,25300578619,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.571  4,144345,25300580537,-;express_gpu device id 10, func id 11
+06-26 23:13:31.572  4,144346,25300595710,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.586  4,144347,25300597625,-;express_gpu device id 10, func id 11
+06-26 23:13:31.586  4,144348,25300610944,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.605  4,144349,25300612313,-;express_gpu device id 10, func id 11
+06-26 23:13:31.605  4,144350,25300630245,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.620  4,144351,25300632234,-;express_gpu device id 10, func id 11
+06-26 23:13:31.620  4,144352,25300645128,-;express_gpu invoke_id a0000000b 
+06-26 23:13:31.636  4,144353,25300647213,-;express_gpu device id 10, func id 11
+06-26 23:13:31.636  4,144354,25300660952,-;express_gpu invoke_id a0000000b 
+04,25294148285,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.125  3,143605,25294152009,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.125  3,143606,25294152010,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.129  3,143607,25294155309,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.129  3,143608,25294155310,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.131  3,143609,25294159540,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.131  3,143610,25294159541,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.153  3,143611,25294178729,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.153  3,143612,25294178731,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.157  3,143613,25294183592,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.157  3,143614,25294183593,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.161  3,143615,25294187268,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.161  3,143616,25294187269,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.165  3,143617,25294191476,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.165  3,143618,25294191477,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.169  3,143619,25294195273,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.169  3,143620,25294195274,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.173  3,143621,25294199348,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.173  3,143622,25294199349,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.176  3,143623,25294202722,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.176  3,143624,25294203141,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.182  3,143625,25294206931,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.182  3,143626,25294206932,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.186  3,143627,25294212429,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.186  3,143628,25294212430,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.206  3,143629,25294232634,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.206  3,143630,25294232635,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.209  3,143631,25294236187,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.209  3,143632,25294236188,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.213  3,143633,25294239372,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.213  3,143634,25294239372,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.216  3,143635,25294242988,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.216  3,143636,25294242989,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.220  3,143637,25294246308,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.220  3,143638,25294246309,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.223  3,143639,25294249702,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.223  3,143640,25294249719,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.231  3,143641,25294255996,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.231  3,143642,25294255997,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.234  3,143643,25294259393,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.234  3,143644,25294259394,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.238  3,143645,25294263090,-;[AUTH_CTRL] no auth data for this pid = 3054\x0a, tgid
+06-26 23:13:25.238  3,143646,25294263091,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.251  3,143647,25294277353,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.251  3,143648,25294277355,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.254  3,143649,25294280623,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.254  3,143650,25294280623,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.257  3,143651,25294283861,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.257  3,143652,25294283862,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.262  3,143653,25294287141,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.262  3,143654,25294287142,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.264  3,143655,25294290297,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.264  3,143656,25294290297,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.266  3,143657,25294293544,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.266  3,143658,25294293545,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.300  3,143659,25294326985,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.301  3,143660,25294326986,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.304  3,143661,25294330385,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.304  3,143662,25294330386,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.307  3,143663,25294333401,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.307  3,143664,25294333401,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.310  3,143665,25294336969,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.310  3,143666,25294336970,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.315  3,143667,25294340299,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.315  3,143668,25294340299,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.315  3,143669,25294343523,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.315  3,143670,25294343523,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.323  3,143671,25294348206,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.323  3,143672,25294348207,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.323  3,143673,25294351433,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.323  3,143674,25294351433,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.327  3,143675,25294354733,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.327  3,143676,25294354734,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.332  3,143677,25294358242,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.332  3,143678,25294358243,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.336  3,143679,25294361502,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.336  3,143680,25294361502,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.336  3,143681,25294364515,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.336  3,143682,25294364515,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.342  3,143683,25294368387,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.342  3,143684,25294368388,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.345  3,143685,25294371544,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.345  3,143686,25294371545,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.348  3,143687,25294374872,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.348  3,143688,25294374873,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.352  3,143689,25294378351,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.352  3,143690,25294378351,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.355  3,143691,25294381397,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.355  3,143692,25294381398,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.358  3,143693,25294384749,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.358  3,143694,25294384749,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.446  3,143695,25294471635,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.446  3,143696,25294471636,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.449  3,143697,25294475792,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.449  3,143698,25294475792,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.453  3,143699,25294479137,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.453  3,143700,25294479138,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.456  3,143701,25294483330,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.456  3,143702,25294483331,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.462  3,143703,25294487648,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.462  3,143704,25294487649,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.465  3,143705,25294491888,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.465  3,143706,25294491903,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.478  3,143707,25294504428,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.478  3,143708,25294504430,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.481  3,143709,25294507903,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.481  3,143710,25294507904,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.485  3,143711,25294511120,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.485  3,143712,25294511121,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.487  3,143713,25294514401,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.487  3,143714,25294514402,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.491  3,143715,25294517799,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.491  3,143716,25294517800,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.495  3,143717,25294521111,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.495  3,143718,25294521111,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.507  3,143719,25294533152,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.507  3,143720,25294533154,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.510  3,143721,25294536405,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.510  3,143722,25294536405,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.513  3,143723,25294539511,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.513  3,143724,25294539511,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.521  3,143725,25294547131,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.521  3,143726,25294547132,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.524  3,143727,25294550475,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.524  3,143728,25294550476,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.527  3,143729,25294553724,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.527  3,143730,25294553724,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.549  3,143731,25294575143,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.549  3,143732,25294575145,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.551  3,143733,25294578888,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.551  3,143734,25294578957,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.556  3,143735,25294582395,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.556  3,143736,25294582396,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.559  3,143737,25294585870,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.559  3,143738,25294585871,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.563  3,143739,25294589212,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.563  3,143740,25294589213,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.569  3,143741,25294592956,-;[AUTH_CTRL] no auth data for this pid = 23245\x0a, tgid
+06-26 23:13:25.569  3,143742,25294592957,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.878  3,143743,25294904258,-;[AUTH_CTRL] no auth data for this pid = 20668\x0a, tgid
+06-26 23:13:25.878  3,143744,25294904259,-;[QOS_CTRL] do_qos_ctrl_ioctl: pid not authorized
+06-26 23:13:25.924  4,143745,25294951569,-;express_hotplug open
+06-26 23:13:25.937  4,143746,25294951570,-;express_hotplug read
+06-26 23:13:25.937  4,143747,25294963139,-;express_gpu invoke_id a0000000b 
+06-26 23:13:25.954  4,143748,25294964072,-;express_gpu device id 10, func id 11
+06-26 23:13:25.954  4,143749,25294980157,-;express_gpu invoke_id a0000000b 
+06-26 23:13:25.977  4,143750,25294981220,-;express_gpu device id 10, func id 11
+06-26 23:13:25.977  4,143751,25295001110,-;express_gpu invoke_id a0000000b 
+06-26 23:13:25.995  4,143752,25295002980,-;express_gpu device id 10, func id 11
+06-26 23:13:25.995  4,143753,25295020072,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.015  4,143754,25295021185,-;express_gpu device id 10, func id 11
+06-26 23:13:26.016  4,143755,25295039083,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.031  4,143756,25295041605,-;express_gpu device id 10, func id 11
+06-26 23:13:26.031  4,143757,25295057346,-;express_gpu invoke_id a0000000b 
+06-26 23:13:26.046  4,143758,25295058494,-;express_gpu device id 10, func id 11
+06-26 23:13:26.046  4,143759,25295072253,-;express_gpu invoke_id a0000000b 
+a0000000b 
+d
+x0a, tgid
+d
+3\x0a, tgid
+id
+sive=0
+n
+åÆ  

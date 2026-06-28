@@ -1,0 +1,9 @@
+{
+  "command": "run -l PerfLoad_UIAnalyzer -sn 127.0.0.1:5555 -tcpath E:\\A\\homework\\ArkAnalyzer-HapRay\\dist\\tools\\perf-testing\\_internal\\hapray\\testcases\\manual -rp E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230319\\PerfLoad_UIAnalyzer",
+  "session_id": "PerfLoad_UIAnalyzer",
+  "report_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230319\\PerfLoad_UIAnalyzer",
+  "unsuccessful_params": {},
+  "data_reports": {
+    "PerfLoad_UIAnalyzer": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230319\\PerfLoad_UIAnalyzer\\result\\PerfLoad_UIAnalyzer.xml"
+  }
+}

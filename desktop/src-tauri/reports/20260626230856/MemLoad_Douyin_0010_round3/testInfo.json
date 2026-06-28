@@ -1,0 +1,15 @@
+{
+    "app_id": "com.ss.hm.ugc.aweme",
+    "app_name": "抖音",
+    "app_version": "Unknown",
+    "scene": "MemLoad_Douyin_0010",
+    "device": {
+        "sn": "127.0.0.1:5555",
+        "model": "emulator",
+        "type": "phone",
+        "platform": "HarmonyOS NEXT",
+        "version": "emulator 6.0.0.130(SP7DEVC00E130R4P11)",
+        "others": {}
+    },
+    "timestamp": 1782487465588
+}

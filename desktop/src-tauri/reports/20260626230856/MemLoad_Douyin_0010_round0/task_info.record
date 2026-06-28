@@ -1,0 +1,13 @@
+{
+  "command": "run -l MemLoad_Douyin_0010 -sn 127.0.0.1:5555 -tcpath E:\\A\\homework\\ArkAnalyzer-HapRay\\dist\\tools\\perf-testing\\_internal\\hapray\\testcases\\com.ss.hm.ugc.aweme -rp E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230856\\MemLoad_Douyin_0010_round0",
+  "session_id": "MemLoad_Douyin_0010_round0",
+  "report_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230856\\MemLoad_Douyin_0010_round0",
+  "unsuccessful_params": {
+    "MemLoad_Douyin_0010": [
+      "MemLoad_Douyin_0010#MemLoad_Douyin_0010"
+    ]
+  },
+  "data_reports": {
+    "MemLoad_Douyin_0010": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230856\\MemLoad_Douyin_0010_round0\\result\\MemLoad_Douyin_0010.xml"
+  }
+}

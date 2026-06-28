@@ -1,0 +1,95 @@
+[
+    {
+        "step_id": "PerfLoad_UIAnalyzer_step1",
+        "report_html_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626230319\\PerfLoad_UIAnalyzer\\report\\hapray_report.html",
+        "empty_frame": {
+            "count": 0,
+            "percentage": "0.00%"
+        },
+        "tech_stack": {
+            "ArkUI": 0,
+            "Web": 0,
+            "RN": 0,
+            "Flutter": 0,
+            "KMP": 0,
+            "APP_Processes": 0
+        },
+        "log": {
+            "no_dmp": 0,
+            "big_image_with_target_size": 0,
+            "big_image_without_target_size": 0,
+            "image_same_size": 0,
+            "_detail": {
+                "no_dmp": {
+                    "matched": []
+                },
+                "big_image_with_target_size": {
+                    "matched": []
+                },
+                "big_image_without_target_size": {
+                    "matched": []
+                },
+                "image_same_size": {
+                    "matched": []
+                },
+                "其他": []
+            }
+        },
+        "component_reuse": null,
+        "fault_tree": {
+            "arkui": {
+                "animator": 0,
+                "HandleOnAreaChangeEvent": 0,
+                "HandleVisibleAreaChangeEvent": 0,
+                "GetDefaultDisplay": 0,
+                "MarshRSTransactionData": 0
+            },
+            "RS": {
+                "ProcessedNodes": {
+                    "ts": 0.0,
+                    "count": 0
+                },
+                "DisplayNodeSkipTimes": 0,
+                "UnMarshRSTransactionData": 0,
+                "AnimateSize": {
+                    "nodeSizeSum": 0,
+                    "totalAnimationSizeSum": 0
+                }
+            },
+            "av_codec": {
+                "soft_decoder": false,
+                "BroadcastControlInstructions": 0,
+                "VideoDecodingInputFrameCount": 0,
+                "VideoDecodingConsumptionFrame": 0
+            },
+            "Audio": {
+                "AudioWriteCB": 0,
+                "AudioReadCB": 0,
+                "AudioPlayCb": 0,
+                "AudioRecCb": 0
+            }
+        },
+        "redundant_thread": null,
+        "image_oversize": {
+            "total_images": 36,
+            "exceed_count": 0,
+            "total_excess_memory_mb": 0.0
+        },
+        "component_tree": {
+            "total_nodes": 364,
+            "on_tree_nodes": 258,
+            "off_tree_nodes": 106,
+            "off_tree_ratio": 0.29120879120879123
+        },
+        "key_functions": {
+            "HandleOnAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            },
+            "VisibleAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            }
+        }
+    }
+]

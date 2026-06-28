@@ -1,0 +1,556 @@
+06-26 23:15:56.419   267   467 I C02801/UDSServer: [][OnEpollEvent:317] EPOLLERR or EPOLLHUP fd:46, ev.events:0x10
+06-26 23:15:56.419   267   467 W C02801/MMIService: [][OnDisconnected:728] Enter, session desc:fd = 46, programName = arkanalyzer.hapray.agent, moduleType = 0, opened, uid = 20020059, pid = 26743, tokenType = -1
+06-26 23:15:56.419   267   467 W C02801/MMIService: , fd:46
+06-26 23:15:56.419   267   467 I C02800/MMIService: [][RemoveInputEventFilter:665] enter
+06-26 23:15:56.420   133  1029 I C057c2/IPCObjectProxy: hd:486 ct:1
+06-26 23:15:56.420   133  1029 I C01800/SAMGR: rm SAListener 26743,133
+06-26 23:15:56.420   792  3033 I C057c2/IPCObjectProxy: hd:160 ct:1
+06-26 23:15:56.421   792  6302 I C057c2/IPCObjectProxy: hd:132 ct:1
+06-26 23:15:56.422   792  1484 I C057c2/IPCObjectProxy: hd:133 ct:1
+06-26 23:15:56.423   792  3033 I C057c2/IPCObjectProxy: hd:158 ct:1
+06-26 23:15:56.423   792  1484 I C057c2/IPCObjectProxy: hd:131 ct:1
+06-26 23:15:56.424   792 23088 I C057c2/IPCObjectProxy: hd:130 ct:1
+06-26 23:15:56.424   133  1041 I C057c2/IPCObjectProxy: hd:474 ct:1
+06-26 23:15:56.426   267   294 I C057c2/IPCObjectProxy: hd:21 ct:1
+06-26 23:15:56.426   209  2258 I C057c2/IPCObjectProxy: hd:42 ct:1
+06-26 23:15:56.426   267   467 E C02801/PermissionHelper: [][CheckHapPermission:142] Check permission failed ret:-1 permission:ohos.permission.FILTER_INPUT_EVENT
+06-26 23:15:56.427   137   137 I C057c2/IPCObjectProxy: hd:37 ct:1
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:509]Agent died 172 26743
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 96
+06-26 23:15:56.427   133  1041 I C01800/SAMGR: rm SAListener 26743,41
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 99
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 113
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 114
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 115
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 116
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 117
+06-26 23:15:56.427   209  2998 I C057c2/IPCObjectProxy: hd:57 ct:1
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 118
+06-26 23:15:56.427   137   137 I C02c03/PARAM_WATCHER: [watcher_manager.cpp:695]Delete param watcher remoteWatcherId 172 group 119
+06-26 23:15:56.428   267   467 E C02801/MMIService: [][RemoveInputEventFilter:671] Filter permission check failed
+06-26 23:15:56.428   267   467 I C02800/MMIService: [][RemoveInputEventFilter] leave
+06-26 23:15:56.428   267   467 F C02801/MMIService: [][OnDisconnected:731] Remove all filter failed, ret:-201
+06-26 23:15:56.428   267   467 I C02801/UDSServer: [][DelSession:446] The fd:46
+06-26 23:15:56.428   267   467 I C02801/UDSServer: [][DelSession:452] The pid:26743
+06-26 23:15:56.428   209  2998 I C01d00/accessibility: [(OnRemoteDied:1946)]
+06-26 23:15:56.428   793  1624 I C057c2/IPCObjectProxy: hd:860 ct:1
+06-26 23:15:56.428   209  2998 I C01d00/accessibility: [(GetAccountId:81)]
+06-26 23:15:56.430   793  1627 I C057c2/IPCObjectProxy: hd:837 ct:1
+06-26 23:15:56.431   793  1627 I C057c2/IPCObjectProxy: hd:859 ct:1
+06-26 23:15:56.432   793  1627 I C057c2/IPCObjectProxy: hd:883 ct:1
+06-26 23:15:56.432   793  1627 I C01202/Subscriber: Unsubscribe 26743_20020059_-1_985_100
+06-26 23:15:56.432   267   467 I C02806/ANRManager: [][OnSessionLost:180] SessionLost remove all Timers
+06-26 23:15:56.433   267   467 I C02802/TouchGestureManager: [][OnSessionLost:167] Clear handlers related to lost session(26743)
+06-26 23:15:56.433   793  1627 I C057c2/IPCObjectProxy: hd:810 ct:1
+06-26 23:15:56.433   793  1627 I C057c2/IPCObjectProxy: hd:800 ct:1
+06-26 23:15:56.433   793  1627 I C057c2/IPCObjectProxy: hd:776 ct:1
+06-26 23:15:56.433   267   467 I C02800/EventMonitorHandler: [][OnSessionLost:769] enter
+06-26 23:15:56.433   267   467 I C02800/EventMonitorHandler: [][OnSessionLost] leave
+06-26 23:15:56.433   267   467 I C02800/EventPreMonitorHandler: [][OnSessionLost:240] enter
+06-26 23:15:56.433   267   467 I C02800/EventPreMonitorHandler: [][OnSessionLost] leave
+06-26 23:15:56.434   793  1627 I C057c2/IPCObjectProxy: hd:799 ct:1
+06-26 23:15:56.434   793  1627 E C01336/AMS: [ability_scheduler_stub796]call
+06-26 23:15:56.434   793  1627 I C01336/AMS: [ABR2774]Ability on scheduler died: 'EntryAbility'
+06-26 23:15:56.434   267   467 E C02800/Util: [][ReadJsonFile:396] CHKPS(realpath(filePath.c_str(), realPath)) is null
+06-26 23:15:56.434   267   467 E C02801/BundleNameParser: [][Init:48] Read bundleName failed
+06-26 23:15:56.434   267   467 E C02801/BundleNameParser: [][GetBundleName:68] Init failed
+06-26 23:15:56.434   267   467 I C02801/UDSServer: [][RemoveEpollEvent:332] Remove 46 in epollEvent map
+06-26 23:15:56.434   267   467 E C02801/UDSServer: [][ReleaseSession:258] Can't find fd
+06-26 23:15:56.435   793 28322 I C01336/AMS: [ABMS7890]On ability died: arkanalyzer.hapray.agent/EntryAbility, 139, 139
+06-26 23:15:56.436   793 28322 I C01336/AMS: [UALM3536]canceling PrepareTerminate arkanalyzer.hapray.agent/entry/EntryAbility
+06-26 23:15:56.436   793 28322 I C01336/AMS: [UALM3545]record with (pid=26743,moduleName=entry) not exist
+06-26 23:15:56.436   209  2258 I C01d00/accessibility: [(RemoveCallback:3455)]remove callback[0]
+06-26 23:15:56.437   793 28322 I C01336/AMS: [UALM2242]scb call, NotifySCBToHandleException reason: onAbilityDied
+06-26 23:15:56.439  3054  3273 I C0420a/WMSLife: PostLifeCycleTask: Add task NotifySessionExceptionInner to life cycle queue, PersistentId=72
+06-26 23:15:56.439  3054  3273 I C0420a/WMSLife: SetLifeCycleTaskRunning: Execute LifeCycleTask NotifySessionExceptionInner. PersistentId: 72
+06-26 23:15:56.440   155   155 I C02c04/LoopEvent: [le_epoll.c:126]RunLoop_ epoll_wait with number 2
+06-26 23:15:56.440   793 28322 I C01311/AppMS: [ams_mgr_scheduler325]call
+06-26 23:15:56.440   155   155 I C02c11/APPSPAWN: Clear process group with pid:26743,pidFd:42
+06-26 23:15:56.441   793  1568 I C057c2/IPCObjectProxy: hd:861 ct:1
+06-26 23:15:56.441   793  1568 I C01202/Subscriber: Unsubscribe 26743_20020059_-1_984_100
+06-26 23:15:56.441   155   155 W C02c11/APPSPAWN: [appspawn_cgroup.c:78]SetForkDenied 26743 open failed 
+06-26 23:15:56.441   155   155 E C02c11/APPSPAWN: [appspawn_cgroup.c:95]Open file fail /dev/pids/100/arkanalyzer.hapray.agent/app_26743/cgroup.procs errno: 2
+06-26 23:15:56.442   209 28426 I C01d00/accessibility: [(operator():1299)]Deregister windowId[72]
+06-26 23:15:56.442   209 28426 I C01d00/accessibility: [(StopCallbackWait:4008)]StopCallbackWait start windowId: 72
+06-26 23:15:56.442   209 28426 E C01d00/accessibility: [(RemoveTreeDeathRecipient:1407)]cannot find remote object. windowId[72]
+06-26 23:15:56.442   209 28426 I C01d00/accessibility: [(RemoveAccessibilityWindowConnection:261)]windowId(72)
+06-26 23:15:56.443   155   155 I C02c11/APPSPAWN: ProcessSignal signum 17 26743
+06-26 23:15:56.443   793  1093 I C01311/AppMS: [AMSI2064]remote process exited successs
+06-26 23:15:56.443   155   155 W C02c11/APPSPAWN: [appspawn_service.c:126]arkanalyzer.hapray.agent with pid 26743 exit with code:0
+06-26 23:15:56.444   793 28323 W C01123/BMSCommon: uid(2000) invalid
+06-26 23:15:56.445   155   155 W C02c11/APPSPAWN: [appspawn_cgroup.c:78]SetForkDenied 26743 open failed 
+06-26 23:15:56.445   155   155 E C02c11/APPSPAWN: [appspawn_cgroup.c:95]Open file fail /dev/pids/100/arkanalyzer.hapray.agent/app_26743/cgroup.procs errno: 2
+06-26 23:15:56.446   793 28323 E C01202/Ces: No permission to send a system common event from (pid = 28408, uid = 2000), userId = -3
+06-26 23:15:56.447   793 28323 E C01202/Ces: failed to publish event usual.event.PACKAGE_RESTARTED
+06-26 23:15:56.447  3054  3456 I C0420a/WMSLife: RegisterSessionExceptionFunc errorCode: 2, id: 72
+06-26 23:15:56.447  3054  3456 I C0420a/WMSLife: OnSessionException: bundleName=arkanalyzer.hapray.agent, abilityName=EntryAbility, startFail=0
+06-26 23:15:56.448 28408 28408 I C01303/AATool: [ability_command793]force stop process successfully.
+06-26 23:15:56.456   793 28425 I C01311/AppMS: [ARM746]pname: arkanalyzer.hapray.agent, pid: 26743
+06-26 23:15:56.456   793 28425 I C01311/AppMS: [AMSI3122]null killProcessByPid, pid: 26743
+06-26 23:15:56.457  3054  3054 I A04200/WINDOW: SCBSceneSession: [SCBMain][id:72]on sessionException errorReason: onAbilityDied, shouldSkipKillInStartup: false, needRemoveSession: false needClearCallerLink: true
+06-26 23:15:56.457  3054  3054 I A04200/WINDOW: SCBSceneSession: startFail: false isGrayAppIcon: false
+06-26 23:15:56.458  3054  3054 I A04200/WINDOW: SCBSSM: [SCBMain]Request to handle session exception, persistentId: 72
+06-26 23:15:56.458   793 28425 I C01336/AMS: [ABMS13014]app onRemoteDied, ability:EntryAbility, app:arkanalyzer.hapray.agent
+06-26 23:15:56.458   793 28425 I C01336/AMS: [ABR1442]canceling prepare terminate,bundle=arkanalyzer.hapray.agent,module=entry,ability=EntryAbility
+06-26 23:15:56.459   793 28425 E C01336/AMS: [ABR1445]prepare terminate not called
+06-26 23:15:56.460  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: [SCBMain] getSceneSessionByPersistentId from containerSessionList id: 72
+06-26 23:15:56.461  3054  3054 W A01b01/HOME: SCBScenePanelViewModel: [SCBMain][id:72]onTerminateScene, containerId=undefined scenePanelState=4 needRemoveSession=false needClearData=true shouldBackToCaller=true needClearCallerLink=true isSessionException=true
+06-26 23:15:56.463  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: getSceneContainerSessionWithPersistentId from containerSessionList id: 72
+06-26 23:15:56.463  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: [SCBMain] getSceneSessionByPersistentId from containerSessionList id: 72
+06-26 23:15:56.464   397  3071 I C01710/BUNDLE_ACTIVE: [bundle_active_app_state_obsever.cpp(OnAbilityStateChanged):61]OnAblityStateChanged userid is 100, bundle name is arkanalyzer.hapray.agent, uid is 20020059, event is 4, timestamp is 25445499
+06-26 23:15:56.472  3054  3054 W A01b01/HOME: SCBScenePanelViewModel: [SCBMain]onTerminateScene EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22) isActive=false isFloat=false isSplit=false isMidScene=false needRemoveSession=false isForceClean=false
+06-26 23:15:56.472  3054  3054 W A01b01/HOME: SCBScenePanelViewModel: [SCBMain]onTerminateScene, the scene is inActive or the scenePanelState is Recent return.
+06-26 23:15:56.472  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: linkCallerAndToPersistentForSession, callerId=0, toId=0
+06-26 23:15:56.474  3054  3054 I A01b09/RECENT: RecentPanelViewModel: remove containerSession immediately in recent idle
+06-26 23:15:56.474  3054  3054 W A01b01/HOME: SCBScenePanelViewModel: [SCBMain]onTerminateSceneFromBackgroundOrRecent immediately name:EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22) needRemoveSession:false
+06-26 23:15:56.475  3054  3054 W A0420a/WMSLife: Request scene container session destruction, name: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72)(containerId: 22) delete: false needClearData: true isSaveSnapshot: undefined isForceClean: false
+06-26 23:15:56.475  3054  3456 I C04200/WMS: SetDefaultRequestedOrientation id: 72 defaultRequestedOrientation: 0
+06-26 23:15:56.475  3054  3054 I A01b00/SCB: SCBSCS: clearContainerSessionData
+06-26 23:15:56.477  3054  3054 I A01b00/SCB: SCBSCS: terminateReason:4
+06-26 23:15:56.477  3054  3054 I A04200/WINDOW: SCBSceneSession: [SCBMain]requestSceneSessionDestruction name: EntryAbility/arkanalyzer.hapray.agent/entry/0(persistentId: 72) isDeletePersistentMap: false isSaveSnapshot: undefined isForceClean: false terminateReason: 4
+06-26 23:15:56.477  3054  3054 I A04200/WINDOW: SCBScene: [UseControl]Use control isActive:false persistentId:72
+06-26 23:15:56.479  3054  3054 I A0420a/WMSLife: [SCBMain][id:72]requestSceneSessionDestruction,isDeletePersistentMap:false, isSaveSnapshot:undefined, isForceClean:false terminateReason:4
+06-26 23:15:56.479  3054  3054 I A04200/WINDOW: SCBSSM: [SCBMain]setIsPendingToBackgroundState, state:true
+06-26 23:15:56.479  3054  3054 I C0420a/WMSLife: SetIsPendingToBackgroundState: id:72 State:1
+06-26 23:15:56.480  3054  3054 I C0420a/WMSLife: OnRequestSceneSessionDestruction: in
+06-26 23:15:56.480  3054  3456 I C04202/WMSMain: [id: 72] Destruct session, remove:0 isSaveSnapshot:1 isForceClean:0 isUserRequestedExit:0
+06-26 23:15:56.480  3054  3456 I C04205/WMSDialog: DestroyDialogWithMainWindow: parentId: 72
+06-26 23:15:56.480  3054  3456 I C04217/WMSAttribute: WindowDestroyNotifyVisibility: in, wid: 72, RSVisible: 0, WindowMode: 1
+06-26 23:15:56.481  3054  3456 I C04201/DMS: Notify ability EntryAbility bundle arkanalyzer.hapray.agent update toScreen id: 0
+06-26 23:15:56.481   155   155 I C02c11/APPSPAWN: [appspawn_sandbox_manager.cpp:109]Umount2 sandbox path /mnt/sandbox/100/arkanalyzer.hapray.agent/data/storage/el1/bundle success
+06-26 23:15:56.481  3054  3456 I C0420a/WMSLife: DisconnectTask Notify scene session id: 72 paused
+06-26 23:15:56.481  3054  3456 I C0420a/WMSLife: UpdateLifecyclePausedInner: state: 5
+06-26 23:15:56.481   155   155 I C02c04/LoopEvent: [le_epoll.c:142]RunLoop_ epoll_wait finish
+06-26 23:15:56.481  3054  3456 I C0420a/WMSLife: Disconnect: [id: 72] Disconnect session, state: 5
+06-26 23:15:56.481  3054  3456 I C0420a/WMSLife: OnSessionStateChange: id: 72, state: 5
+06-26 23:15:56.481  3054  3456 I C04201/DMS: Notify ability EntryAbility bundle arkanalyzer.hapray.agent update toScreen id: 0
+06-26 23:15:56.482  3054  3456 I C04217/WMSAttribute: JudgeNeedNotifyPrivacyInfo: display=0, needNotify=0, sendTimes=0
+06-26 23:15:56.482  3054  3456 I C0420a/WMSLife: OnSessionStateChange: id: 72, state: 0
+06-26 23:15:56.484  3054  3456 I C0420a/WMSLife: SetAbilitySessionInfo: Is SCB Call, set flag:1, persistentId:72, requestId:-1
+06-26 23:15:56.484  3054  3456 I C04202/WMSMain: ResetSceneSessionInfoWant: keySessionId: 
+06-26 23:15:56.484  3054  3456 I C04202/WMSMain: RequestSceneSessionDestructionInner: [id: 72] Begin CloseUIAbility, system: 0
+06-26 23:15:56.485  3054  3456 I C04202/WMSMain: RequestSceneSessionDestructionInner: reset want: 72
+06-26 23:15:56.486  3054  3456 I C0420a/WMSLife: ClearRequestTaskInfo: persistentId:72
+06-26 23:15:56.486  3054  3456 I C04200/WMS: NotifySessionForCallback: id: 72, needRemoveSession: 0
+06-26 23:15:56.486  3054  3456 I C04200/WMS: NotifySessionForCallback: NotifyClosed, id: 72
+06-26 23:15:56.486  3054  3456 I C04200/SessionListenerController: NotifySessionClosed: Id:72
+06-26 23:15:56.486  3054  3456 I C04200/SessionListenerController: NotifySessionDestroyed: Id:72
+06-26 23:15:56.486  3054  3456 I C0420a/WMSLife: operator(): start notify listeners, bundleName:arkanalyzer.hapray.agent, Id:72, event:1, reason: 4
+06-26 23:15:56.488  3054  3054 I A04200/WINDOW: SCBSpecificScenePanelViewModel --> onDestroyFloatWindowFromSceneSession
+06-26 23:15:56.488  3054  3054 I A04200/WINDOW: SCBScenePersistent: Set persistentId = 72 isAlive to false
+06-26 23:15:56.490   793 28428 I C01336/AMS: [ABR1457]TerminateAbility:EntryAbility
+06-26 23:15:56.490   323 28406 I C015b5/NetMgrEnhanced: NotifyAbilityStateChanged:uid=2******9, pid=26743, state=5, abilityName=EntryAbility
+06-26 23:15:56.491   793 28322 W C01336/AMS: [ABR2090]callerRecordList is empty
+06-26 23:15:56.493   295   295 E C01700/RSS: [a92ab597ac7872c] resType:72 not sa report
+06-26 23:15:56.493   295   295 E C01700/RSS: [a92ab597ac7872c] ReportData: check report data parcel fail ret=39911426, type=72.
+06-26 23:15:56.496  3054 28431 I C01336/AMS: [AMC526]scb call, CloseUIAbilityBySCB persistentId: 72
+06-26 23:15:56.499   209 28426 I C01d00/accessibility: [(WindowUpdateAll:1001)]WindowUpdateAll start activeWindowId_: 7
+06-26 23:15:56.499   209 28426 I C01d00/accessibility: [(SetActiveWindow:393)]windowId is 7, activeWindowId_: -1
+06-26 23:15:56.509 28434 28434 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28434 2000 2000] failed
+06-26 23:15:56.509 28434 28434 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.509 28434 28434 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.513  3054  3054 I A04200/WINDOW: SCBScenePersistent: Set persistentId = 72 lastUsedTimestamp to 0
+06-26 23:15:56.514  3054  3054 I A04200/WINDOW: SCBSceneSession: clear immersive session data 72
+06-26 23:15:56.514  3054  3054 I A01b01/HOME: SCBSceneResourceManager: clearSceneCache 72
+06-26 23:15:56.514  3054  3054 I A01b01/HOME: SCBSceneResourceManager: deleteAppSessionLabelCache cacheKey:72
+06-26 23:15:56.514  3054  3054 I A01b01/HOME: SCBSceneResourceManager: deleteSessionIconCache cacheKey:72
+06-26 23:15:56.515   793 28322 I C01202/Unordered: Pid 3054 publish event.id.notify_linkage_dialog to 100 end(0,0,0,0)
+06-26 23:15:56.515  3054  3054 I A04200/WINDOW: SCBSceneRecentMissionManager: remove id 72 from recentMissionIdSet
+06-26 23:15:56.516   209 28426 I C01d00/accessibility: [(WindowUpdateAll:1039)]WindowUpdateAll end activeWindowId_: 7
+06-26 23:15:56.518   295 28432 I C01702/CgroupAdjuster: [a92ab697ac78fe9] AdjustProcessGroup for 26743, source : 1
+06-26 23:15:56.519  3054  3054 W A01c06/ICON: AppIconCommonEvent: onInactive bundleName:arkanalyzer.hapray.agent, [SCBScenePanelViewModel] set icon from show to [show], caller: containerFillingWhenTerminate, extra info: undefined.
+06-26 23:15:56.519  3054  3054 I A04200/WINDOW: SCBScenePanelViewModel: removeNotShowContainerSession needRemoveSession is false.
+06-26 23:15:56.519  3054  3054 I A01b01/HOME: SCBScenePanelViewModel: removeContainerSession needRemoveSession is false.
+06-26 23:15:56.520  3054  3054 W A01c06/ICON: AppIconCommonEvent: onInactive bundleName:arkanalyzer.hapray.agent, [SCBSCS] set icon from show to [show], caller: resetTransitionController, extra info: undefined.
+06-26 23:15:56.521  2851 18796 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:15:56.522  3054  3054 I A04200/WINDOW: SCBSpecialScenePanelViewModel: onCloseScene with persistentId:72 containerId:undefined
+06-26 23:15:56.523  3054  3054 W A04200/WINDOW: SCBSpecialScenePanelViewModel: Failed to get scene containerSession with session id:72 from special panel
+06-26 23:15:56.523  3054  3054 E A04200/WINDOW: SCBSpecialScenePanelViewModel: cannot find containerSession with persistentId:72
+06-26 23:15:56.523  3054  3054 I A04200/WINDOW: SCBSSM: SCBSSM
+06-26 23:15:56.524  3054  3054 W A04200/WINDOW: [SCBMission]SCBScenePanelMissionHandler: [Screen:0][Panel:1]getMissionProcessor null, fallback to empty default
+06-26 23:15:56.524  3054  3054 W A04200/WINDOW: [SCBMission]SCBScenePanelMissionHandler: [Screen:0][Panel:2]getMissionProcessor null, fallback to empty default
+06-26 23:15:56.524  3054  3054 I C0420a/WMSLife: RemoveLifeCycleTask: Removed lifeCyleTask NotifySessionExceptionInner. PersistentId=72
+06-26 23:15:56.526  3054  3054 I A01a00/SYS_UI: PhoneAppManager: ability[arkanalyzer.hapray.agent|undefined|EntryAbility] state change to 5
+06-26 23:15:56.527   316  1601 I C05a01/ATM: [OnProcessDied:38]OnProcessDied pid 26743
+06-26 23:15:56.527  3054  3054 I A01a00/SYS_UI: AppLifeCycleManager: Ability state trtminated, uid: 20020059, key: arkanalyzer.hapray.agent_entry_EntryAbility_26743
+06-26 23:15:56.528  3054  3054 I A04200/WINDOW: SCBSceneSession: onSessionStateChange state:5
+06-26 23:15:56.530  3054  3054 I A04200/WINDOW: SCBScreenSM: unRegisterScreenPropertyChangeCallbacks caller: at onSessionStateChange (SCBSceneSession.ts:3157:55)screenId: undefined true null
+06-26 23:15:56.530  3054  3054 I A04200/WINDOW: SCBScreenSM: recordEventFromScb
+06-26 23:15:56.530   397 28429 I C01710/BUNDLE_ACTIVE: [bundle_active_bundle_mgr_helper.cpp(GetApplicationInfo):65]bundleMgr is null: 0 
+06-26 23:15:56.531  3054  3054 I A04200/WINDOW: SCBScreenSM: callbackRegisterMap callerStack: at onSessionStateChange (SCBSceneSession.ts:3157:55)
+06-26 23:15:56.531  3054  3054 I A04209/WMSImms: win:72 background
+06-26 23:15:56.535  3054  3054 I A04200/WINDOW: SCBSSM: updateNavigationBarProperty navigationBarEnable: true
+06-26 23:15:56.535  3054  3054 I A04200/WINDOW: SCBSSM: updateNavigationBarProperty 0
+06-26 23:15:56.536  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeLock file enable del monitor sysno = 25
+06-26 23:15:56.537  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:15:56.538  3054  3398 I C01631/GaussPD:  [0] [ADAPTER] [140405905791776] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:15:56.540  3054  3054 I A01b0a/GESTURE: FloatingNavigationManager: checkShowFloatingNavigation swich is closed
+06-26 23:15:56.542  3054  3054 I A01b0a/GESTURE: GestureDockPreferenceUtil: onSceneStateChange,isForegroud:false,bundleName:arkanalyzer.hapray.agent,appIndex:0 sceneInfo.abilityName:EntryAbility
+06-26 23:15:56.542  3054  3054 I A01b09/RECENT: RecentGestureEventManager: onSceneStateChange,isForegroud:false,bundleName:arkanalyzer.hapray.agent abilityName:EntryAbility
+06-26 23:15:56.543  3054  3054 I A04200/WINDOW: SCBSceneSession: onSessionStateChange state:0
+06-26 23:15:56.545  3054  3054 I A04200/WINDOW: MultiWindowEventManager --> publish event success, eventId:event.id.notify_linkage_dialog
+06-26 23:15:56.547   316  1601 I C05a01/ATM: [RemoveSecCompEnhance:93]Remove pid 26743 data.
+06-26 23:15:56.548   793  1627 I C01336/AMS: [ABMS4906]close session: 72, resultCode: -1, isClearSession: 0
+06-26 23:15:56.549 28434 28434 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28434 2000 2000] failed
+06-26 23:15:56.549 28434 28434 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.549 28434 28434 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.550  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeLock file enable del monitor sysno = 25
+06-26 23:15:56.551   793  1627 E C01336/AMS: [ABMS4912]nullptr
+06-26 23:15:56.551  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:15:56.551  3054  3396 I C01631/GaussPD:  [0] [ADAPTER] [140405922593568] Not support binlog_default.writeIndex file enable del monitor sysno = 25
+06-26 23:15:56.551  3054 28431 I C0420a/WMSLife: RequestSceneSessionDestructionInner close ability ret:22, persistentId:72
+06-26 23:15:56.556   316  1601 I C05a01/ATM: [OnProcessDied:38]OnProcessDied pid 26743
+06-26 23:15:56.556   257  1135 I C02699/MM: OnProcessDied uid=20020059, pid=26743, procName=arkanalyzer.hapray.agent, bundle=arkanalyzer.hapray.agent
+06-26 23:15:56.556   417 17159 I C02220/SocketSessionManager: in OnProcessDied, 'arkanalyzer.hapray.agent' died, pid:26743
+06-26 23:15:56.557   793 28322 W C01335/Connection: [connection_state_manager421]callerPid:26743
+06-26 23:15:56.559  2851 18796 E C01560/WifiNetLink: SendQoeCmd: open monitor_fd error, sockFd: -1, errno: 93
+06-26 23:15:56.560   332   374 I C01f0b/TelephonyExtPower: UidGone uid = 20020059
+06-26 23:15:56.560   332   374 I C01f0b/TelephonyExtPower: Hot Switch List remove uid: 20020059
+06-26 23:15:56.565  3054  3054 I A01c06/ICON: CloseAppManager --> getIsRecentDockCombination value is false
+06-26 23:15:56.567   295   350 I C01718/StandbyService: [OnProcessStatusChanged:922] process status change, uid: 20020059, pid: 26743, name: arkanalyzer.hapray.agent, alive: 0
+06-26 23:15:56.569   295 28432 I C01731/SUSPEND_MSG: [a92ab797ac88a6b] 20020059_arkanalyzer.hapray.agent_26743 died
+06-26 23:15:56.569   295 28432 E C01713/SUSPEND_MANAGER: [a92ab797ac88a6b] [(SendProcessEvent):1110] suspend manager is not ready.
+06-26 23:15:56.570   295 28432 E C01724/TASK_DETECTION: [a92ab797ac88a6b] [OnProcessDied:465]Task detection feature is not ready
+06-26 23:15:56.570   295 28432 I C01706/ueaServer-IntelliSenseServer: [a92ab797ac88a6b] ProcessInfo NewDiedProcess
+06-26 23:15:56.570   295 28441 I C01705/EXACT_PREREAD: [a92ab797ac88a6b] [(HandleResetPrereadApp):249] Preread app arkanalyzer.hapray.agent uid:20020059 pid:26743 died
+06-26 23:15:56.571   295 28432 E C01706/qos_manager: [a92ab797ac88a6b] thread 28432 belong to user 1096 open auth node failed
+06-26 23:15:56.571   295 28432 E C01706/ueaServer-IntelliSenseServer: [a92ab797ac88a6b] auth_delete 26743 failed
+06-26 23:15:56.571   295 28432 I C01706/ueaServer-IntelliSenseServer: [a92ab797ac88a6b] [ReportMessage]pid 26743 died.
+06-26 23:15:56.571  3054  3054 I A01b01/HOME: SCBSceneContainer: issShowTransitionIconOrCard state is 0, isCombinationIcon:false
+06-26 23:15:56.573   257 28449 E C02699/MM: UpdatePriorityLocked DIED: uid=20020059 not exist, pid=26743
+06-26 23:15:56.579   793 28323 W C01123/BMSCommon: uid(2000) invalid
+06-26 23:15:56.581   793 28322 I C01311/AppMS: [ARM847]call
+06-26 23:15:56.581   609   609 I C05610/ASP: [PrivacyIndicator]OnAppStopped: OnAppStopped: arkanalyzer.hapray.agent, 
+06-26 23:15:56.582   793 28322 E C01311/AppMS: [ARM855]null appRecord
+06-26 23:15:56.582   793 28425 E C01311/AppMS: [AMSI3351]terminateAbility app unexist
+06-26 23:15:56.582  3054  3054 W A01b09/RECENT: PcAppLockViewModel --> The device is not a pad and is not supported.
+06-26 23:15:56.583  3054  3054 W A01b09/RECENT: PcAppLockViewModel --> The device is not a pad and is not supported.
+06-26 23:15:56.583   323 28406 I C015b5/NetMgrEnhanced: NotifyAppStopped appName:arkanalyzer.hapray.agent uid:20020059 pid:26743 state:5
+06-26 23:15:56.584   323 28406 I C015b5/NetMgrEnhanced: AwareCenterManager HandleAppStopped uid = 20020059
+06-26 23:15:56.584   323 28406 I C015b5/NetMgrEnhanced: HandleAppStopped uid = 20020059
+06-26 23:15:56.585   295 28439 I C01702/CgroupEventHandler: [a92ab897ac8e77b] HandleOnAppStopped : 20020059, arkanalyzer.hapray.agent
+06-26 23:15:56.585  3054  3054 W C0393b/AceWindowScene: [(100000:100000:scope)] parentId:10473, nodeId:10474, sessionId:72
+06-26 23:15:56.585   295 28441 E C01724/TASK_DETECTION: [a92ab897ac8e77b] [OnAppStopped:702]Task detection feature is not ready
+06-26 23:15:56.590  3054  3054 I C0393b/AceWindowScene: [(100000:100000:scope)] OnBoundsChanged in recent 72, rect:[0 0 1320 2856]
+06-26 23:15:56.594  3054  3054 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+06-26 23:15:56.681  6356 14997 I C03f01/NAPI: taskpool:: threads: 2, running: 0, idle: 2, timeout: 0
+06-26 23:15:56.801  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:15:56.808   793  1093 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:15:56.809   793  1093 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:15:56.809   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:15:56.810   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:15:56.810   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:15:56.810   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:15:56.811  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:15:56.853   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:15:56.853   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:56.853   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:15:56.853   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:56.853   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:15:56.853   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:56.854   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:15:56.854   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:15:56.854   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:15:56.854   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:15:56.854   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:15:56.854   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:15:56.854   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:15:56.903 28459 28459 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28459 2000 2000] failed
+06-26 23:15:56.903 28459 28459 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.903 28459 28459 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.983   792   792 E C01406/RSScreenManager: IsAllScreensPowerOff: screenPowerStatus_ is empty.
+06-26 23:15:56.984   792   792 E C01406/RSScreen: GetScreenColorGamut failed
+06-26 23:15:56.986   792   862 E C01406/OHOS::RS: RenderFrame task too long: 23761 ms
+06-26 23:15:56.989   792   862 I C01406/skia: RSSurfaceRenderNodeDrawable::OnDraw name:BackgroundBlurView2, the number of total processedNodes: 1
+06-26 23:15:57.008   792   862 E C02515/DGLES: [d_eglSwapBuffers_special@egl_gpu.cpp:725] thread output size 45629416 speed 1847k/s API_num 6330
+06-26 23:15:57.013   556   955 W C02515/DISP: [SetDisplayConstraint:556] <private> is not supported
+06-26 23:15:57.013   556   955 W C02515/DISP: [SetLayerMaskInfo:474] <private> is not supported
+06-26 23:15:57.013   556   955 I C02515/DISP: [CommitComposeLayer:67] CommitComposeLayer! 10
+06-26 23:15:57.052  3054  3054 I C03f01/NAPI: ID: 48618, cnt: 1561
+06-26 23:15:57.054  3054  3054 I A01b0d/HICAR: TopAppManager --> COMMON_EVENT_TOP_APP_CHANGE success
+06-26 23:15:57.055   793 28322 I C01202/Unordered: Pid 3054 publish COMMON_EVENT_TOP_APP_CHANGE to 100 end(0,0,0,0)
+06-26 23:15:57.084 28459 28459 W C01719/ffrt: 1:ffrt_init:188 FFRT_PATH_HARDWARE: 0, process enableHardware: 0
+06-26 23:15:57.086 28462 28462 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28462 2000 2000] failed
+06-26 23:15:57.086 28462 28462 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.086 28462 28462 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.094 28459 28459 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [28459 2000 2000] failed
+06-26 23:15:57.094 28459 28459 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:15:57.094 28459 28459 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:15:57.096 28459 28459 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:57.096 28459 28459 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:57.096 28459 28459 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:57.103 28459 28459 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [28459 2000 2000] failed
+06-26 23:15:57.104 28459 28459 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:15:57.104 28459 28459 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:15:57.104 28459 28459 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [28459 2000 2000] failed
+06-26 23:15:57.104 28459 28459 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:15:57.104 28459 28459 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:15:57.121 28462 28462 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:57.122 28462 28462 I C01123/BMSTool: [main.cpp(main:21)]bm exec start
+06-26 23:15:57.124 28462 28462 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1019)]begin to RunAsDumpCommand
+06-26 23:15:57.124   133  1029 I C01800/SAMGR: NF SA:65962,842_20161
+06-26 23:15:57.124   133  1041 I C01800/SAMGR: SubscribeSA:200,28462_70_1
+06-26 23:15:57.125   133  1041 I C01800/SAMGR: NotifyAddSA:200,28462_1
+06-26 23:15:57.127   793  1093 I C01120/BMS: [bundle_mgr_host.cpp(HandleDumpInfos:2096)]dump info arkanalyzer.hapray.agent
+06-26 23:15:57.132   793  1093 I C01120/BMS: [inner_bundle_info.h(GetAllPluginBundleInfo:2194)]pluginBundleInfos size: 0
+06-26 23:15:57.134 28462 28462 I C01123/BMSTool: [bundle_command.cpp(RunAsDumpCommand:1207)]end
+06-26 23:15:57.135 28462 28462 I C01123/BMSTool: [main.cpp(main:24)]bm exec end
+06-26 23:15:57.137   133  1041 I C057c2/IPCObjectProxy: hd:474 ct:1
+06-26 23:15:57.137   133  1041 I C01800/SAMGR: rm SAListener 28462,69
+06-26 23:15:57.138   133 28468 E C01800/SAMGR: SendRequestInner SendRequest failed, return value : 32
+06-26 23:15:57.138   133 28468 E C01800/SAMGR: OnAddSystemAbility SendRequest failed!
+06-26 23:15:57.201  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:15:57.201  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:15:57.201  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:15:57.210 28470 28470 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28470 2000 2000] failed
+06-26 23:15:57.210 28470 28470 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.210 28470 28470 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.221 28470 28470 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28470 2000 2000] failed
+06-26 23:15:57.221 28470 28470 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.221 28470 28470 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.237 28473 28473 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28473 2000 2000] failed
+06-26 23:15:57.237 28473 28473 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.237 28473 28473 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.248 28473 28473 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28473 2000 2000] failed
+06-26 23:15:57.248 28473 28473 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.248 28473 28473 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.337   133  1041 I C01800/SAMGR: NF SA:65962,842_20162
+06-26 23:15:57.347 28476 28476 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28476 2000 2000] failed
+06-26 23:15:57.347 28476 28476 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.347 28476 28476 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.359 28476 28476 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28476 2000 2000] failed
+06-26 23:15:57.359 28476 28476 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.359 28476 28476 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.361 28479 28479 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28479 2000 2000] failed
+06-26 23:15:57.361 28479 28479 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.361 28479 28479 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.376 28482 28482 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28482 2000 2000] failed
+06-26 23:15:57.376 28482 28482 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.376 28482 28482 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.546   133  1041 I C01800/SAMGR: NF SA:65962,842_20163
+06-26 23:15:57.577   257 28450 I C02699/MM: HandleAppDied appName=arkanalyzer.hapray.agent appId=20020059
+06-26 23:15:57.604 28485 28485 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28485 2000 2000] failed
+06-26 23:15:57.605 28485 28485 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.605 28485 28485 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.632 28487 28487 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28487 2000 2000] failed
+06-26 23:15:57.632 28488 28488 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28488 2000 2000] failed
+06-26 23:15:57.632 28488 28488 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.632 28487 28487 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.632 28488 28488 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.632 28487 28487 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.751   133  1041 I C01800/SAMGR: NF SA:65962,842_20164
+06-26 23:15:57.804  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:15:57.806   793  1093 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:15:57.807   793  1093 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:15:57.807   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:15:57.807   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:15:57.807   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:15:57.807   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:15:57.807  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:15:57.813 28492 28492 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28492 2000 2000] failed
+06-26 23:15:57.814 28492 28492 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.814 28492 28492 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.827 28492 28492 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28492 2000 2000] failed
+06-26 23:15:57.827 28492 28492 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:57.827 28492 28492 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:57.862   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:15:57.862   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:57.863   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:15:57.863   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:57.863   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:15:57.863   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:57.863   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:15:57.863   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:15:57.863   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:15:57.863   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:15:57.863   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:15:57.863   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:15:57.863   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:15:57.963   133  1041 I C01800/SAMGR: NF SA:65962,842_20165
+06-26 23:15:58.032   217  1364 I C02b8b/DfxMsgManager: [CheckReportDfxMsg]entering CheckReportDfxMsg, reported msg size=0
+06-26 23:15:58.034   126   169 I C04300/StorageManager: [GetSizeOfPath:111] StorageStatusService::GetSizeOfPath path is /data, type is total space, size is 6122831872.
+06-26 23:15:58.034   126   169 I C04300/StorageManager: [GetSizeOfPath:111] StorageStatusService::GetSizeOfPath path is /, type is total space, size is 3340271616.
+06-26 23:15:58.035   126   169 E C04300/StorageManager: [GetTotalSize:76] StorageTotalStatusService::GetTotalSize success, roundSize=16000000000, (/data)totalDataSize=6122831872, (/)totalRootSize=3340271616
+06-26 23:15:58.035   126   169 I C04300/StorageManager: [GetSizeOfPath:111] StorageStatusService::GetSizeOfPath path is /data, type is free space, size is 4691521536.
+06-26 23:15:58.035   126   169 E C04300/StorageManager: [GetFreeSize:88] StorageTotalStatusService::GetFreeSize success, (/data)freeSize=4691521536
+06-26 23:15:58.036   126   169 I C04300/StorageManager: [MonitorAndManageStorage:160] clean_l, size=786432000, clean_m, size=800000000, clean_h, size=1600000000
+06-26 23:15:58.036   126   169 I C04300/StorageManager: [MonitorAndManageStorage:167] notify_l, size=524288000, notify_m, size=2147483648, notify_h, size=1600000000
+06-26 23:15:58.078   436   452 W C01c42/TimeService: t3 25449035
+06-26 23:15:58.080   323  6887 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:15:58.080   323  6887 E C015b0/NetNativeMnager: fail to GetIfaceStats ret= 2103011
+06-26 23:15:58.176   133  1041 I C01800/SAMGR: NF SA:65962,842_20166
+06-26 23:15:58.203  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:15:58.203  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:15:58.203  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:15:58.392   133  1041 I C01800/SAMGR: NF SA:65962,842_20167
+06-26 23:15:58.393   842   867 E C01810/SA_CLIENT: GetSaWrap SA:65962 not start
+06-26 23:15:58.393   842   867 I C01409/APS_MANAGER: request system service object is not ready yet!
+06-26 23:15:58.496 28497 28497 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28497 2000 2000] failed
+06-26 23:15:58.496 28497 28497 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:58.496 28497 28497 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:58.509 28497 28497 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:58.510 28497 28497 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -e --list --since 2026-06-26 16:12:58 , calllingUid=2000, calllingPid=28497, ppid:870.
+06-26 23:15:58.513  7078  7088 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=28497
+06-26 23:15:58.513  7078  7088 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:15:58.514  7078  7088 I C02d20/DumperService: PreExecute# info|EventListDumper PreExecute
+06-26 23:15:58.514  7078  7088 I C02d20/DumperService: Execute# info|EventListDumper Execute
+06-26 23:15:58.515   154  2740 I C02d10/HiView-SysEventQueryBuilder: BaseEventQueryWrapper: uid is 1212, pid is 7078 of querier
+06-26 23:15:58.521 28500 28500 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28500 2000 2000] failed
+06-26 23:15:58.521 28500 28500 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:58.521 28500 28500 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:58.522  7078  7088 I C02d20/DumperService: Execute# info|EventListDumper Execute end
+06-26 23:15:58.533 28504 28504 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:58.534 28504 28504 I C02d20/DumperService: SetCmdArgs# hidumper cmd:hidumper -s 1201 -a -p Faultlogger -LogSuffixWithMs , calllingUid=2000, calllingPid=28504, ppid:28500.
+06-26 23:15:58.538  7078  7088 I C02d20/DumperService: DelayUnloadTask# recieve new request, delay unload task begin, calllingPid=28504
+06-26 23:15:58.539  7078  7088 E C02d20/DumperService: HandleDumpCjHeapMem# Option isDumpCjHeapMem_ is false.
+06-26 23:15:58.541   154  2740 I C02d11/Faultlogger: DumpByCommands: DumpRequest: detail:0, list:0, file:, name:, time:-1
+06-26 23:15:58.542  7078  7088 I C02d20/DumperService: GetData# SA name:1201 dump success, cmd:-p Faultlogger -LogSuffixWithMs , calllingPid=28504!
+ = ibat
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = vbat
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu0_min_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu0_cur_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu0_max_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu4_min_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu4_cur_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu4_max_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu7_min_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu7_cur_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cpu7_max_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = gpu_min_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = gpu_cur_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = gpu_max_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = ddr_cur_freq
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = set_IPApower
+06-26 23:15:55.479   492   725 W C02943/ThermalHdi: Read node failed, title = cur_IPApower
+06-26 23:15:55.480   492   725 W C02943/ThermalHdi: get node failed
+06-26 23:15:55.480   492   725 W C02943/ThermalHdi: get node failed
+06-26 23:15:55.480   492   725 W C02943/ThermalHdi: get node failed
+06-26 23:15:55.581 28389 28389 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:55.590 28389 28389 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [28389 2000 2000] failed
+06-26 23:15:55.590 28389 28389 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:15:55.590 28389 28389 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:15:55.593 28389 28389 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:55.593 28389 28389 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:55.593 28389 28389 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:55.728 18254 12229 I C03f01/NAPI: taskpool:: threads: 3, running: 0, idle: 3, timeout: 0
+06-26 23:15:55.729 28389 28389 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [28389 2000 2000] failed
+06-26 23:15:55.730 28389 28389 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:15:55.730 28389 28389 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:15:55.730 28389 28389 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [28389 2000 2000] failed
+06-26 23:15:55.730 28389 28389 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:15:55.730 28389 28389 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:15:55.795  3054  3054 W A01c06/ICON: AppIconWeatherModel --> initWeatherListener, retryTimes: 4
+06-26 23:15:55.797   793  1093 W C01123/BMSCommon: bundle not exist -n com.huawei.hmsapp.totemweather -u 100 -i 0 -f 32
+06-26 23:15:55.797   793  1093 W C01121/BMSQuery: GetBundleInfo failed -n com.huawei.hmsapp.totemweather -u 100
+06-26 23:15:55.797   463  1558 E C01651/BundleMgrProxy: GetBundleInfoFromBMS: GetBundleInfo failed!bundleName is com.huawei.hmsapp.totemweather, userId is 100
+06-26 23:15:55.797   463  1558 E C01651/DataProviderConfig: GetFromProxyData: Get bundleInfo failed! bundleName:com.huawei.hmsapp.totemweather, userId:100, visitedId:100, uri:******icIconInfo
+06-26 23:15:55.797   463  1558 E C01651/DataShareServiceImpl: GetBMSAndMetaDataStatus: CalledInfo failed! token:0x200cebd6,ret:1001,uri:******icIconInfo
+06-26 23:15:55.797   463  1558 E C01651/DataShareServiceImpl: GetSilentProxyStatus: BMS or metaData not ready to complete, token:0x200cebd6, uri:******icIconInfo
+06-26 23:15:55.798  3054  3054 E A01c06/ICON: AppIconWeatherModel --> get weather info failed, code: 15700010, message: The DataShareHelper is not initialized successfully.
+06-26 23:15:55.833 28392 28392 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28392 2000 2000] failed
+06-26 23:15:55.833 28392 28392 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.833 28392 28392 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.842 28394 28394 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28394 2000 2000] failed
+06-26 23:15:55.842 28394 28394 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.842 28394 28394 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.843 28396 28396 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28396 2000 2000] failed
+06-26 23:15:55.843 28395 28395 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28395 2000 2000] failed
+06-26 23:15:55.843 28395 28395 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.843 28395 28395 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.843 28396 28396 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.843 28396 28396 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.846 28398 28398 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28398 2000 2000] failed
+06-26 23:15:55.846 28398 28398 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.846 28398 28398 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.850   267   467 I C02800/AccountManager: [][InitializeSetting:170] enter
+06-26 23:15:55.850   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:55.850   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled' observer, error:19
+06-26 23:15:55.850   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_enabled_on_lock_screen' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:55.851   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_enabled_on_lock_screen' observer, error:19
+06-26 23:15:55.851   267   467 I C02801/AccountManager: [][RegisterSettingObserver:156] [AccountSetting] Registering observer of 'accessibility_shortcut_timeout' in datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+06-26 23:15:55.851   267   467 E C02801/AccountManager: [][RegisterSettingObserver:162] [AccountSetting] Failed to register 'accessibility_shortcut_timeout' observer, error:19
+06-26 23:15:55.851   267   467 I C02800/AccountManager: [][InitializeSetting] leave
+06-26 23:15:55.851   267   467 I C02801/TouchDrawingManager: [][CreateObserver:217] Setup observer of show-touch-track
+06-26 23:15:55.851   267   467 E C02801/TouchDrawingManager: [][CreateBubbleObserver:251] Register setting observer failed, ret:19
+06-26 23:15:55.851   267   467 I C02801/TouchDrawingManager: [][CreateObserver:222] Setup observer of show-touch-position
+06-26 23:15:55.851   267   467 E C02801/TouchDrawingManager: [][CreatePointerObserver:277] Register setting observer failed, ret:19
+06-26 23:15:55.851   267   467 E C02802/setting_DataShare: [][GetBoolValue:88] Get bool value fail
+06-26 23:15:55.852 28400 28400 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28400 2000 2000] failed
+06-26 23:15:55.852 28401 28401 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28401 2000 2000] failed
+06-26 23:15:55.852 28401 28401 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.852 28401 28401 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.852 28400 28400 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.852 28400 28400 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.855  2851 18796 I C01560/StaStateMachine: SignalPoll,bssid:b2:ab:**:**:**:e2,ssid:V***Wifi,networkId:0,band:2,freq:5240,rssi:-50,noise:0,chload:0,snr:0,ulDelay:0,txLinkSpeed:10,rxLinkSpeed:0,txBytes:0,rxBytes:0,txFailed:6,txPackets:507,rxPackets:0,wifiCategory:1, wifiLinkType:0,GetWifiStandard:1,rxmax:54,txmax:54,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+06-26 23:15:55.855  2851 18796 I C01560/WifiEnhanceInfoRequestor: GetSignalExtInfo signalInfo.ext is invalid
+06-26 23:15:55.931 28403 28403 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28403 2000 2000] failed
+06-26 23:15:55.931 28403 28403 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.931 28403 28403 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.943 28405 28405 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28405 2000 2000] failed
+06-26 23:15:55.943 28405 28405 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:55.943 28405 28405 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:55.996 28398 28398 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:56.005 28398 28398 W C02c02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [28398 2000 2000] failed
+06-26 23:15:56.005 28398 28398 W C02c02/PARAM: deny access debug.dfx.tags.enableleak label 35520 24
+06-26 23:15:56.005 28398 28398 W C02c02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+06-26 23:15:56.007 28398 28398 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:56.008 28398 28398 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:56.008 28398 28398 E C01e00/ConfigPolicyUtils: access failed. errno:13
+06-26 23:15:56.028 28398 28398 W C02c02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [28398 2000 2000] failed
+06-26 23:15:56.028 28398 28398 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+06-26 23:15:56.028 28398 28398 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+06-26 23:15:56.029 28398 28398 W C02c02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [28398 2000 2000] failed
+06-26 23:15:56.029 28398 28398 E C02c02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+06-26 23:15:56.029 28398 28398 E C02c02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+06-26 23:15:56.114  2326  2326 I C02500/Qemud: Guest heartbeat success.
+06-26 23:15:56.155   817 24094 W C01719/ffrt: 29:WorkerStatus:489 2|3|26541,26542,26863
+06-26 23:15:56.156   817 24094 W C01719/ffrt: 30:WorkerStatus:492 2|3|26541,26863,26542
+06-26 23:15:56.166 28408 28408 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28408 2000 2000] failed
+06-26 23:15:56.166 28408 28408 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.166 28408 28408 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.189  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:189]all idle, reset
+06-26 23:15:56.190  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:197]CanExit
+06-26 23:15:56.190  1519  1686 I C0430a/file_monitor_service: [MainMissionStatus:203]SecondaryScanner idle
+06-26 23:15:56.201 28411 28411 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28411 2000 2000] failed
+06-26 23:15:56.201 28411 28411 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.201 28411 28411 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.216 28413 28413 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28413 2000 2000] failed
+06-26 23:15:56.216 28413 28413 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.216 28413 28413 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.230 28414 28414 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28414 2000 2000] failed
+06-26 23:15:56.230 28414 28414 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.230 28414 28414 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.236 28416 28416 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28416 2000 2000] failed
+06-26 23:15:56.236 28416 28416 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.236 28416 28416 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.250 28418 28418 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28418 2000 2000] failed
+06-26 23:15:56.251 28418 28418 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.251 28418 28418 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.251 28419 28419 W C02c02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [28419 2000 2000] failed
+06-26 23:15:56.252 28419 28419 W C02c02/PARAM: deny access persist.init.debug.loglevel label 24076 7
+06-26 23:15:56.252 28419 28419 W C02c02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+06-26 23:15:56.269   143   143 E C02c11/APPSPAWN: [appspawn_kickdog.c:29]open /sys/kernel/hungtask/userlist fail,errno:2
+06-26 23:15:56.273 28408 28408 W C01719/ffrt: 1:ffrt_init:220 libffrt_acc.so not exist
+06-26 23:15:56.281 28408 28408 I C01303/AATool: [ability_command246]argv_[0]: aa
+06-26 23:15:56.281 28408 28408 I C01303/AATool: [ability_command246]argv_[1]: force-stop
+06-26 23:15:56.281 28408 28408 I C01303/AATool: [ability_command243]argc greater than 2, ignoring the rest
+06-26 23:15:56.286 28408 28408 I C01303/AATool: [ability_command751]enter
+06-26 23:15:56.286 28408 28408 I C01303/AATool: [ability_command757]Bundle name arkanalyzer.hapray.agent
+06-26 23:15:56.286 28408 28408 I C01303/AATool: [ability_command781]pid 0, reason 0
+06-26 23:15:56.286 28408 28408 I C01336/AMS: [AMC770]enter
+06-26 23:15:56.286   793  1093 I C01336/AMS: [ABMS7971]Kill process, bundleName: arkanalyzer.hapray.agent, clearPageStack: 0
+06-26 23:15:56.287   793  1093 W C01300/AAFwk: [permission_verification66]ohos.permission.KILL_APP_PROCESSES: PERMISSION_DENIED
+06-26 23:15:56.287   793  1093 I C01316/BMSHelper: [bundle_mgr_helper1104]GetCloneBundleInfoExt
+06-26 23:15:56.287   793  1093 W C011fc/BMSExt: [IsTargetApp:857]bundleName or appIdentifier is empty
+06-26 23:15:56.288   793  1093 I C0135b/KeepAlive: [keep_alive_process_manager320]not supported
+06-26 23:15:56.288   793  1093 I C01311/AppMS: [ams_mgr_scheduler371]bundleName = arkanalyzer.hapray.agent, clearPageStack = 0
+06-26 23:15:56.288   793  1093 I C01311/AppMS: [AMSI2001]KillApplication
+06-26 23:15:56.288   793  1093 I C01311/AppMS: [AMSI6408]callerUid:2000, callerPid:28408
+06-26 23:15:56.288   793  1093 W C01300/AAFwk: [permission_verification66]ohos.permission.KILL_APP_PROCESSES: PERMISSION_DENIED
+06-26 23:15:56.291 26743 26743 W C01317/AppKit: [js_ability_stage271]Not found AbilityStage.js
+06-26 23:15:56.291 26743 26743 W C01321/JsRuntime: [js_runtime1626]invalid nativeRef
+06-26 23:15:56.295 26743 26743 E C01317/AppKit: [MAINTHD3951]null assertThread
+06-26 23:15:56.297 26743 26743 I C02c11/APPSPAWN: ExitCode:0
+Cp
+
+{½  

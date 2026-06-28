@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites name="summary_report" starttime="2026-06-26 23:17:28" endtime="2026-06-26 23:17:54" errors="0" disabled="0" failures="1" tests="1" ignored="0" unavailable="0" modules="1" runmodules="1">
+  <testsuite modulename="MemLoad_Douyin_0010" name="MemLoad_Douyin_0010" tests="1" failures="1" disabled="0" time="13.88" result="false" result_kind="Failed" report="details\MemLoad_Douyin_0010.html">
+    <testcase name="MemLoad_Douyin_0010" status="run" classname="MemLoad_Douyin_0010" level="" result="false" result_kind="Failed" message="[Script-0203002] Expecting value: line 1 column 1 (char 0)" report="details\MemLoad_Douyin_0010.html" />
+  </testsuite>
+</testsuites>

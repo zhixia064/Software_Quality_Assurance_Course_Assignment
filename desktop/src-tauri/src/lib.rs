@@ -18,6 +18,7 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             commands::load_plugins_command,
             commands::execute_tool_command,
+            commands::cancel_tool_command,
             commands::read_config_command,
             commands::write_config_command,
             commands::get_execution_history_command,

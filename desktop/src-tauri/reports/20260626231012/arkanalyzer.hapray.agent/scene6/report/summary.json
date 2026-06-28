@@ -1,0 +1,101 @@
+[
+    {
+        "step_id": "scene6_step1",
+        "report_html_path": "E:\\A\\homework\\ArkAnalyzer-HapRay\\desktop\\src-tauri\\reports\\20260626231012\\arkanalyzer.hapray.agent\\scene6\\report\\hapray_report.html",
+        "empty_frame": {
+            "count": 0,
+            "percentage": "0.00%"
+        },
+        "tech_stack": {
+            "ArkUI": 0,
+            "Web": 0,
+            "RN": 0,
+            "Flutter": 0,
+            "KMP": 0,
+            "APP_Processes": 0
+        },
+        "log": {
+            "no_dmp": 10,
+            "big_image_with_target_size": 0,
+            "big_image_without_target_size": 0,
+            "image_same_size": 0,
+            "_detail": {
+                "no_dmp": {
+                    "matched": [
+                        "CreatePixelMap success, id:1782486845145989,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 6603 us",
+                        "CreatePixelMap success, id:1782486873167922,dSize:144,144,sSize:144,144,dHdr:1,sHdr:1,memType:2,cost 990 us",
+                        "CreatePixelMap success, id:1782486876695390,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 24936 us",
+                        "CreatePixelMap success, id:1782486878057023,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 17606 us",
+                        "CreatePixelMap success, id:1782486879272915,dSize:660,1428,sSize:660,1428,dHdr:1,sHdr:1,memType:2,cost 20643 us",
+                        "CreatePixelMap success, id:1782486900707308,dSize:0,0,sSize:356,356,dHdr:1,sHdr:1,memType:2,cost 1365 us",
+                        "CreatePixelMap success, id:1782486901282056,dSize:0,0,sSize:192,192,dHdr:1,sHdr:1,memType:2,cost 9791 us",
+                        "CreatePixelMap success, id:1782486903317961,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 500 us",
+                        "CreatePixelMap success, id:1782486903333544,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 436 us",
+                        "CreatePixelMap success, id:1782486903453898,dSize:0,0,sSize:162,162,dHdr:1,sHdr:1,memType:2,cost 605 us"
+                    ]
+                },
+                "big_image_with_target_size": {
+                    "matched": []
+                },
+                "big_image_without_target_size": {
+                    "matched": []
+                },
+                "image_same_size": {
+                    "matched": []
+                },
+                "其他": []
+            }
+        },
+        "component_reuse": null,
+        "fault_tree": {
+            "arkui": {
+                "animator": 0,
+                "HandleOnAreaChangeEvent": 0,
+                "HandleVisibleAreaChangeEvent": 0,
+                "GetDefaultDisplay": 0,
+                "MarshRSTransactionData": 0
+            },
+            "RS": {
+                "ProcessedNodes": {
+                    "ts": 0.0,
+                    "count": 0
+                },
+                "DisplayNodeSkipTimes": 0,
+                "UnMarshRSTransactionData": 0,
+                "AnimateSize": {
+                    "nodeSizeSum": 0,
+                    "totalAnimationSizeSum": 0
+                }
+            },
+            "av_codec": {
+                "soft_decoder": false,
+                "BroadcastControlInstructions": 0,
+                "VideoDecodingInputFrameCount": 0,
+                "VideoDecodingConsumptionFrame": 0
+            },
+            "Audio": {
+                "AudioWriteCB": 0,
+                "AudioReadCB": 0,
+                "AudioPlayCb": 0,
+                "AudioRecCb": 0
+            }
+        },
+        "redundant_thread": {
+            "total_redundant_thread_patterns": 0,
+            "total_redundant_threads": 0,
+            "redundant_threads": []
+        },
+        "image_oversize": null,
+        "component_tree": null,
+        "key_functions": {
+            "HandleOnAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            },
+            "VisibleAreaChange": {
+                "symbolEvents": 0,
+                "symbolTotalEvents": 0
+            }
+        }
+    }
+]

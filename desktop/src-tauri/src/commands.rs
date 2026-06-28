@@ -17,7 +17,7 @@ use std::collections::HashMap;
 use std::io::Read;
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
-use std::sync::{Arc, Mutex};
+use std::sync::{Arc, Mutex, OnceLock};
 
 #[cfg(windows)]
 use std::os::windows::process::CommandExt;
@@ -32,6 +32,53 @@ fn get_config_path(app: &tauri::AppHandle) -> Result<std::path::PathBuf, String>
     let config_dir = home.join(".hapray-gui");
     std::fs::create_dir_all(&config_dir).map_err(|e| format!("创建配置目录失败: {}", e))?;
     Ok(config_dir.join("config.json"))
+}
+
+static RUNNING_TOOL_PIDS: OnceLock<Mutex<HashMap<String, u32>>> = OnceLock::new();
+
+fn running_tool_pids() -> &'static Mutex<HashMap<String, u32>> {
+    RUNNING_TOOL_PIDS.get_or_init(|| Mutex::new(HashMap::new()))
+}
+
+fn register_running_tool(tool_key: String, pid: u32) {
+    let mut map = running_tool_pids().lock().unwrap();
+    map.insert(tool_key, pid);
+}
+
+fn unregister_running_tool(tool_key: &str) {
+    let mut map = running_tool_pids().lock().unwrap();
+    map.remove(tool_key);
+}
+
+fn get_running_tool_pid(tool_key: &str) -> Option<u32> {
+    let map = running_tool_pids().lock().unwrap();
+    map.get(tool_key).copied()
+}
+
+#[cfg(windows)]
+fn kill_process(pid: u32) -> Result<(), String> {
+    let status = Command::new("taskkill")
+        .args(["/PID", &pid.to_string(), "/T", "/F"])
+        .status()
+        .map_err(|e| format!("发送终止信号失败: {}", e))?;
+    if status.success() {
+        Ok(())
+    } else {
+        Err(format!("taskkill 返回失败代码: {}", status.code().unwrap_or(-1)))
+    }
+}
+
+#[cfg(not(windows))]
+fn kill_process(pid: u32) -> Result<(), String> {
+    let status = Command::new("kill")
+        .args(["-TERM", &pid.to_string()])
+        .status()
+        .map_err(|e| format!("发送终止信号失败: {}", e))?;
+    if status.success() {
+        Ok(())
+    } else {
+        Err(format!("kill 返回失败代码: {}", status.code().unwrap_or(-1)))
+    }
 }
 
 fn get_results_dir(app: &tauri::AppHandle) -> Result<std::path::PathBuf, String> {
@@ -358,6 +405,7 @@ pub async fn execute_tool_command(
             })
         }
     };
+    register_running_tool(tool_key.clone(), child.id());
 
     let stdout_handle = child.stdout.take().unwrap();
     let stderr_handle = child.stderr.take().unwrap();
@@ -461,12 +509,21 @@ pub async fn execute_tool_command(
         output_path.as_deref(),
         &output_log,
     );
+    unregister_running_tool(&tool_key);
 
     Ok(ExecuteToolResult {
         success,
         message,
         output: String::new(),
     })
+}
+
+#[tauri::command]
+pub async fn cancel_tool_command(tool_key: String) -> Result<String, String> {
+    let pid = get_running_tool_pid(&tool_key).ok_or_else(|| "任务不存在或已结束".to_string())?;
+    kill_process(pid)?;
+    unregister_running_tool(&tool_key);
+    Ok("已发送暂停请求".to_string())
 }
 
 /// 获取插件配置并转换为环境变量格式（键大写、- 转 _，值转字符串）
